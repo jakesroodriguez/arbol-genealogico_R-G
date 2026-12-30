@@ -450,25 +450,34 @@ h1,h2,h3,h4,p{margin:0}
   box-shadow:0 0 0 1px var(--rule-strong),0 2px 6px rgba(29,35,31,.08);
 }
 .thumb{
-  flex:0 0 36px;
-  width:36px;height:42px;
+  flex:0 0 30px;
+  width:30px;height:36px;
   border:1px solid var(--rule);
-  overflow:hidden;
   background:var(--paper-deep);
+  display:grid;place-items:center;
+  overflow:hidden;
+  font:500 10.5px/1 var(--serif);
+  letter-spacing:.04em;
+  color:var(--color);
 }
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.is-empty{
+  background:var(--paper);
+  border-color:var(--rule);
+  opacity:.88;
+}
 .ptext{min-width:0;flex:1}
 .pname{
   display:block;
-  font:600 13.5px/1.18 var(--serif);
+  font:600 12.8px/1.16 var(--serif);
   color:var(--ink);
   letter-spacing:-.005em;
   overflow-wrap:break-word;
 }
 .pmeta{
   display:block;
-  margin-top:4px;
-  font:400 11px/1.25 var(--sans);
+  margin-top:3px;
+  font:400 10.5px/1.22 var(--sans);
   color:var(--muted);
   font-variant-numeric:tabular-nums;
 }
@@ -567,7 +576,7 @@ h1,h2,h3,h4,p{margin:0}
   min-height:84px;
   padding:12px 14px;
 }
-.directory .thumb{width:46px;height:54px;flex-basis:46px}
+.directory .thumb{width:44px;height:52px;flex-basis:44px;font-size:14px}
 .directory .pname{font-size:16px}
 .directory .pmeta{font-size:12px}
 .empty{
@@ -669,6 +678,23 @@ h1,h2,h3,h4,p{margin:0}
   color:var(--muted);
   font-variant-numeric:tabular-nums;
 }
+.d-birth{
+  margin-top:5px;
+  font:500 12px/1.25 var(--sans);
+  color:var(--ink-soft);
+  font-variant-numeric:tabular-nums;
+}
+.d-birth span{color:var(--muted);font-weight:400}
+.ext-note{
+  margin-top:10px;
+  padding:9px 11px;
+  border:1px dashed var(--rule-strong);
+  background:var(--paper);
+  font:400 12px/1.38 var(--sans);
+  color:var(--ink-soft);
+}
+.ext-note a{color:var(--accent);text-decoration:none;font-weight:500}
+.ext-note a:hover{text-decoration:underline}
 .status-line{
   display:inline-flex;align-items:center;gap:6px;
   margin-top:10px;
@@ -886,7 +912,7 @@ h1,h2,h3,h4,p{margin:0}
     <footer class="colophon">
       <span data-i="private">Archivo familiar · Edición del 30 de diciembre de 2026</span>
       <span class="kbd-hint" data-i="kbd">Arrastrar para mover · <kbd>Ctrl</kbd>+rueda zoom · <kbd>0</kbd> ajustar · <kbd>Esc</kbd> cerrar ficha</span>
-      <span class="hint-text" data-i="hint">Testimonios familiares y documentos históricos (F01–F22).</span>
+      <span class="hint-text" data-i="hint">Testimonios familiares y documentos históricos (F01–F28).</span>
     </footer>
   </div>
 
@@ -917,7 +943,7 @@ const U = {
     extended: 'Familia ampliada',
     extendedSub: 'Otros parientes documentados cuya rama o generación aún no está enlazada al tronco principal.',
     private: 'Archivo familiar · Edición del 30 de diciembre de 2026',
-    hint: 'Testimonios familiares y documentos históricos (F01–F22).',
+    hint: 'Testimonios familiares y documentos históricos (F01–F28).',
     search: 'Buscar persona o lugar…',
     treeTitle: 'Árbol genealógico',
     peopleTitle: 'Directorio familiar',
@@ -938,10 +964,14 @@ const U = {
     removePhoto: 'Quitar',
     localPhoto: 'Solo se guarda en este navegador.',
     none: 'No hay coincidencias para esa búsqueda.',
-    extPaternal: 'Rama paterna',
+    extPaternal: 'Rama paterna · Rodriguez · Del Bosque',
     extGarcia: 'Rama Garcia · Beguiristain',
     extRegorigo: 'Rama Regorigo · De la Fuente',
     pendingTag: 'Por verificar',
+    birthLabel: 'Nacimiento',
+    birthPending: 'Fecha pendiente',
+    photoPending: 'Sin retrato aún (puedes añadirlo desde localStorage o en /fotos)',
+    extPaternalNote: 'En el expediente F19 consta que Luis Ramón tuvo 3 hijos (conocemos a Ramón; quedan 2 por identificar).',
     gen5: 'Tatarabuelos',
     gen4: 'Tatarabuelos',
     gen3: 'Bisabuelos',
@@ -964,7 +994,7 @@ const U = {
     extended: 'Familia zabala',
     extendedSub: 'Enbor nagusira oraindik lotu gabeko beste senide dokumentatu batzuk.',
     private: 'Familia-artxiboa · 2026ko abenduaren 30eko edizioa',
-    hint: 'Familiaren lekukotasunak eta dokumentu historikoak (F01–F22).',
+    hint: 'Familiaren lekukotasunak eta dokumentu historikoak (F01–F28).',
     search: 'Bilatu pertsona edo lekua…',
     treeTitle: 'Zuhaitz genealogikoa',
     peopleTitle: 'Familia-zerrenda',
@@ -985,10 +1015,14 @@ const U = {
     removePhoto: 'Kendu',
     localPhoto: 'Nabigatzaile honetan bakarrik gordetzen da.',
     none: 'Ez dago bilaketarekin bat datorren emaitzarik.',
-    extPaternal: 'Aitaren adarra',
+    extPaternal: 'Aitaren adarra · Rodriguez · Del Bosque',
     extGarcia: 'Garcia · Beguiristain adarra',
     extRegorigo: 'Regorigo · De la Fuente adarra',
     pendingTag: 'Egiaztatzeko',
+    birthLabel: 'Jaiotza',
+    birthPending: 'Data zehazteke',
+    photoPending: 'Argazkirik gabe oraindik (gehitu hemen edo /fotos karpetan)',
+    extPaternalNote: 'F19 espedientearen arabera Luis Ramónek 3 seme-alaba zituen (Ramón ezagutzen dugu; beste 2ak identifikatzeke).',
     gen5: 'Herenaitonen gurasoak',
     gen4: 'Herenaitona-amonak',
     gen3: 'Birraitona-amonak',
@@ -1025,7 +1059,28 @@ const S = {
   F7:['Esquela de Miguel del Bosque Pascual','https://esquelas.diariovasco.com/necrologicas/miguel-del-bosque-pascual-610801.html'],
   F8:['Esquela de Fermina del Bosque Pascual','https://esquelas.diariovasco.com/necrologicas/fermina-del-bosque-pascual-630366.html'],
   F13:['Índice histórico de matrimonio','https://es.geneanet.org/fonds/individus/?go=1&nom=astaburuaga&prenom=Tomasa&size=50'],
-  F14:['Árbol histórico de terceros','https://es.geneanet.org/fonds/individus/?go=1&nom=astaburuaga&prenom=Juana&size=50']
+  F14:['Árbol histórico de terceros','https://es.geneanet.org/fonds/individus/?go=1&nom=astaburuaga&prenom=Juana&size=50'],
+  F27:['Otamotz n.º 039 · Comunión 1950','https://www.otamotz.eus/1950-urteko-jaunartzea-039-alea/'],
+  F28:['Esquela de Román Rodriguez Fernández · Diario Vasco','https://esquelas.diariovasco.com/necrologicas/roman-rodriguez-fernandez-725880.html']
+};
+
+// Opcional: mapea aquí retratos reales guardados en la carpeta /fotos para que todos los vean en la web.
+// Ejemplo: jakes: 'fotos/jakes.jpg', ramon: 'fotos/ramon.jpg'
+const PHOTO_FILES = {};
+
+// Fechas de nacimiento confirmadas (puedes ir completando cada id cuando las tengas).
+const BIRTH_DATES = {
+  jose: '02-08-1868 · Ataun',
+  luisr: '1909 (día y mes pendientes) · Descargamaría',
+  milagros: 'c. 1939 · Extremadura',
+  gaspar: '1946/47 · Urretxu / Zumarraga (?)',
+  angelica: 'c. 1951 · Coca',
+  jakes: '2012 · Urretxu',
+  francisca: 'c. 1895–1896',
+  eulogio: '18-08-1906 · Zumarraga',
+  fernando: '1934/35',
+  migueld: 'c. 1953–1954',
+  fermina: 'c. 1951–1952'
 };
 
 // [id, nombre, rama, estado, relación ES|EU, fecha/lugar, descripción ES|EU, fuentes, [x, y], extGroup]
@@ -1039,7 +1094,7 @@ const entries = [
   ['jose','José Martín Beguiristain Arratibel','g','confirmed','Tatarabuelo|Herenaitona','02.08.1868 · Ataun','Bautizado en San Martín de Tours, Ataun, hijo de Bernardo y María Carmen. Se casó con Cecilia el 20.08.1895 en Zumarraga. Filiación con Maritxu confirmada por la familia.|Ataungo San Martin Tourseko parrokian bataiatua, Bernardo eta María Carmenen semea. Ceciliarekin ezkondu zen 1895-08-20an Zumarragan. Maritxurekiko lotura familiak baieztatua.',['F21','F22','F17'],[944,198]],
   ['cecilia','Cecilia Ocáriz Alcorta','g','confirmed','Tatarabuela|Herenamona','20.08.1895 · Zumarraga','Matrimonio con José Martín en Nuestra Señora de la Asunción. El índice no indica sus padres ni nacimiento. Filiación con Maritxu confirmada por la familia.|José Martinekin ezkondu zen Andre Maria Jasokundeko parrokian. Indizeak ez ditu gurasoak edo jaiotza adierazten. Maritxurekiko lotura familiak baieztatua.',['F22','F17'],[1146,198]],
   // G3
-  ['luisr','Luis Ramón Rodriguez Panadero','r','confirmed','Bisabuelo|Birraitona','1909 · Descargamaría','Nació en Descargamaría, Cáceres; residió en Cadalso de Gata. Jornalero. Esposo de Felícitas y padre de tres hijos según la ficha histórica. La familia confirma sus apellidos y el de su hijo Ramón.|Descargamarían (Cáceres) jaioa; Cadalso de Gatan bizi zen. Jornalaria. Felícitasen senarra; hiru seme-alaba zituen fitxaren arabera. Familiak abizenak baieztatu ditu.',['F19'],[104,334]],
+  ['luisr','Luis Ramón Rodriguez Panadero','r','confirmed','Bisabuelo|Birraitona','1909 · Descargamaría','Nació en Descargamaría, Cáceres (1909, día y mes pendientes); residió en Cadalso de Gata. Jornalero, casado con Felícitas Calvo y padre de tres hijos según F19 (matrícula 26576, Caja 377, Signatura 35733). Estancias registradas: Salamanca (15/10/1946–20/01/1947 y 02/03/1948–30/04/1948) y Madrid (20/01/1947–02/03/1948 y desde 30/04/1948).|Descargamarían (Cáceres) jaioa (1909, eguna eta hilabetea zehazteke); Cadalso de Gatan bizi zen. Jornalaria, Felícitas Calvorekin ezkondua eta hiru seme-alabaren aita F19ren arabera (26576 matrikula, 377 kaxa, 35733 signatura). Espetxealdiak: Salamanca (1946/10/15–1947/01/20 eta 1948/03/02–1948/04/30) eta Madril (1947/01/20–1948/03/02 eta 1948/04/30tik).',['F19'],[104,334]],
   ['felicitas','Felícitas Calvo','r','confirmed','Bisabuela|Birramona','Cadalso de Gata','Esposa de Luis Ramón y madre de Ramón según familia y cruce documental. Segundo apellido pendiente.|Luis Ramónen emaztea eta Ramónen ama, familiaren eta dokumentuen arabera. Bigarren abizena falta da.',['F19'],[306,334]],
   ['teodosio','Teodosio del Bosque','d','confirmed','Bisabuelo|Birraitona','Extremadura (?)','Padre de Milagros confirmado por familia. Del Bosque se deduce de su hija. Municipio y segundo apellido desconocidos.|Milagrosen aita, familiak baieztatua. Del Bosque abizena alabatik ondorioztatua. Herria eta bigarren abizena ezezagunak.',[],[524,334]],
   ['maria','María Arcelus (?)','d','confirmed','Bisabuela|Birramona','Extremadura (?)','Madre de Milagros por testimonio familiar. Arcelus es una deducción por el segundo apellido de su hija.|Milagrosen ama, familiaren lekukotasunaren arabera. Arcelus abizena alabatik ondorioztatu da.',[],[726,334]],
@@ -1049,7 +1104,7 @@ const entries = [
   ['primitiva','Primitiva de la Fuente','a','confirmed','Bisabuela|Birramona','Coca (?)','Madre de Angélica según familia. Segundo apellido y fechas pendientes.|Angélicaren ama, familiaren arabera. Bigarren abizena eta datak falta dira.',[],[1566,334]],
   // G2
   ['ramon','Ramón Rodriguez Calvo','r','confirmed','Abuelo paterno|Aitaren aldeko aitona','Extremadura (?)','Fallecido. Hijo de Luis Ramón Rodriguez Panadero y Felícitas Calvo. Padre de Juan Luis y Ramón Rodriguez del Bosque. Su segundo apellido ha sido confirmado por la familia.|Hila. Luis Ramón Rodriguez Panadero eta Felícitas Calvoren semea. Juan Luis eta Ramón Rodriguez del Bosqueren aita. Familiak bigarren abizena baieztatu du.',['F19'],[205,470]],
-  ['milagros','Milagros del Bosque Arcelus','d','confirmed','Abuela paterna|Aitaren aldeko amona','c. 1939 · Extremadura','Nació en Extremadura, según familia. Hija de Teodosio y María. Madre de Juan Luis y Ramón Rodriguez del Bosque. Municipio de nacimiento pendiente.|Extremaduran jaioa, familiaren arabera. Teodosio eta Maríaren alaba. Juan Luis eta Ramón Rodriguez del Bosqueren ama. Jaioterria zehazteke.',[],[625,470]],
+  ['milagros','Milagros del Bosque Arcelus','d','confirmed','Abuela paterna|Aitaren aldeko amona','c. 1939 · Extremadura','Nació en Extremadura, según familia. Hija de Teodosio y María. Madre de Juan Luis y Ramón Rodriguez del Bosque. Municipio de nacimiento pendiente. Pista por verificar: en la revista Otamotz (n.º 039, 1998) figura una «Milagros Del Bosque» en la Primera Comunión de Zumarraga de 1950 (F27).|Extremaduran jaioa, familiaren arabera. Teodosio eta Maríaren alaba. Juan Luis eta Ramón Rodriguez del Bosqueren ama. Jaioterria zehazteke. Egiaztatzeko aztarna: Otamotz aldizkarian (039. alea, 1998) «Milagros Del Bosque» ageri da 1950eko Zumarragako jaunartzean (F27).',['F27'],[625,470]],
   ['gaspar','Gaspar Garcia Beguiristain','g','confirmed','Abuelo materno|Amaren aldeko aitona','1946/47–2023 · Urretxu','Probablemente nacido en Urretxu o Zumarraga. Falleció el 9 de febrero de 2023, a los 76 años. Hijo de Luis Garcia y Maritxu.|Urretxun edo Zumarragan jaioa, ziurrenik. 2023ko otsailaren 9an hil zen, 76 urterekin. Luis Garcia eta Maritxuren semea.',['F1'],[1045,470]],
   ['angelica','Angélica Regorigo de la Fuente','a','confirmed','Abuela materna|Amaren aldeko amona','c. 1951 · Coca','Nacida en Coca, Segovia. Hija de Lorenzo y Primitiva. Segundo apellido deducido de su madre y fuentes familiares.|Cocan (Segovia) jaioa. Lorenzo eta Primitivaren alaba. Bigarren abizena amarengandik eta familiaren iturrietatik ondorioztatu da.',['F1','F2'],[1465,470]],
   // G1 — Tíos paternos, padres y tíos maternos integrados
@@ -1065,7 +1120,8 @@ const entries = [
   ['ane','Ane Garcia','g','confirmed','Prima materna|Amaren aldeko lehengusina','Legazpi','Prima materna. Integrada en el árbol junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusina. Zuhaitzean Nekane eta Unairekin batera kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1255,742]],
   ['luken','Luken Garcia','g','confirmed','Primo materno|Amaren aldeko lehengusua','Legazpi','Primo materno. Integrado en el árbol junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusua. Zuhaitzean Nekane eta Unairekin batera kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1457,742]],
 
-  // Familia ampliada (restante)
+  // Familia ampliada (restante y registros paternos pendientes)
+  ['hijoR1','2 hermanos/as por identificar','r','probable','Hijos de Luis Ramón y Felícitas|Luis Ramón eta Felícitasen seme-alabak','F19 · «3 hijos»','El expediente F19 (Caja 377, Signatura 35733) recoge que Luis Ramón Rodriguez Panadero y Felícitas Calvo tenían 3 hijos. Conocemos a Ramón Rodriguez Calvo; los otros dos hijos (tíos paternos de Juan Luis) aún no tienen nombre en nuestro archivo.|F19 espedienteak (377 kaxa, 35733 signatura) dioenez, Luis Ramón Rodriguez Panadero eta Felícitas Calvok 3 seme-alaba zituzten. Ramón Rodriguez Calvo ezagutzen dugu; beste bien izenak oraindik falta dira.',['F19'],null,'paternal'],
   ['ml','María Luisa','g','confirmed','Hermana de Gaspar|Gasparren arreba','','Figura como hermana de Gaspar, junto a Miguel Urteaga.|Gasparren arreba gisa ageri da, Miguel Urteagarekin.',['F1'],null,'garcia'],
   ['miguelu','Miguel Urteaga','g','confirmed','Familia materna|Amaren aldeko familia','','Aparece junto a María Luisa en la esquela.|Eskelan María Luisarekin ageri da.',['F1'],null,'garcia'],
   ['jesus','Jesús Mari','g','confirmed','Hermano de Gaspar|Gasparren anaia','','Figura como hermano de Gaspar, junto a Arantxa de la Piedad.|Gasparren anaia, Arantxa de la Piedadekin ageri da.',['F1'],null,'garcia'],
@@ -1088,8 +1144,10 @@ const entries = [
   ['alejandro','Alejandro Muñoz Regorigo','a','candidate','Candidato histórico|Hautagai historikoa','Coca · 1924','Identificado en el índice electoral de Coca.|Cocako hauteskunde-erroldan identifikatua.',['F5']],
   ['miguelv','Miguel Villacorta Regorigo','a','candidate','Candidato histórico|Hautagai historikoa','Coca · 1924','Localizado en el índice electoral.|Hauteskunde-erroldan aurkitua.',['F5']],
   ['robertov','Roberto Villacorta Regorigo','a','candidate','Candidato histórico|Hautagai historikoa','Coca · 1924','Localizado en el índice electoral.|Hauteskunde-erroldan aurkitua.',['F5']],
-  ['migueld','Miguel del Bosque Pascual','d','candidate','Candidato histórico|Hautagai historikoa','Legazpi · †2025','Mismo primer apellido; no existe conexión documentada.|Lehen abizena bat dator; lotura dokumentaturik ez.',['F7']],
-  ['fermina','Fermina del Bosque Pascual','d','candidate','Candidata histórica|Hautagai historikoa','Donostia · †2023','Mismos apellidos que Miguel del Bosque Pascual; relación con Milagros sin demostrar.|Miguel del Bosque Pascualen abizen berak; Milagrosekiko lotura frogatu gabe.',['F8']],
+  ['migueld','Miguel del Bosque Pascual','d','candidate','Candidato histórico|Hautagai historikoa','c. 1953–†20.05.2025 · Legazpi','Falleció en Legazpi a los 71 años; viudo de Chelo Hernández Sáez; hija Eli (y Beñat). Sin conexión documentada con Teodosio, María o Milagros.|Legazpin hil zen 71 urterekin; Chelo Hernández Sáezen alarguna; alaba Eli (eta Beñat). Lotura dokumentaturik ez Teodosio, María edo Milagrosekiko.',['F7']],
+  ['fermina','Fermina del Bosque Pascual','d','candidate','Candidata histórica|Hautagai historikoa','c. 1951–†15.11.2023 · Donostia','Falleció en Donostia a los 71 años; viuda de Rufino Hernández Zubiaurre; hijos María y Ion. Mismos apellidos que Miguel del Bosque Pascual; relación con Milagros sin demostrar.|Donostian hil zen 71 urterekin; Rufino Hernández Zubiaurreren alarguna; seme-alabak María eta Ion. Miguel del Bosque Pascualen abizen berak; Milagrosekiko lotura frogatu gabe.',['F8']],
+  ['milagros50','Milagros Del Bosque (1950)','d','candidate','Pista fotográfica · Zumarraga|Argazki-aztarna · Zumarraga','1950 · Zumarraga','Citada en la lista de Primera Comunión de 1950 en Zumarraga (Otamotz n.º 039, 1998). Edad compatible con nacer c. 1939; pendiente confirmar con Milagros si era ella.|1950eko Zumarragako lehen jaunartzeko zerrendan aipatua (Otamotz, 039. alea, 1998). Adina bateragarria da c. 1939an jaiotzearekin; Milagrosekin egiaztatzeke.',['F27']],
+  ['franciscaa','Francisca Arcelus','d','candidate','Pista nominal · Urretxu|Izen-aztarna · Urretxu','Urretxu · †2015 (viudo)','Mencionada en la esquela de Román Rodriguez Fernández (Urretxu, 07-07-2015, 91 años). Coincidencia del apellido Arcelus en la zona, sin vínculo demostrado con María Arcelus.|Román Rodriguez Fernándezen eskelan aipatua (Urretxu, 2015-07-07, 91 urte). Arcelus abizenaren kointzidentzia, María Arcelusekiko lotura frogatu gabe.',['F28']],
   ['elias','Elías Carlos Beguiristain Ymaz','g','candidate','Candidato histórico|Hautagai historikoa','Villarreal de Urrechu · XIX','Matrimonio histórico con Tomasa. Sin vínculo probado con Gaspar.|Tomasarekin ezkontza historikoa. Gasparrekiko lotura frogatu gabe.',['F13']],
   ['tomasa','Tomasa Astaburuaga Elgarresta','g','candidate','Candidata histórica|Hautagai historikoa','Villarreal de Urrechu · XIX','Cónyuge de Elías Carlos en un índice de matrimonio.|Elías Carlosen ezkontidea, ezkontza-indizean.',['F13']],
   ['basilia','Basilia Juana Beguiristain Astaburuaga','g','candidate','Candidata histórica|Hautagai historikoa','14.06.1899','Hija de Elías y Tomasa según árbol de terceros; sin vínculo con nuestra familia.|Elías eta Tomasaren alaba hirugarrenen zuhaitz baten arabera; gure familiarekiko lotura frogatu gabe.',['F14']]
@@ -1128,8 +1186,19 @@ const idx=()=>lang==='es'?0:1;
 const color=b=>branches.find(x=>x.id===b)?.color||'#2f5d47';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'');
-const getPhoto=id=>{try{return localStorage.getItem('roots_photo_'+id)}catch{return null}};
-const initials=n=>n.split(' ').filter(x=>x&&x!=='(?)').slice(0,2).map(v=>v[0]).join('');
+const getPhoto=id=>{
+  try{
+    const local=localStorage.getItem('roots_photo_'+id);
+    if(local) return local;
+  }catch{}
+  return PHOTO_FILES[id]||null;
+};
+const initials=n=>{
+  if(/^2\s+herman/i.test(n)) return '?';
+  const skip=new Set(['de','del','la','las','los','y','e','(?)','(1950)']);
+  const words=n.split(/\s+/).filter(w=>w&&!skip.has(w.toLowerCase()));
+  return (words.slice(0,2).map(v=>v[0]).join('')||n.slice(0,1)).toUpperCase();
+};
 
 function matches(p){
   const q=norm($('search').value.trim());
@@ -1187,7 +1256,10 @@ function makeCard(p, positioned=false, hiSet=null){
   const img=getPhoto(p.id);
   const meta=p.m||p.r[idx()];
   const flag=(p.s==='probable')?`<span class="pflag">${esc(tr('pendingTag'))}</span>`:'';
-  btn.innerHTML=(img?`<span class="thumb"><img alt="" src="${esc(img)}"></span>`:'')
+  const thumb=img
+    ? `<span class="thumb"><img alt="" src="${esc(img)}"></span>`
+    : `<span class="thumb is-empty" aria-hidden="true">${esc(initials(p.n))}</span>`;
+  btn.innerHTML=thumb
     +`<span class="ptext"><span class="pname">${esc(p.n)}</span><span class="pmeta">${esc(meta)}</span>${flag}</span>`;
   btn.setAttribute('aria-label',`${p.n} — ${p.r[idx()]}`);
   btn.onclick=e=>{e.stopPropagation();openDetail(p.id)};
@@ -1204,6 +1276,15 @@ function drawConnectors(hiSet){
   const svg=$('lines');
   svg.innerHTML='';
   const board=$('board');
+  // Equalize card heights inside each partner pair after current fonts lay out
+  for(const u of unions){
+    const els=u.partners.map(id=>board.querySelector(`[data-id="${id}"]`)).filter(Boolean);
+    if(els.length===2){
+      els.forEach(el=>{el.style.minHeight=''});
+      const maxH=Math.max(els[0].offsetHeight,els[1].offsetHeight);
+      els.forEach(el=>{el.style.minHeight=maxH+'px'});
+    }
+  }
   const boxOf=id=>{
     const el=board.querySelector(`[data-id="${id}"]`);
     if(!el) return null;
@@ -1344,15 +1425,6 @@ function buildTree(){
     board.append(c);
   }
 
-  // Equalize card heights inside each partner pair so horizontal marriage bars stay 0° level
-  for(const u of unions){
-    const els=u.partners.map(id=>board.querySelector(`[data-id="${id}"]`)).filter(Boolean);
-    if(els.length===2){
-      const maxH=Math.max(els[0].offsetHeight,els[1].offsetHeight);
-      els.forEach(el=>{el.style.minHeight=maxH+'px'});
-    }
-  }
-
   // Draw crisp SVG union & descent brackets after cards lay out
   drawConnectors(hiSet);
 
@@ -1385,6 +1457,13 @@ function buildTree(){
     }
     col.innerHTML=`<h4>${esc(g.title)}</h4>`;
     col.append(list);
+    if(g.id==='paternal'){
+      const note=document.createElement('p');
+      note.className='ext-note';
+      note.innerHTML=`${esc(tr('extPaternalNote'))} <a href="#" id="gotoCand">${esc(tr('candidates'))} ↗</a>`;
+      note.querySelector('#gotoCand').onclick=e=>{e.preventDefault();view='candidates';branch=null;$('search').value='';render();window.scrollTo({top:0,behavior:'smooth'})};
+      col.append(note);
+    }
     extRoot.append(col);
   }
 }
@@ -1503,6 +1582,8 @@ function renderDetailContent(id){
   const p=P[id];
   if(!p) return;
   const img=getPhoto(id);
+  const hasLocalPhoto=(()=>{try{return !!localStorage.getItem('roots_photo_'+id)}catch{return false}})();
+  const birth=BIRTH_DATES[id]||'';
   const bObj=branches.find(x=>x.id===p.b);
   const rel=getRelations(id);
   const hasRel=rel.parents.length||rel.partners.length||rel.children.length;
@@ -1515,6 +1596,7 @@ function renderDetailContent(id){
         <div class="d-role">${esc(p.r[idx()])}</div>
         <h2 class="d-name" id="detailname">${esc(p.n)}</h2>
         <div class="d-meta">${esc(p.m||bObj?.place||'')}</div>
+        <div class="d-birth"><span>${esc(tr('birthLabel'))}:</span> ${esc(birth||tr('birthPending'))}</div>
         <span class="status-line ${p.s}">${esc(tr(p.s))}</span>
       </div>
     </div>
@@ -1536,9 +1618,9 @@ function renderDetailContent(id){
       <div class="photo-box">
         <label class="btn-outline" for="photo">${esc(tr('addPhoto'))}</label>
         <input type="file" id="photo" accept="image/*">
-        ${img?`<button id="removephoto" class="btn-outline" type="button">${esc(tr('removePhoto'))}</button>`:''}
+        ${hasLocalPhoto?`<button id="removephoto" class="btn-outline" type="button">${esc(tr('removePhoto'))}</button>`:''}
       </div>
-      <small class="photo-note">${esc(tr('localPhoto'))}</small>
+      <small class="photo-note">${esc(img?tr('localPhoto'):tr('photoPending'))}</small>
     </div>
   `;
   $('detail').querySelectorAll('[data-rel]').forEach(b=>b.onclick=()=>openDetail(b.dataset.rel,true));

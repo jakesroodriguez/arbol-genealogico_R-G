@@ -172,3 +172,42 @@ Se cruzó la esquela de Francisca (F16), que menciona juntos a Maritxu y Luis Ga
 
 ### Presentación privada para Nochevieja
 El árbol interactivo muestra las ramas confirmadas por familia y permite activar hipótesis documentales por separado. Los enlaces a fuentes se abren solamente al solicitarlos. No se incluyen retratos inventados ni se publica información familiar en un sitio público. Las relaciones de tíos/parejas y primos con filiación ambigua se muestran como familia ampliada, sin líneas que afirmen una relación no demostrada.
+
+
+## Sexta ronda / Seigarren ikerketa-txanda (rama paterna: Rodriguez–Calvo y Del Bosque–Arcelus)
+Se amplía la consulta documental sobre las dos ramas paternas y se verifica la posibilidad real de encontrar retratos y fechas exactas de nacimiento en fuentes públicas.
+
+### Datos ampliados de F19 (Luis Ramón Rodriguez Panadero)
+Consultada directamente la ficha completa de [Salamanca Memoria y Justicia (id=20319)](https://salamancamemoriayjusticia.org/vic_ver.asp?id=20319):
+- **Fecha de nacimiento registrada:** `xx/xx/1909` (no indica día ni mes). La ficha **no incluye fotografía**.
+- **N.º de matrícula en la Prisión Provincial de Salamanca:** `26576`.
+- **Expediente penitenciario original:** Caja **377**, Signatura **35733** (*Ficha de la Cárcel de Salamanca*).
+- **Recorrido penitenciario registrado:**
+  - `15-10-1946` a `20-01-1947`: Prisión Provincial de Salamanca (a disposición del Gobernador Militar y del Juzgado de Instrucción de Salamanca).
+  - `20-01-1947` a `02-03-1948`: Prisión Provincial de Madrid (traslado por orden del Centro Directivo).
+  - `02-03-1948` a `30-04-1948`: regreso a la Prisión Provincial de Salamanca (Juzgado de Instrucción).
+  - `30-04-1948` a `xx-xx-xxxx`: nuevo traslado a la Prisión Provincial de Madrid (salida sin fecha en la ficha).
+- **Hijos:** el expediente anota *«Tenía 3 hijos»* sin nombrarlos. Conocemos a **Ramón Rodriguez Calvo**; quedan **2 hijos/as (tíos o hermanos de Ramón)** sin identificar todavía por nombre.
+- No se encontró ningún otro registro público indexado aparte de F19 que cite individualmente a **Ramón Rodriguez** o a **Dolores Panadero** (tampoco coincidencias directas en el BOP de Cáceres con `"Descargamaría"` + `"Panadero"` o `"Rodriguez Panadero"`).
+
+### Datos ampliados de F7 y F8 (candidatos Del Bosque Pascual, sin vínculo probado)
+- **F7.** `Miguel del Bosque Pascual` ([Diario Vasco](https://esquelas.diariovasco.com/necrologicas/miguel-del-bosque-pascual-610801.html)): falleció en **Legazpi** el `20-05-2025`, 71 años (nacido aprox. 1953–1954); viudo de Chelo Hernández Sáez; hija Eli (y Beñat). Sin vínculo demostrado con Teodosio, María o Milagros.
+- **F8.** `Fermina del Bosque Pascual` ([Diario Vasco](https://esquelas.diariovasco.com/necrologicas/fermina-del-bosque-pascual-630366.html)): falleció en **Donostia** el `15-11-2023`, 71 años (nacida aprox. 1951–1952); viuda de Rufino Hernández Zubiaurre; hijos María y Ion. Comparte ambos apellidos con F7; sin vínculo demostrado con la rama Del Bosque–Arcelus.
+
+### Nuevas pistas de la rama Del Bosque–Arcelus (pendientes de verificar)
+| ID | Dato / persona | Fuente | Estado |
+|---|---|---|---|
+| C23 | `Milagros Del Bosque` — Primera Comunión en **Zumarraga en 1950** | F27 | **Pista muy interesante por edad** (~11 años si nació c. 1939) y localidad. La web migrada conserva el pie de foto, aunque no muestra la imagen escaneada de 1998. Confirmar con Milagros si era ella. |
+| C24 | `Francisca Arcelus` — cónyuge de `Román Rodriguez Fernández` (Urretxu, †`06-07-2015`, 91 años) | F28 | **Pista nominal débil** (coincide el apellido `Arcelus` en Urretxu/Zumarraga, sin parentesco demostrado con María Arcelus ni con Ramón Rodriguez Calvo). |
+
+- **F27.** [1950. urteko jaunartzea (039. alea), *Otamotz*, 1998](https://www.otamotz.eus/1950-urteko-jaunartzea-039-alea/). Lista los nombres de una foto de Primera Comunión en Zumarraga (1950), incluyendo *Milagros Del Bosque* en la fila trasera.
+- **F28.** [Esquela de Román Rodriguez Fernández, *El Diario Vasco*, 07-07-2015](https://esquelas.diariovasco.com/necrologicas/roman-rodriguez-fernandez-725880.html). Cita a Francisca Arcelus en Urretxu.
+
+### Cómo conseguir los nombres de la siguiente generación y las fechas exactas
+1. **Certificado literal de nacimiento de Luis Ramón Rodriguez Panadero (1909, Descargamaría)** — Registro Civil / Sede Electrónica del Ministerio de Justicia: suele incluir día/mes exactos y los **cuatro abuelos** (padres y segundos apellidos de **Ramón Rodriguez** y **Dolores Panadero**).
+2. **Expediente penitenciario `Caja 377, Signatura 35733`** (Archivo Histórico Provincial de Salamanca / Prisión Provincial de Salamanca): puede recoger día exacto de nacimiento, situación de los padres, nombres de los **3 hijos** y, ocasionalmente, fotografía de ficha.
+3. **Partida de matrimonio de Ramón Rodriguez y Dolores Panadero** — Parroquia de San Julián (Descargamaría), vía **Archivo Histórico Diocesano de Coria-Cáceres** (`solicitudes@diocesiscoriacaceres.es`).
+4. **Rama Del Bosque–Arcelus** — Preguntar a Milagros por el municipio exacto de Extremadura (o si vivió ya en Zumarraga en 1950 según F27) y nombres de hermanos; con ese municipio se puede pedir su certificado literal de nacimiento (que dará los apellidos completos y procedencia de **Teodosio** y **María**).
+
+### Criterio sobre retratos
+No se generan retratos inventados con IA ni se extraen fotos privadas de internet. El visor `Arbol_familiar.html` admite tanto carga local por navegador (`localStorage`) como una carpeta compartida `fotos/` mapeada en `PHOTO_FILES`.
