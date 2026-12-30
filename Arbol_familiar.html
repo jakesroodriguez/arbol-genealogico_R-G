@@ -414,7 +414,7 @@ h1,h2,h3,h4,p{margin:0}
     <footer class="colophon">
       <span data-i="private">Archivo familiar · Edición del 30 de diciembre de 2026</span>
       <span class="kbd-hint" data-i="kbd">Arrastrar para mover · <kbd>Ctrl</kbd>+rueda zoom · <kbd>0</kbd> ajustar · <kbd>Esc</kbd> cerrar ficha</span>
-      <span class="hint-text" data-i="hint">Testimonios familiares y fuentes históricas (F01–F45).</span>
+      <span class="hint-text" data-i="hint">Testimonios familiares y fuentes históricas (F01–F54).</span>
     </footer>
   </div>
 
@@ -442,7 +442,7 @@ const U = {
     legDash: 'Por verificar',
     fit: 'Ajustar',
     private: 'Archivo familiar · Edición del 30 de diciembre de 2026',
-    hint: 'Testimonios familiares y fuentes históricas (F01–F45).',
+    hint: 'Testimonios familiares y fuentes históricas (F01–F54).',
     search: 'Buscar en el árbol…',
     treeTitle: 'Árbol genealógico completo',
     treeHint: 'Toda la familia conocida unificada en un único árbol. Pulsa un nombre para abrir su ficha.',
@@ -472,12 +472,13 @@ const U = {
     gen2: 'Abuelos y tíos abuelos',
     gen1: 'Padres y tíos',
     gen0: 'Hijos y primos',
-    genF: 'F01',
+    genF: 'Pistas / F01',
     printTitle: 'Imprimir lámina',
     fullTitle: 'Pantalla completa',
     groupMain: 'Hijos',
     groupCousins: 'Primos · filiación por confirmar',
     groupF01: 'Otros familiares citados en F01 (rama materna · parentesco exacto por precisar)',
+    groupCadalso: 'Posibles familiares Rodriguez · Panadero en Cadalso (Cáceres · F46 · por verificar)',
     groupSibMaritxu: 'Posibles hermanos de Maritxu · revisar F16'
   },
   eu: {
@@ -488,7 +489,7 @@ const U = {
     legDash: 'Egiaztatzeko',
     fit: 'Doitu',
     private: 'Familia-artxiboa · 2026ko abenduaren 30eko edizioa',
-    hint: 'Familiaren lekukotasunak eta iturri historikoak (F01–F45).',
+    hint: 'Familiaren lekukotasunak eta iturri historikoak (F01–F54).',
     search: 'Bilatu zuhaitzean…',
     treeTitle: 'Zuhaitz genealogiko osoa',
     treeHint: 'Ezagutzen dugun familia osoa zuhaitz bakarrean batuta. Sakatu izen bat fitxa irekitzeko.',
@@ -518,12 +519,13 @@ const U = {
     gen2: 'Aitona-amonak eta osaba-izebak',
     gen1: 'Gurasoak eta osaba-izebak',
     gen0: 'Seme-alabak eta lehengusuak',
-    genF: 'F01',
+    genF: 'Aztarnak / F01',
     printTitle: 'Lamina inprimatu',
     fullTitle: 'Pantaila osoa',
     groupMain: 'Seme-alabak',
     groupCousins: 'Lehengusuak · filiazioa egiaztatzeko',
     groupF01: 'F01en aipatutako beste senide batzuk (amaren adarra · ahaidetasuna zehazteke)',
+    groupCadalso: 'Cadalsoko balizko Rodriguez · Panadero senideak (Cáceres · F46 · egiaztatzeko)',
     groupSibMaritxu: 'Maritxuren balizko anai-arrebak · F16 berrikusteko'
   }
 };
@@ -555,8 +557,31 @@ const S = {
   F27:['Otamotz n.º 039 · Comunión 1950','https://www.otamotz.eus/1950-urteko-jaunartzea-039-alea/'],
   F28:['Esquela de Román Rodriguez Fernández · Diario Vasco','https://esquelas.diariovasco.com/necrologicas/roman-rodriguez-fernandez-725880.html'],
   F44:['Matrimonio Arcelus en Itsaso · 1893 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343577&sacramento=m'],
-  F45:['Matrimonio Arcelus en Itsaso · 1898 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343593&sacramento=m']
+  F45:['Matrimonio Arcelus en Itsaso · 1898 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343593&sacramento=m'],
+  F46:['Listado Causa General · Cadalso (Cáceres)','http://heroesymartires.blogspot.com/2009/11/caceres.html'],
+  F47:['Ficha Salamanca · Gerardo Rodriguez Rodriguez (1902)','https://salamancamemoriayjusticia.org/vic_ver.asp?id=13153'],
+  F48:['Ficha Salamanca · Isidro Delgado Rodriguez (1882)','https://salamancamemoriayjusticia.org/vic_ver.asp?id=13146'],
+  F49:['Ficha Salamanca · Patricio Ángel Panadero (1898)','https://salamancamemoriayjusticia.org/vic_ver.asp?id=21653'],
+  F50:['Matrimonio Ramona Arcelus Lasa · Itsaso 1881 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343521&sacramento=m'],
+  F51:['Matrimonio Francisco Ygnacio Arcelus Lasa · Itsaso 1882 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343523&sacramento=m'],
+  F52:['Matrimonio Manuela Ygnacia Arcelus Eguizabal · Itsaso 1889 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343562&sacramento=m'],
+  F53:['Bautismo Maria Micaela Arcelus Lasa · Itsaso 1860 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1295377&sacramento=b'],
+  F54:['Bautismo Jose Maria Arcelus Tolosa · Itsaso 1899 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1558077&sacramento=b']
 };
+
+const PATERNAL_RECORDS = [
+  { branch:'Rodriguez · Calvo', place:'Cadalso, Cáceres', names:'Ramiro, Juan, Alfredo y Manuel Rodriguez Panadero', date:'Causa General (listado)', ref:'F46 · mismo doble apellido que Luis Ramón', url:'http://heroesymartires.blogspot.com/2009/11/caceres.html', note:'Mismo pueblo y apellidos exactos; el listado no indica padres ni fechas. Pendiente comprobar si son hermanos o primos.' },
+  { branch:'Rodriguez · Calvo', place:'Cadalso, Cáceres', names:'Eduardo Panadero Concepción', date:'Causa General (listado)', ref:'F46 · apellido Panadero en Cadalso', url:'http://heroesymartires.blogspot.com/2009/11/caceres.html', note:'Posible pariente materno de Luis Ramón por rama Panadero; sin filiación confirmada.' },
+  { branch:'Rodriguez · Calvo', place:'Descargamaría, Cáceres', names:'Isidro Delgado Rodriguez', date:'n. 1882 · Prisión 1937–1938', ref:'Salamanca id=13146 · matrícula 2977', url:'https://salamancamemoriayjusticia.org/vic_ver.asp?id=13146', note:'Hijo de Lucas Delgado y Regina Rodriguez; posible rama colateral Rodriguez en Descargamaría.' },
+  { branch:'Rodriguez · Calvo', place:'Descargamaría, Cáceres', names:'Gerardo Rodriguez Rodriguez', date:'n. 1902 · Prisión 1937–1938', ref:'Salamanca id=13153 · matrícula 2984', url:'https://salamancamemoriayjusticia.org/vic_ver.asp?id=13153', note:'Hijo de Juan Rodriguez y Dominica Rodriguez; no comparte padres con Luis Ramón.' },
+  { branch:'Rodriguez · Calvo', place:'Nuñomoral, Cáceres', names:'Patricio Ángel Panadero Domínguez', date:'n. 1898 · †20-08-1936', ref:'Salamanca id=21653 · Las Hurdes', url:'https://salamancamemoriayjusticia.org/vic_ver.asp?id=21653', note:'Hijo de Francisco Panadero y Rosa Domínguez; secretario de Ayuntamiento en la comarca vecina.' },
+  { branch:'Del Bosque · Arcelus', place:'San Bartolomé, Itsaso', names:'Maria Micaela Arcelus Lasa', date:'B 1860-12-19 · M 1893-06-23', ref:'DEAH/F06.100//2434/003-01 · T301/001-01', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1295377&sacramento=b', note:'Hija de Juan Martin Arcelus Aguirreurreta y Manuela Lasa Otaegui.' },
+  { branch:'Del Bosque · Arcelus', place:'San Bartolomé, Itsaso', names:'Ramona Arcelus Lasa × Francisco Lasa Elgarresta', date:'M 1881-09-26', ref:'DEAH/F06.100//T301/001-01 (f.43r, nº4)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343521&sacramento=m', note:'Casa Arcelus Lasa en Itsaso; vínculo con María Arcelus pendiente.' },
+  { branch:'Del Bosque · Arcelus', place:'San Bartolomé, Itsaso', names:'Francisco Ygnacio Arcelus Lasa × Agustina Mendia Mugica', date:'M 1882-02-14', ref:'DEAH/F06.100//T301/001-01 (f.43v, nº1)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343523&sacramento=m', note:'Línea Arcelus Lasa en Itsaso; vínculo con María Arcelus pendiente.' },
+  { branch:'Del Bosque · Arcelus', place:'San Bartolomé, Itsaso', names:'Manuela Ygnacia Arcelus Eguizabal × Jose Francisco Sarriegui', date:'M 1889-05-14', ref:'DEAH/F06.100//T301/001-01 (f.58v, nº2)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343562&sacramento=m', note:'Línea Arcelus Eguizabal en Itsaso.' },
+  { branch:'Del Bosque · Arcelus', place:'San Bartolomé, Itsaso', names:'Magdalena Arcelus Esquisabel × Juan Maria Gorrochategui', date:'M 1898-02-16', ref:'DEAH/F06.100//T301/001-01 (f.76r, nº1)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343593&sacramento=m', note:'Línea Arcelus Esquisabel en Itsaso.' },
+  { branch:'Del Bosque · Arcelus', place:'San Bartolomé, Itsaso', names:'Jose Maria Arcelus Tolosa', date:'B 1899-06-01', ref:'DEAH/F06.100//2435/001-01 (f.176r, nº11)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1558077&sacramento=b', note:'Hijo de Anacleto Arcelus Esquisabal y Pilar Tolosa Aramburu.' }
+];
 
 const PHOTO_FILES = {};
 
@@ -657,7 +682,12 @@ const entries = [
   ['ane','Ane Garcia','g','confirmed','Prima materna|Amaren aldeko lehengusina','Legazpi','Prima materna. Integrada junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusina. Nekane eta Unairekin kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1844,742]],
   ['luken','Luken Garcia','g','confirmed','Primo materno|Amaren aldeko lehengusua','Legazpi','Primo materno. Integrado junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusua. Nekane eta Unairekin kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[2040,742]],
 
-  // Sub-fila unificada F01 (parentesco exacto por precisar)
+  // Sub-fila unificada: pistas paternas en Cadalso (F46) + F01 maternos (parentesco exacto por precisar)
+  ['ramirorp','Ramiro Rodriguez Panadero','r','probable','Posible familiar de Luis Ramón|Luis Ramónen balizko senidea','Cadalso · F46','Coinciden los dos apellidos Rodriguez Panadero y la localidad de Cadalso (Cáceres) en el listado basado en la Causa General (F46). No indica padres ni fechas; pendiente verificar si era hermano o primo de Luis Ramón.|Rodriguez Panadero bi abizenak eta Cadalso herria bat datoz (F46). Ez ditu gurasoak edo datak adierazten; egiaztatzeko.',['F46'],[106,886]],
+  ['juanrp','Juan Rodriguez Panadero','r','probable','Posible familiar de Luis Ramón|Luis Ramónen balizko senidea','Cadalso · F46','Coinciden ambos apellidos Rodriguez Panadero y Cadalso (Cáceres) en el listado de la Causa General (F46). Sin nombres de padres ni fechas; filiación pendiente de comprobar.|Rodriguez Panadero bi abizenak eta Cadalso herria bat datoz (F46). Gurasoak eta datak falta dira; egiaztatzeko.',['F46'],[302,886]],
+  ['alfredorp','Alfredo Rodriguez Panadero','r','probable','Posible familiar de Luis Ramón|Luis Ramónen balizko senidea','Cadalso · F46','Coinciden ambos apellidos Rodriguez Panadero y Cadalso (Cáceres) en el listado de la Causa General (F46). Sin nombres de padres ni fechas; filiación pendiente de comprobar.|Rodriguez Panadero bi abizenak eta Cadalso herria bat datoz (F46). Gurasoak eta datak falta dira; egiaztatzeko.',['F46'],[498,886]],
+  ['manuelrp','Manuel Rodriguez Panadero','r','probable','Posible familiar de Luis Ramón|Luis Ramónen balizko senidea','Cadalso · F46','Coinciden ambos apellidos Rodriguez Panadero y Cadalso (Cáceres) en el listado de la Causa General (F46). Sin nombres de padres ni fechas; filiación pendiente de comprobar.|Rodriguez Panadero bi abizenak eta Cadalso herria bat datoz (F46). Gurasoak eta datak falta dira; egiaztatzeko.',['F46'],[694,886]],
+  ['eduardopc','Eduardo Panadero Concepción','r','probable','Posible rama Panadero|Balizko Panadero adarra','Cadalso · F46','Figura con el apellido Panadero en Cadalso (Cáceres) en el listado de la Causa General (F46). Sin filiación demostrada con Dolores Panadero.|Panadero abizenarekin ageri da Cadalson (F46). Dolores Panaderorekiko lotura frogatu gabe.',['F46'],[890,886]],
   ['goita','Goita','a','confirmed','Familia materna|Amaren aldeko familia','F01','Figura en la esquela familiar junto a Javier Telleria. Parentesco exacto pendiente.|Familiaren eskelan ageri da Javier Telleriarekin. Ahaidetasun zehatza falta da.',['F1'],[1750,886]],
   ['javier','Javier Telleria','a','confirmed','Familia materna|Amaren aldeko familia','F01','Aparece junto a Goita en la esquela de Gaspar.|Gasparren eskelan Goitarekin ageri da.',['F1'],[1946,886]],
   ['ana','Ana María','a','confirmed','Familia materna|Amaren aldeko familia','F01','Aparece con Alberto Elorza en la esquela familiar. Parentesco exacto pendiente.|Alberto Elorzarekin ageri da eskelan. Ahaidetasun zehatza falta da.',['F1'],[2158,886]],
@@ -675,6 +705,9 @@ const entries = [
   ['fermina','Fermina del Bosque Pascual','d','candidate','Candidata histórica|Hautagai historikoa','c. 1951–†15.11.2023 · Donostia','Falleció en Donostia a los 71 años; viuda de Rufino Hernández Zubiaurre; hijos María y Ion. Sin conexión demostrada con Milagros.|Donostian hil zen 71 urterekin; Rufino Hernández Zubiaurreren alarguna; seme-alabak María eta Ion. Lotura frogatu gabe.',['F8']],
   ['milagros50','Milagros Del Bosque (1950)','d','candidate','Pista fotográfica · Zumarraga|Argazki-aztarna · Zumarraga','1950 · Zumarraga','Citada en la Primera Comunión de 1950 en Zumarraga (Otamotz n.º 039, 1998), vecina de Itsaso. Edad compatible con nacer c. 1939; pendiente confirmar con Milagros.|1950eko Zumarragako jaunartzean aipatua (Otamotz, 039. alea, 1998), Itsasotik hurbil. Milagrosekin egiaztatzeke.',['F27']],
   ['franciscaa','Francisca Arcelus','d','candidate','Pista nominal · Urretxu|Izen-aztarna · Urretxu','Urretxu · †2015 (viudo)','Mencionada en la esquela de Román Rodriguez Fernández (Urretxu, 07-07-2015, 91 años). Coincidencia del apellido Arcelus en la zona, sin vínculo demostrado con María Arcelus.|Román Rodriguez Fernándezen eskelan aipatua (Urretxu, 2015-07-07, 91 urte). Arcelus abizenaren kointzidentzia, lotura frogatu gabe.',['F28']],
+  ['isidrodr','Isidro Delgado Rodriguez','r','candidate','Pista Descargamaría|Descargamaría aztarna','n. 1882 · Descargamaría','Hijo de Lucas Delgado y Regina Rodriguez; detenido 26-10-1937 (Salamanca id=13146). Posible rama colateral Rodriguez, sin vínculo probado.|Lucas Delgado eta Regina Rodriguezen semea (Salamanca id=13146). Lotura frogatu gabe.',['F48']],
+  ['gerardorr','Gerardo Rodriguez Rodriguez','r','candidate','Pista Descargamaría|Descargamaría aztarna','n. 1902 · Descargamaría','Hijo de Juan Rodriguez y Dominica Rodriguez (Salamanca id=13153). No comparte padres con Luis Ramón.|Juan Rodriguez eta Dominica Rodriguezen semea (Salamanca id=13153). Ez ditu Luis Ramónen guraso berak.',['F47']],
+  ['patriciopd','Patricio Ángel Panadero Domínguez','r','candidate','Pista Panadero · Cáceres|Panadero aztarna · Cáceres','1898–20-08-1936 · Nuñomoral','Hijo de Francisco Panadero y Rosa Domínguez; secretario de Ayuntamiento (Salamanca id=21653). Comarca vecina de Las Hurdes; sin vínculo probado.|Francisco Panadero eta Rosa Domínguezen semea (Salamanca id=21653). Lotura frogatu gabe.',['F49']],
   ['elias','Elías Carlos Beguiristain Ymaz','g','candidate','Candidato histórico|Hautagai historikoa','Villarreal de Urrechu · XIX','Matrimonio histórico con Tomasa. Sin vínculo probado con Gaspar.|Tomasarekin ezkontza historikoa. Gasparrekiko lotura frogatu gabe.',['F13']],
   ['tomasa','Tomasa Astaburuaga Elgarresta','g','candidate','Candidata histórica|Hautagai historikoa','Villarreal de Urrechu · XIX','Cónyuge de Elías Carlos en un índice de matrimonio.|Elías Carlosen ezkontidea, ezkontza-indizean.',['F13']],
   ['basilia','Basilia Juana Beguiristain Astaburuaga','g','candidate','Candidata histórica|Hautagai historikoa','14.06.1899','Hija de Elías y Tomasa según árbol de terceros; sin vínculo con nuestra familia.|Elías eta Tomasaren alaba hirugarrenen zuhaitz baten arabera; gure familiarekiko lotura frogatu gabe.',['F14']]
@@ -709,7 +742,7 @@ const genRows = [
   { y:470, code:'G2', key:'gen2' },
   { y:606, code:'G1', key:'gen1' },
   { y:742, code:'G0', key:'gen0' },
-  { y:886, code:'F01', key:'genF' }
+  { y:886, code:'Pistas', key:'genF' }
 ];
 
 let lang='es', view='tree', branch=null, scale=1, selected=null, lastFocus=null;
@@ -901,6 +934,7 @@ function buildTree(){
   const tags=[
     { x:1032, y:830, w:376, text:tr('groupMain'), cls:'' },
     { x:1844, y:830, w:376, text:tr('groupCousins'), cls:' dashed' },
+    { x:106,  y:862, w:964, text:tr('groupCadalso'), cls:' dashed' },
     { x:1750, y:862, w:784, text:tr('groupF01'), cls:' dashed' }
   ];
   for(const t of tags){
@@ -1002,6 +1036,24 @@ function buildArchive(){
       </div>
     </div>
     <div class="arch-section-title">
+      <h3>${es?'Registros y pistas verificados · Rama paterna (Cadalso, Descargamaría e Itsaso)':'Egiaztatutako erregistro eta aztarnak · Aitaren adarra (Cadalso, Descargamaría eta Itsaso)'}</h3>
+      <span>${PATERNAL_RECORDS.length} ${es?'entradas documentadas (pendientes de enlazar)':'dokumentatutako sarrera (lotzeko zain)'}</span>
+    </div>
+    <div class="arch-table-wrap">
+      <table class="arch-table">
+        <thead><tr><th>${es?'Rama':'Adarra'}</th><th>${es?'Lugar':'Lekua'}</th><th>${es?'Personas y notas':'Pertsonak eta oharrak'}</th><th>${es?'Fecha / evento':'Data / ekitaldia'}</th><th>${es?'Referencia':'Erreferentzia'}</th><th>${es?'Fuente':'Iturria'}</th></tr></thead>
+        <tbody>${PATERNAL_RECORDS.map(r=>`
+          <tr>
+            <td class="arch-gen" style="color:${r.branch.startsWith('Rodriguez')?'#8a4f2d':'#7c6a3e'}">${esc(r.branch)}</td>
+            <td>${esc(r.place)}</td>
+            <td><span class="arch-name">${esc(r.names)}</span><span class="arch-note">${esc(r.note)}</span></td>
+            <td>${esc(r.date)}</td>
+            <td class="arch-ref">${esc(r.ref)}</td>
+            <td><a class="arch-link" href="${r.url}" target="_blank" rel="noopener noreferrer">${es?'Ver ↗':'Ikusi ↗'}</a></td>
+          </tr>`).join('')}</tbody>
+      </table>
+    </div>
+    <div class="arch-section-title">
       <h3>${es?'Cadena documental verificada hasta ~1700 · Ataun (DEAH)':'1700 arteko kate dokumental egiaztatua · Ataun (DEAH)'}</h3>
       <span>${ARCHIVE_1700.length} ${es?'partidas oficiales en San Martín de Tours':'agiri ofizial San Martin Tourseko parrokian'}</span>
     </div>
@@ -1024,7 +1076,7 @@ function buildArchive(){
 function updateCounts(){
   const all=Object.values(P);
   $('c-tree').textContent=all.filter(p=>p.xy).length;
-  $('c-arch').textContent=ARCHIVE_1700.length+all.filter(p=>p.s==='candidate').length;
+  $('c-arch').textContent=PATERNAL_RECORDS.length+ARCHIVE_1700.length+all.filter(p=>p.s==='candidate').length;
 }
 
 function setScale(s, anchor){

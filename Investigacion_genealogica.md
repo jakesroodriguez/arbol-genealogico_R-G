@@ -265,3 +265,31 @@ Por indicación expresa de la familia, **las dos ramas (paterna y materna) deben
   - Asimismo, la pista **F27** (*Otamotz* n.º 039, Primera Comunión de `Milagros Del Bosque` en Zumarraga, 1950) cobra mucho sentido por la cercanía entre Itsaso y Zumarraga (pendiente de confirmar con ella).
 - **Revisión de la esquela F16 (`Hoja del Lunes`, 11-09-1978):** retirada de las fichas directas de **Maritxu Beguiristain** y **Luis Garcia** por indicación familiar (*la viuda de Manuel Garate que figura en F16 no corresponde a esta Maritxu, viuda de Luis Garcia*). El PDF escaneado de `w390w.gipuzkoa.net` ocupa 86 MB sin capa de texto legible automáticamente, por lo que **Francisca** y **Eulogio Beguiristain Ocáriz** quedan integrados con línea discontinua pendiente de verificar manualmente.
 - **Unificación estructural del visor (`Arbol_familiar.html`):** eliminadas la pestaña `Familia` y la tabla inferior `Familia ampliada`. Los **42 integrantes conocidos** (incluidos **Ramón Rodriguez del Bosque**, **Virginia**, **Nekane**, **Unai**, **Ane**, **Luken**, **María Luisa**, **Miguel Urteaga**, **Jesús Mari**, **Arantxa de la Piedad**, **Aurora**, **Fernando Regorigo**, **M.ª Ángeles Garmendia**, **Goita**, **Javier Telleria**, **Ana María**, **Alberto Elorza**, **Francisca**, **Eulogio** y el hueco documentado de los **2 hermanos/as por identificar** de F19) aparecen unificados en un único árbol vectorial. La segunda pestaña (`Archivo e investigación`) agrupa la comparativa paralela hasta 1700, las 27 partidas oficiales `DEAH` de Ataun (`1712–1861`) y las 14 pistas históricas no vinculadas.
+
+
+## Novena ronda / Bederatzigarren ikerketa-txanda (ampliación de la rama paterna: Cadalso, Descargamaría e Itsaso)
+Se ha profundizado específicamente en las dos ramas paternas (**Rodriguez · Calvo** y **Del Bosque · Arcelus**) sin inventar vínculos no probados.
+
+### 1. Rama `Rodriguez · Calvo` — `Cadalso` y `Descargamaría` (`F46`–`F49`)
+- **Hallazgo principal (`F46`, Causa General — *Los otros nombres: Cáceres*):** en el mismo pueblo diminuto de **Cadalso (Cáceres)** donde residía **Luis Ramón Rodriguez Panadero**, constan **cuatro personas con el mismo doble apellido exacto `Rodriguez Panadero`** y una más con el apellido `Panadero`:
+  - `Ramiro Rodriguez Panadero`
+  - `Juan Rodriguez Panadero`
+  - `Alfredo Rodriguez Panadero`
+  - `Manuel Rodriguez Panadero`
+  - `Eduardo Panadero Concepción`
+  - *Nota de rigor:* el listado no consigna nombres de padres ni fechas, por lo que se representan con línea discontinua (`por verificar`) en el árbol unificado y en `Archivo e investigación`. **No se afirman como hermanos confirmados** hasta consultar el Registro Civil o las actas originales de la Causa General.
+- **Nuevos registros de Salamanca Memoria y Justicia (`vic.asp`, `F47`–`F49`):**
+  - **F47.** `Gerardo Rodriguez Rodriguez` (n. `1902`, Descargamaría; hijo de `Juan Rodriguez` y `Dominica Rodriguez`, matrícula `2984`, [id=13153](https://salamancamemoriayjusticia.org/vic_ver.asp?id=13153)) — descartado como hermano directo de Luis Ramón por tener distintos padres.
+  - **F48.** `Isidro Delgado Rodriguez` (n. `1882`, Descargamaría; hijo de `Lucas Delgado` y `Regina Rodriguez`, matrícula `2977`, [id=13146](https://salamancamemoriayjusticia.org/vic_ver.asp?id=13146)) — posible rama colateral `Rodriguez` en Descargamaría.
+  - **F49.** `Patricio Ángel Panadero Domínguez` (n. `1898`, Nuñomoral — comarca vecina de Las Hurdes; hijo de `Francisco Panadero` y `Rosa Domínguez`; fusilado `20-08-1936`, [id=21653](https://salamancamemoriayjusticia.org/vic_ver.asp?id=21653)) — posible rama `Panadero` en el norte de Cáceres, sin vínculo probado.
+- **Contexto temporal relevante para `F19`:** otros dos vecinos de Descargamaría (Alfonso y Pablo Garcia Roldán, `id=19537` y `19539`) ingresaron en la Prisión Provincial de Salamanca el `12-10-1946`, apenas tres días antes del ingreso de **Luis Ramón Rodriguez Panadero** (`15-10-1946`), y Macario Roldán Hernández (`id=18818`) ingresó en `07-02-1946` antes de pasar a Madrid. *(Contexto histórico de la posguerra en la Sierra de Gata; sin vínculo familiar afirmado.)*
+
+### 2. Rama `Del Bosque · Arcelus` — `San Bartolomé de Itsaso` (`DEAH`, `F44`–`F45`, `F50`–`F54`)
+Al confirmar la familia que **Milagros** y **María Arcelus** son de **Itsaso (Ezkio-Itsaso), Gipuzkoa**, se documentan las principales líneas `Arcelus` de la parroquia de **San Bartolomé de Itsaso** entre `1860` y `1899` (justo antes del corte público de `1900` en `DEAH`, época en la que debió nacer María Arcelus):
+- **F50.** `1881-09-26`: Ramona Arcelus Lasa × Francisco Lasa Elgarresta (`DEAH/F06.100//T301/001-01, f.43r, nº4`, [id=1343521](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343521&sacramento=m)).
+- **F51.** `1882-02-14`: Francisco Ygnacio Arcelus Lasa × Agustina Mendia Mugica (`DEAH/F06.100//T301/001-01, f.43v, nº1`, [id=1343523](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343523&sacramento=m)).
+- **F52.** `1889-05-14`: Manuela Ygnacia Arcelus Eguizabal × Jose Francisco Sarriegui Mendia (`DEAH/F06.100//T301/001-01, f.58v, nº2`, [id=1343562](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343562&sacramento=m)).
+- **F53.** `1860-12-19`: Maria Micaela Arcelus Lasa, hija de **Juan Martin Arcelus Aguirreurreta** y **Manuela Lasa Otaegui** (`DEAH/F06.100//2434/003-01, f.135r, nº20`, [id=1295377](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1295377&sacramento=b)). *(También casada en `F44`, `1893-06-23`.)*
+- **F54.** `1899-06-01`: Jose Maria Arcelus Tolosa, hijo de **Anacleto Arcelus Esquisabal** y **Pilar Tolosa Aramburu** (`DEAH/F06.100//2435/001-01, f.176r, nº11`, [id=1558077](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1558077&sacramento=b)).
+- *(No se ha incluido ningún teléfono ni dirección particular de directorios comerciales modernos.)*
+- **Siguiente paso decisivo:** en cuanto se confirme el **segundo apellido** o los padres de **María Arcelus** (en casa o en el Registro Civil de Ezkio-Itsaso), se podrá conectar inmediatamente con la casa `Arcelus` exacta de Itsaso y retroceder también hasta **1700** en paralelo con Ataun.
