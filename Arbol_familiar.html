@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Raíces · Sustraiak — Familia Rodríguez García</title>
+<title>Raíces · Sustraiak — Familia Rodriguez Garcia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
@@ -231,7 +231,6 @@ h1,h2,h3,h4,p{margin:0}
 .legend{
   display:inline-flex;align-items:center;gap:12px;
   font-size:11.5px;color:var(--muted);
-  padding-left:14px;border-left:1px solid var(--rule);
 }
 .leg-item{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .leg-item svg{width:22px;height:8px;overflow:visible}
@@ -508,8 +507,8 @@ h1,h2,h3,h4,p{margin:0}
 }
 .ext-grid{
   display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:24px;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:28px;
 }
 .ext-col h4{
   display:flex;align-items:center;gap:8px;
@@ -811,7 +810,7 @@ h1,h2,h3,h4,p{margin:0}
     <div class="monogram" aria-hidden="true">R·G</div>
     <div class="brand-text">
       <h1>Raíces<span class="sep">·</span>Sustraiak</h1>
-      <div class="brand-sub" data-i="subtitle">Familia Rodríguez García · Archivo genealógico</div>
+      <div class="brand-sub" data-i="subtitle">Familia Rodriguez Garcia · Archivo genealógico</div>
     </div>
   </div>
   <div class="mast-actions">
@@ -849,10 +848,6 @@ h1,h2,h3,h4,p{margin:0}
         <span class="view-hint" id="panelmeta">Selecciona cualquier nombre para abrir su ficha al lado.</span>
       </div>
       <div class="toolbar-right" id="treecontrols">
-        <label class="check-opt">
-          <input id="hyp" type="checkbox" checked>
-          <span data-i="hyp">Hipótesis s. XIX</span>
-        </label>
         <div class="legend" aria-hidden="true">
           <span class="leg-item"><svg viewBox="0 0 22 8"><line x1="0" y1="4" x2="22" y2="4" stroke="#6e685a" stroke-width="1.5"/></svg><span data-i="legSolid">Confirmado</span></span>
           <span class="leg-item"><svg viewBox="0 0 22 8"><line x1="0" y1="4" x2="22" y2="4" stroke="#9d8858" stroke-width="1.5" stroke-dasharray="4 3"/></svg><span data-i="legDash">Por verificar</span></span>
@@ -912,11 +907,10 @@ const BOARD_W = 1790, BOARD_H = 870;
 
 const U = {
   es: {
-    subtitle: 'Familia Rodríguez García · Archivo genealógico',
+    subtitle: 'Familia Rodriguez Garcia · Archivo genealógico',
     tree: 'Árbol',
     people: 'Familia',
     candidates: 'Investigación histórica',
-    hyp: 'Hipótesis s. XIX',
     legSolid: 'Confirmado',
     legDash: 'Por verificar',
     fit: 'Ajustar',
@@ -945,7 +939,7 @@ const U = {
     localPhoto: 'Solo se guarda en este navegador.',
     none: 'No hay coincidencias para esa búsqueda.',
     extPaternal: 'Rama paterna',
-    extGarcia: 'Rama García · Beguiristain',
+    extGarcia: 'Rama Garcia · Beguiristain',
     extRegorigo: 'Rama Regorigo · De la Fuente',
     pendingTag: 'Por verificar',
     gen5: 'Tatarabuelos',
@@ -960,11 +954,10 @@ const U = {
     groupCousins: 'Primos · filiación por confirmar'
   },
   eu: {
-    subtitle: 'Rodríguez García familia · Artxibo genealogikoa',
+    subtitle: 'Rodriguez Garcia familia · Artxibo genealogikoa',
     tree: 'Zuhaitza',
     people: 'Familia',
     candidates: 'Ikerketa historikoa',
-    hyp: 'XIX. m. hipotesiak',
     legSolid: 'Baieztatua',
     legDash: 'Egiaztatzeko',
     fit: 'Doitu',
@@ -993,7 +986,7 @@ const U = {
     localPhoto: 'Nabigatzaile honetan bakarrik gordetzen da.',
     none: 'Ez dago bilaketarekin bat datorren emaitzarik.',
     extPaternal: 'Aitaren adarra',
-    extGarcia: 'García · Beguiristain adarra',
+    extGarcia: 'Garcia · Beguiristain adarra',
     extRegorigo: 'Regorigo · De la Fuente adarra',
     pendingTag: 'Egiaztatzeko',
     gen5: 'Herenaitonen gurasoak',
@@ -1010,9 +1003,9 @@ const U = {
 };
 
 const branches = [
-  { id:'r', name:'Rodríguez · Calvo', place:'Cadalso / Descargamaría', color:'#8a4f2d', x:104 },
+  { id:'r', name:'Rodriguez · Calvo', place:'Cadalso / Descargamaría', color:'#8a4f2d', x:104 },
   { id:'d', name:'Del Bosque · Arcelus', place:'Extremadura', color:'#7c6a3e', x:524 },
-  { id:'g', name:'García · Beguiristain', place:'Urretxu / Zumarraga / Ataun', color:'#2f5d47', x:944 },
+  { id:'g', name:'Garcia · Beguiristain', place:'Urretxu / Zumarraga / Ataun', color:'#2f5d47', x:944 },
   { id:'a', name:'Regorigo · De la Fuente', place:'Coca, Segovia', color:'#3f5866', x:1364 }
 ];
 
@@ -1038,47 +1031,47 @@ const S = {
 // [id, nombre, rama, estado, relación ES|EU, fecha/lugar, descripción ES|EU, fuentes, [x, y], extGroup]
 const entries = [
   // G5
-  ['bern','Bernardo Beguiristain Dorronsoro','g','probable','Posible antepasado|Balizko arbasoa','Siglo XIX','Padre de José Martín según su bautismo de 1868. La conexión con nuestra familia depende de confirmar a Maritxu.|José Martinen aita, 1868ko bataioaren arabera. Gure familiarekiko lotura Maritxuren filiazioaren menpe dago.',['F21'],[944,62]],
-  ['carmen','María Carmen Arratibel Barandiaran','g','probable','Posible antepasada|Balizko arbasoa','Siglo XIX','Madre de José Martín según su bautismo. No se conoce su fecha de nacimiento.|José Martinen ama, bataioaren arabera. Jaiotza-data ezezaguna.',['F21'],[1146,62]],
+  ['bern','Bernardo Beguiristain Dorronsoro','g','confirmed','Antepasado|Arbasoa','Siglo XIX','Padre de José Martín según su bautismo de 1868 (F21). Línea confirmada por la familia.|José Martinen aita, 1868ko bataioaren arabera (F21). Familiak baieztatutako lerroa.',['F21'],[944,62]],
+  ['carmen','María Carmen Arratibel Barandiaran','g','confirmed','Antepasada|Arbasoa','Siglo XIX','Madre de José Martín según su bautismo (F21). Línea confirmada por la familia.|José Martinen ama, bataioaren arabera (F21). Familiak baieztatutako lerroa.',['F21'],[1146,62]],
   // G4
-  ['ramonold','Ramón Rodríguez','r','confirmed','Tatarabuelo|Herenaitona','Siglos XIX–XX','Padre de Luis Ramón Rodríguez Panadero según F19. No confundir con su nieto Ramón Rodríguez Calvo.|Luis Ramón Rodríguezen aita, F19ren arabera. Ez nahastu Ramón Rodríguez Calvo bilobarekin.',['F19'],[104,198]],
+  ['ramonold','Ramón Rodriguez','r','confirmed','Tatarabuelo|Herenaitona','Siglos XIX–XX','Padre de Luis Ramón Rodriguez Panadero según F19. No confundir con su nieto Ramón Rodriguez Calvo.|Luis Ramón Rodriguezen aita, F19ren arabera. Ez nahastu Ramón Rodriguez Calvo bilobarekin.',['F19'],[104,198]],
   ['dolores','Dolores Panadero','r','confirmed','Tatarabuela|Herenamona','Siglos XIX–XX','Madre de Luis Ramón según el expediente histórico. Falta su fecha de nacimiento.|Luis Ramónen ama, artxibo historikoaren arabera. Jaiotza-data falta da.',['F19'],[306,198]],
-  ['jose','José Martín Beguiristain Arratibel','g','probable','Posible tatarabuelo|Balizko herenaitona','02.08.1868 · Ataun','Bautizado en San Martín de Tours, Ataun, hijo de Bernardo y María Carmen. Se casó con Cecilia el 20.08.1895 en Zumarraga. Su filiación con Maritxu debe comprobarse.|Ataungo San Martin Tourseko parrokian bataiatua, Bernardo eta María Carmenen semea. Ceciliarekin ezkondu zen 1895-08-20an Zumarragan. Maritxurekiko lotura egiaztatzeke.',['F21','F22','F17'],[944,198]],
-  ['cecilia','Cecilia Ocáriz Alcorta','g','probable','Posible tatarabuela|Balizko herenamona','20.08.1895 · Zumarraga','Matrimonio con José Martín en Nuestra Señora de la Asunción. El índice no indica sus padres ni nacimiento.|José Martinekin ezkondu zen Andre Maria Jasokundeko parrokian. Indizeak ez ditu gurasoak edo jaiotza adierazten.',['F22','F17'],[1146,198]],
+  ['jose','José Martín Beguiristain Arratibel','g','confirmed','Tatarabuelo|Herenaitona','02.08.1868 · Ataun','Bautizado en San Martín de Tours, Ataun, hijo de Bernardo y María Carmen. Se casó con Cecilia el 20.08.1895 en Zumarraga. Filiación con Maritxu confirmada por la familia.|Ataungo San Martin Tourseko parrokian bataiatua, Bernardo eta María Carmenen semea. Ceciliarekin ezkondu zen 1895-08-20an Zumarragan. Maritxurekiko lotura familiak baieztatua.',['F21','F22','F17'],[944,198]],
+  ['cecilia','Cecilia Ocáriz Alcorta','g','confirmed','Tatarabuela|Herenamona','20.08.1895 · Zumarraga','Matrimonio con José Martín en Nuestra Señora de la Asunción. El índice no indica sus padres ni nacimiento. Filiación con Maritxu confirmada por la familia.|José Martinekin ezkondu zen Andre Maria Jasokundeko parrokian. Indizeak ez ditu gurasoak edo jaiotza adierazten. Maritxurekiko lotura familiak baieztatua.',['F22','F17'],[1146,198]],
   // G3
-  ['luisr','Luis Ramón Rodríguez Panadero','r','confirmed','Bisabuelo|Birraitona','1909 · Descargamaría','Nació en Descargamaría, Cáceres; residió en Cadalso de Gata. Jornalero. Esposo de Felícitas y padre de tres hijos según la ficha histórica. La familia confirma sus apellidos y el de su hijo Ramón.|Descargamarían (Cáceres) jaioa; Cadalso de Gatan bizi zen. Jornalaria. Felícitasen senarra; hiru seme-alaba zituen fitxaren arabera. Familiak abizenak baieztatu ditu.',['F19'],[104,334]],
+  ['luisr','Luis Ramón Rodriguez Panadero','r','confirmed','Bisabuelo|Birraitona','1909 · Descargamaría','Nació en Descargamaría, Cáceres; residió en Cadalso de Gata. Jornalero. Esposo de Felícitas y padre de tres hijos según la ficha histórica. La familia confirma sus apellidos y el de su hijo Ramón.|Descargamarían (Cáceres) jaioa; Cadalso de Gatan bizi zen. Jornalaria. Felícitasen senarra; hiru seme-alaba zituen fitxaren arabera. Familiak abizenak baieztatu ditu.',['F19'],[104,334]],
   ['felicitas','Felícitas Calvo','r','confirmed','Bisabuela|Birramona','Cadalso de Gata','Esposa de Luis Ramón y madre de Ramón según familia y cruce documental. Segundo apellido pendiente.|Luis Ramónen emaztea eta Ramónen ama, familiaren eta dokumentuen arabera. Bigarren abizena falta da.',['F19'],[306,334]],
   ['teodosio','Teodosio del Bosque','d','confirmed','Bisabuelo|Birraitona','Extremadura (?)','Padre de Milagros confirmado por familia. Del Bosque se deduce de su hija. Municipio y segundo apellido desconocidos.|Milagrosen aita, familiak baieztatua. Del Bosque abizena alabatik ondorioztatua. Herria eta bigarren abizena ezezagunak.',[],[524,334]],
   ['maria','María Arcelus (?)','d','confirmed','Bisabuela|Birramona','Extremadura (?)','Madre de Milagros por testimonio familiar. Arcelus es una deducción por el segundo apellido de su hija.|Milagrosen ama, familiaren lekukotasunaren arabera. Arcelus abizena alabatik ondorioztatu da.',[],[726,334]],
-  ['luisg','Luis García','g','confirmed','Bisabuelo|Birraitona','Gipuzkoa (?)','Padre de Gaspar, confirmado por familia. Una esquela de 1978 menciona a Luis García junto con Maritxu. Segundo apellido pendiente.|Gasparren aita, familiak baieztatua. 1978ko eskelak Luis García eta Maritxu aipatzen ditu. Bigarren abizena falta da.',['F16'],[944,334]],
-  ['maritxu','Maritxu Beguiristain','g','confirmed','Bisabuela|Birramona','Gipuzkoa (?)','Madre de Gaspar. Posible segundo apellido Ocáriz: una esquela de 1978 menciona a Maritxu y Luis García. Falta confirmar que sus padres eran José Martín y Cecilia.|Gasparren ama. Ocáriz izan daiteke bigarren abizena: 1978ko eskelak Maritxu eta Luis García aipatzen ditu. José Martín eta Cecilia gurasoak zirela egiaztatu behar da.',['F16','F17'],[1146,334]],
-  ['lorenzo','Lorenzo Regorigo','a','confirmed','Bisabuelo|Birraitona','Coca (?)','Padre de Angélica según familia. Un posible homónimo, Lorenzo Regorigo Rodríguez, aparece en el BOE de 1939 como resinero; identificación pendiente.|Angélicaren aita, familiaren arabera. Lorenzo Regorigo Rodríguez izeneko pertsona bat 1939ko BOEn ageri da erretxinagile gisa; nortasuna egiaztatzeko.',['F18'],[1364,334]],
+  ['luisg','Luis Garcia','g','confirmed','Bisabuelo|Birraitona','Gipuzkoa (?)','Padre de Gaspar, confirmado por familia. Una esquela de 1978 menciona a Luis Garcia junto con Maritxu. Segundo apellido pendiente.|Gasparren aita, familiak baieztatua. 1978ko eskelak Luis Garcia eta Maritxu aipatzen ditu. Bigarren abizena falta da.',['F16'],[944,334]],
+  ['maritxu','Maritxu Beguiristain','g','confirmed','Bisabuela|Birramona','Gipuzkoa (?)','Madre de Gaspar. Hija de José Martín Beguiristain Arratibel y Cecilia Ocáriz Alcorta (confirmado por la familia; cruce con F16 y F17).|Gasparren ama. José Martín Beguiristain Arratibel eta Cecilia Ocáriz Alcortaren alaba (familiak baieztatua; F16 eta F17 iturriekin gurutzatuta).',['F16','F17'],[1146,334]],
+  ['lorenzo','Lorenzo Regorigo','a','confirmed','Bisabuelo|Birraitona','Coca (?)','Padre de Angélica según familia. Un posible homónimo, Lorenzo Regorigo Rodriguez, aparece en el BOE de 1939 como resinero; identificación pendiente.|Angélicaren aita, familiaren arabera. Lorenzo Regorigo Rodriguez izeneko pertsona bat 1939ko BOEn ageri da erretxinagile gisa; nortasuna egiaztatzeko.',['F18'],[1364,334]],
   ['primitiva','Primitiva de la Fuente','a','confirmed','Bisabuela|Birramona','Coca (?)','Madre de Angélica según familia. Segundo apellido y fechas pendientes.|Angélicaren ama, familiaren arabera. Bigarren abizena eta datak falta dira.',[],[1566,334]],
   // G2
-  ['ramon','Ramón Rodríguez Calvo','r','confirmed','Abuelo paterno|Aitaren aldeko aitona','Extremadura (?)','Fallecido. Hijo de Luis Ramón Rodríguez Panadero y Felícitas Calvo. Su segundo apellido ha sido confirmado por la familia.|Hila. Luis Ramón Rodríguez Panadero eta Felícitas Calvoren semea. Familiak bigarren abizena baieztatu du.',['F19'],[205,470]],
-  ['milagros','Milagros del Bosque Arcelus','d','confirmed','Abuela paterna|Aitaren aldeko amona','c. 1939 · Extremadura','Nació en Extremadura, según familia. Hija de Teodosio y María. Municipio de nacimiento pendiente.|Extremaduran jaioa, familiaren arabera. Teodosio eta Maríaren alaba. Jaioterria zehazteke.',[],[625,470]],
-  ['gaspar','Gaspar García Beguiristain','g','confirmed','Abuelo materno|Amaren aldeko aitona','1946/47–2023 · Urretxu','Probablemente nacido en Urretxu o Zumarraga. Falleció el 9 de febrero de 2023, a los 76 años. Hijo de Luis García y Maritxu.|Urretxun edo Zumarragan jaioa, ziurrenik. 2023ko otsailaren 9an hil zen, 76 urterekin. Luis García eta Maritxuren semea.',['F1'],[1045,470]],
+  ['ramon','Ramón Rodriguez Calvo','r','confirmed','Abuelo paterno|Aitaren aldeko aitona','Extremadura (?)','Fallecido. Hijo de Luis Ramón Rodriguez Panadero y Felícitas Calvo. Padre de Juan Luis y Ramón Rodriguez del Bosque. Su segundo apellido ha sido confirmado por la familia.|Hila. Luis Ramón Rodriguez Panadero eta Felícitas Calvoren semea. Juan Luis eta Ramón Rodriguez del Bosqueren aita. Familiak bigarren abizena baieztatu du.',['F19'],[205,470]],
+  ['milagros','Milagros del Bosque Arcelus','d','confirmed','Abuela paterna|Aitaren aldeko amona','c. 1939 · Extremadura','Nació en Extremadura, según familia. Hija de Teodosio y María. Madre de Juan Luis y Ramón Rodriguez del Bosque. Municipio de nacimiento pendiente.|Extremaduran jaioa, familiaren arabera. Teodosio eta Maríaren alaba. Juan Luis eta Ramón Rodriguez del Bosqueren ama. Jaioterria zehazteke.',[],[625,470]],
+  ['gaspar','Gaspar Garcia Beguiristain','g','confirmed','Abuelo materno|Amaren aldeko aitona','1946/47–2023 · Urretxu','Probablemente nacido en Urretxu o Zumarraga. Falleció el 9 de febrero de 2023, a los 76 años. Hijo de Luis Garcia y Maritxu.|Urretxun edo Zumarragan jaioa, ziurrenik. 2023ko otsailaren 9an hil zen, 76 urterekin. Luis Garcia eta Maritxuren semea.',['F1'],[1045,470]],
   ['angelica','Angélica Regorigo de la Fuente','a','confirmed','Abuela materna|Amaren aldeko amona','c. 1951 · Coca','Nacida en Coca, Segovia. Hija de Lorenzo y Primitiva. Segundo apellido deducido de su madre y fuentes familiares.|Cocan (Segovia) jaioa. Lorenzo eta Primitivaren alaba. Bigarren abizena amarengandik eta familiaren iturrietatik ondorioztatu da.',['F1','F2'],[1465,470]],
-  // G1 — Padres y tíos maternos integrados
-  ['juan','Juan Luis Rodríguez del Bosque','r','confirmed','Padre|Aita','Urretxu','Hijo de Ramón y Milagros.|Ramón eta Milagrosen semea.',[],[723,606]],
-  ['josune','Josune García Regorigo','g','confirmed','Madre|Ama','Urretxu','Hija de Gaspar y Angélica. Segundo apellido deducido.|Gaspar eta Angélicaren alaba. Bigarren abizena ondorioztatua.',['F1'],[925,606]],
+  // G1 — Tíos paternos, padres y tíos maternos integrados
+  ['virginia','Virginia','r','confirmed','Tía paterna|Aitaren aldeko izeba','','Tía paterna, mujer de Ramón Rodriguez del Bosque. Apellidos pendientes.|Aitaren aldeko izeba, Ramón Rodriguez del Bosqueren emaztea. Abizenak falta dira.',[],[104,606]],
+  ['tioR','Ramón Rodriguez del Bosque','r','confirmed','Tío paterno|Aitaren aldeko osaba','Urretxu (?)','Hermano de Juan Luis Rodriguez del Bosque y esposo de Virginia. Hijo de Ramón Rodriguez Calvo y Milagros del Bosque Arcelus.|Juan Luis Rodriguez del Bosqueren anaia eta Virginiaren senarra. Ramón Rodriguez Calvo eta Milagros del Bosque Arcelusen semea.',[],[306,606]],
+  ['juan','Juan Luis Rodriguez del Bosque','r','confirmed','Padre|Aita','Urretxu','Padre de Jakes y Nahia. Hijo de Ramón Rodriguez Calvo y Milagros del Bosque Arcelus; hermano de Ramón Rodriguez del Bosque.|Jakes eta Nahiaren aita. Ramón Rodriguez Calvo eta Milagros del Bosque Arcelusen semea; Ramón Rodriguez del Bosqueren anaia.',[],[723,606]],
+  ['josune','Josune Garcia Regorigo','g','confirmed','Madre|Ama','Urretxu','Hija de Gaspar y Angélica. Segundo apellido deducido.|Gaspar eta Angélicaren alaba. Bigarren abizena ondorioztatua.',['F1'],[925,606]],
   ['nekane','Nekane','g','confirmed','Tía materna|Amaren aldeko izeba','Urretxu (?)','Aparece junto a Unai en la esquela de Gaspar (F01). Sus apellidos y la filiación exacta respecto a Gaspar y Angélica quedan representados con línea discontinua hasta confirmarlos.|Gasparren eskelan (F01) Unairekin batera ageri da. Abizenak eta Gasparrekiko eta Angélicarekiko filiazio zehatza lerro etenez adierazten dira, egiaztatu arte.',['F1'],[1255,606]],
   ['unai','Unai','g','confirmed','Tío materno|Amaren aldeko osaba','F01','Pareja de Nekane según la esquela de Gaspar (F01). Apellidos pendientes.|Nekaneren bikotea Gasparren eskelaren arabera (F01). Abizenak falta dira.',['F1'],[1457,606]],
   // G0 — Hijos y primos integrados
-  ['jakes','Jakes Rodríguez García','r','confirmed','Hijo|Semea','2012 · Urretxu','Hijo de Juan Luis y Josune. Promotor del archivo familiar.|Juan Luis eta Josuneren semea. Familia-artxiboaren sustatzailea.',[],[723,742]],
-  ['nahia','Nahia Rodríguez García','g','confirmed','Hija|Alaba','Urretxu','Hija de Juan Luis y Josune. Hermana de Jakes.|Juan Luis eta Josuneren alaba. Jakesen arreba.',[],[925,742]],
-  ['ane','Ane García','g','confirmed','Prima materna|Amaren aldeko lehengusina','Legazpi','Prima materna. Integrada en el árbol junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusina. Zuhaitzean Nekane eta Unairekin batera kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1255,742]],
-  ['luken','Luken García','g','confirmed','Primo materno|Amaren aldeko lehengusua','Legazpi','Primo materno. Integrado en el árbol junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusua. Zuhaitzean Nekane eta Unairekin batera kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1457,742]],
+  ['jakes','Jakes Rodriguez Garcia','r','confirmed','Hijo|Semea','2012 · Urretxu','Hijo de Juan Luis y Josune. Promotor del archivo familiar.|Juan Luis eta Josuneren semea. Familia-artxiboaren sustatzailea.',[],[723,742]],
+  ['nahia','Nahia Rodriguez Garcia','g','confirmed','Hija|Alaba','Urretxu','Hija de Juan Luis y Josune. Hermana de Jakes.|Juan Luis eta Josuneren alaba. Jakesen arreba.',[],[925,742]],
+  ['ane','Ane Garcia','g','confirmed','Prima materna|Amaren aldeko lehengusina','Legazpi','Prima materna. Integrada en el árbol junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusina. Zuhaitzean Nekane eta Unairekin batera kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1255,742]],
+  ['luken','Luken Garcia','g','confirmed','Primo materno|Amaren aldeko lehengusua','Legazpi','Primo materno. Integrado en el árbol junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusua. Zuhaitzean Nekane eta Unairekin batera kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1457,742]],
 
   // Familia ampliada (restante)
-  ['tioR','Ramón Rodríguez','r','confirmed','Tío paterno|Aitaren aldeko osaba','','Tío de Jakes por la rama paterna. Segundo apellido pendiente.|Jakesen aitaren aldeko osaba. Bigarren abizena falta da.',[],null,'paternal'],
-  ['virginia','Virginia','d','confirmed','Tía paterna|Aitaren aldeko izeba','','Tía paterna. Apellidos y filiación pendientes.|Aitaren aldeko izeba. Abizenak eta ahaidetasun zehatza falta dira.',[],null,'paternal'],
   ['ml','María Luisa','g','confirmed','Hermana de Gaspar|Gasparren arreba','','Figura como hermana de Gaspar, junto a Miguel Urteaga.|Gasparren arreba gisa ageri da, Miguel Urteagarekin.',['F1'],null,'garcia'],
   ['miguelu','Miguel Urteaga','g','confirmed','Familia materna|Amaren aldeko familia','','Aparece junto a María Luisa en la esquela.|Eskelan María Luisarekin ageri da.',['F1'],null,'garcia'],
   ['jesus','Jesús Mari','g','confirmed','Hermano de Gaspar|Gasparren anaia','','Figura como hermano de Gaspar, junto a Arantxa de la Piedad.|Gasparren anaia, Arantxa de la Piedadekin ageri da.',['F1'],null,'garcia'],
   ['arantxa','Arantxa de la Piedad','g','confirmed','Familia materna|Amaren aldeko familia','','Aparece junto a Jesús Mari en la esquela.|Eskelan Jesús Marirekin batera ageri da.',['F1'],null,'garcia'],
   ['aurora','Aurora','g','confirmed','Hermana de Gaspar|Gasparren arreba','Fallecida / Hila','Hermana de Gaspar, fallecida según su esquela.|Gasparren arreba, haren eskelaren arabera hila.',['F1'],null,'garcia'],
-  ['francisca','Francisca Beguiristain Ocáriz','g','probable','Posible hermana de Maritxu|Maritxuren balizko ahizpa','c. 1896–1978 · Zumarraga','Viuda de Manuel Garate. Su esquela de 1978 enumera a Maritxu, Luis García y Eulogio.|Manuel Garateren alarguna. 1978ko eskelak Maritxu, Luis García eta Eulogio aipatzen ditu.',['F16'],null,'garcia'],
+  ['francisca','Francisca Beguiristain Ocáriz','g','probable','Posible hermana de Maritxu|Maritxuren balizko ahizpa','c. 1896–1978 · Zumarraga','Viuda de Manuel Garate. Su esquela de 1978 enumera a Maritxu, Luis Garcia y Eulogio.|Manuel Garateren alarguna. 1978ko eskelak Maritxu, Luis Garcia eta Eulogio aipatzen ditu.',['F16'],null,'garcia'],
   ['eulogio','Eulogio Beguiristain Ocáriz','g','probable','Posible hermano de Maritxu|Maritxuren balizko anaia','1906–1993 · Zumarraga','Nació el 18 de agosto de 1906. Padres José Martín y Cecilia según el estudio histórico municipal. Hermano de Francisca según esquela.|1906ko abuztuaren 18an jaioa. José Martín eta Cecilia gurasotzat ageri dira udal ikerketan. Franciscaren anaia, eskelaren arabera.',['F16','F17'],null,'garcia'],
   ['fernando','Fernando Regorigo de la Fuente','a','probable','Probable hermano de Angélica|Angélicaren balizko anaia','1934/35–2018','Apodado Gabinillo; falleció el 29 de octubre de 2018. Coincide su esposa M.ª Ángeles Garmendia con la familia de Gaspar.|Gabinillo ezizena; 2018ko urriaren 29an hil zen. M.ª Ángeles Garmendia emaztea Gasparren familiaren eskelarekin bat dator.',['F1','F2'],null,'regorigo'],
   ['angeles','M.ª Ángeles Garmendia','a','confirmed','Familia materna|Amaren aldeko familia','','Esposa de Fernando, citada en ambas esquelas.|Fernandoren emaztea, bi eskeletan aipatua.',['F1','F2'],null,'regorigo'],
@@ -1090,7 +1083,7 @@ const entries = [
   // Investigación histórica (candidatos no vinculados)
   ['gabino','Gabino Regorigo Sanz','a','candidate','Candidato histórico|Hautagai historikoa','c. 1868–1870 · Coca','Resinero, 32 años en 1902; jornalero, 55 años en 1924. Parentesco no demostrado.|Erretxinagilea, 32 urte 1902an; jornalaria, 55 urte 1924an. Ahaidetasuna frogatu gabe.',['F3','F4']],
   ['estanis','Estanislao Regorigo Sanz','a','candidate','Candidato histórico|Hautagai historikoa','c. 1875/76 · Coca','Jornalero, 26 años en 1902. Coincide en apellidos con Gabino.|Jornalaria, 26 urte 1902an. Gabinoren abizen berak ditu.',['F3']],
-  ['roman','Román Regorigo Rodríguez','a','candidate','Candidato histórico|Hautagai historikoa','c. 1893/94 · Coca','Jornalero, 30 años en 1924. Posible relación con Lorenzo, no demostrada.|Jornalaria, 30 urte 1924an. Lorenzorekin lotura izan dezake, frogatu gabe.',['F4']],
+  ['roman','Román Regorigo Rodriguez','a','candidate','Candidato histórico|Hautagai historikoa','c. 1893/94 · Coca','Jornalero, 30 años en 1924. Posible relación con Lorenzo, no demostrada.|Jornalaria, 30 urte 1924an. Lorenzorekin lotura izan dezake, frogatu gabe.',['F4']],
   ['angela','Ángela Regorigo Vigas','a','candidate','Candidata histórica|Hautagai historikoa','c. 1854/55 · Coca','69 años en el censo de 1924, fila 58 de página 7.|69 urte 1924ko erroldan, 7. orriko 58. lerroan.',['F9']],
   ['alejandro','Alejandro Muñoz Regorigo','a','candidate','Candidato histórico|Hautagai historikoa','Coca · 1924','Identificado en el índice electoral de Coca.|Cocako hauteskunde-erroldan identifikatua.',['F5']],
   ['miguelv','Miguel Villacorta Regorigo','a','candidate','Candidato histórico|Hautagai historikoa','Coca · 1924','Localizado en el índice electoral.|Hauteskunde-erroldan aurkitua.',['F5']],
@@ -1105,21 +1098,22 @@ const entries = [
 const P = Object.fromEntries(entries.map(([id,n,b,s,r,m,d,f,xy,extGroup]) => [id,{id,n,b,s,r:r.split('|'),m,d:d.split('|'),f,xy:xy||null,extGroup:extGroup||null}]));
 
 const unions = [
-  { id:'u_bc', partners:['bern','carmen'], children:[{id:'jose',pending:true}], hyp:true },
+  { id:'u_bc', partners:['bern','carmen'], children:[{id:'jose'}] },
   { id:'u_rd', partners:['ramonold','dolores'], children:[{id:'luisr'}] },
-  { id:'u_jc', partners:['jose','cecilia'], children:[{id:'maritxu',pending:true}], hyp:true },
+  { id:'u_jc', partners:['jose','cecilia'], children:[{id:'maritxu'}] },
   { id:'u_lf', partners:['luisr','felicitas'], children:[{id:'ramon'}] },
   { id:'u_tm', partners:['teodosio','maria'], children:[{id:'milagros'}] },
   { id:'u_lm', partners:['luisg','maritxu'], children:[{id:'gaspar'}] },
   { id:'u_lp', partners:['lorenzo','primitiva'], children:[{id:'angelica'}] },
-  { id:'u_rm', partners:['ramon','milagros'], children:[{id:'juan'}] },
+  { id:'u_rm', partners:['ramon','milagros'], children:[{id:'tioR'},{id:'juan'}] },
+  { id:'u_tv', partners:['virginia','tioR'], children:[] },
   { id:'u_ga', partners:['gaspar','angelica'], children:[{id:'josune'},{id:'nekane',pending:true}] },
   { id:'u_jj', partners:['juan','josune'], children:[{id:'jakes'},{id:'nahia'}] },
   { id:'u_nu', partners:['nekane','unai'], children:[{id:'ane',pending:true},{id:'luken',pending:true}], pendingChildren:true }
 ];
 
 const genRows = [
-  { y:62,  code:'G5', key:'gen5', hyp:true },
+  { y:62,  code:'G5', key:'gen5' },
   { y:198, code:'G4', key:'gen4' },
   { y:334, code:'G3', key:'gen3' },
   { y:470, code:'G2', key:'gen2' },
@@ -1142,7 +1136,7 @@ function matches(p){
   return !q||norm(`${p.n} ${p.m} ${p.r.join(' ')} ${p.d.join(' ')}`).includes(q);
 }
 function isVisibleInTree(p){
-  return (!branch||branch===p.b)&&matches(p)&&($('hyp').checked||p.s!=='probable');
+  return (!branch||branch===p.b)&&matches(p);
 }
 function lineageSet(id){
   if(!id||!P[id]||!P[id].xy) return null;
@@ -1218,10 +1212,7 @@ function drawConnectors(hiSet){
     const h=el.offsetHeight||70;
     return { x:p.xy[0], y:p.xy[1], w, h, cx:p.xy[0]+w/2, cy:p.xy[1]+h/2, r:p.xy[0]+w, b:p.xy[1]+h };
   };
-  const showHyp=$('hyp').checked;
-
   for(const u of unions){
-    if(u.hyp&&!showHyp) continue;
     const [aId,bId]=u.partners;
     const a=boxOf(aId), b=boxOf(bId);
     if(!a||!b) continue;
@@ -1230,7 +1221,7 @@ function drawConnectors(hiSet){
     const ux=Math.round((left.r+right.x)/2);
     const unionLit=hiSet?((hiSet.has(aId)&&hiSet.has(bId))&&(selected===aId||selected===bId||u.children.some(c=>hiSet.has(c.id)))):false;
     const unionVisible=hiSet?unionLit:(isVisibleInTree(P[aId])||isVisibleInTree(P[bId]));
-    const cls=(u.hyp?' dashed':'')+(unionLit?' lit':(unionVisible?'':' dim'));
+    const cls=(unionLit?' lit':(unionVisible?'':' dim'));
 
     // Marriage horizontal bar + centered union mark
     svg.append(svgEl('path',{d:`M ${left.r} ${uy} L ${right.x} ${uy}`,class:'conn-path'+cls}));
@@ -1241,10 +1232,7 @@ function drawConnectors(hiSet){
     }));
 
     // Active children currently shown
-    const activeChildren=u.children.filter(c=>{
-      if(c.hyp&&!showHyp) return false;
-      return !!boxOf(c.id);
-    });
+    const activeChildren=u.children.filter(c=>!!boxOf(c.id));
     if(!activeChildren.length) continue;
 
     const maxBottom=Math.max(left.b,right.b);
@@ -1303,7 +1291,6 @@ function buildBranches(){
 function buildTree(){
   const board=$('board');
   board.querySelectorAll('.person,.col-header,.col-divider,.gen-guide,.gen-label,.group-tag').forEach(x=>x.remove());
-  const showHyp=$('hyp').checked;
   const hiSet=view==='tree'?lineageSet(selected):null;
 
   // Column headers & subtle vertical dividers
@@ -1324,7 +1311,6 @@ function buildTree(){
 
   // Left generation axis guides
   for(const g of genRows){
-    if(g.hyp&&!showHyp) continue;
     const line=document.createElement('div');
     line.className='gen-guide';
     line.style.top=(g.y-12)+'px';
@@ -1352,7 +1338,7 @@ function buildTree(){
 
   // Cards
   for(const p of Object.values(P)){
-    if(!p.xy||(!showHyp&&p.s==='probable')) continue;
+    if(!p.xy) continue;
     const c=makeCard(p,true,hiSet);
     if(hiSet?!hiSet.has(p.id):!isVisibleInTree(p)) c.classList.add('dim');
     board.append(c);
@@ -1360,7 +1346,6 @@ function buildTree(){
 
   // Equalize card heights inside each partner pair so horizontal marriage bars stay 0° level
   for(const u of unions){
-    if(u.hyp&&!showHyp) continue;
     const els=u.partners.map(id=>board.querySelector(`[data-id="${id}"]`)).filter(Boolean);
     if(els.length===2){
       const maxH=Math.max(els[0].offsetHeight,els[1].offsetHeight);
@@ -1371,7 +1356,7 @@ function buildTree(){
   // Draw crisp SVG union & descent brackets after cards lay out
   drawConnectors(hiSet);
 
-  // Build grouped Extended Family ledger (excluding tree-integrated Nekane/Unai/Ane/Luken)
+  // Build grouped Extended Family ledger (remaining relatives not yet placed in main tree)
   const extRoot=$('extended');
   extRoot.innerHTML='';
   const groups=[
@@ -1380,7 +1365,7 @@ function buildTree(){
     { id:'regorigo', title:tr('extRegorigo'), color:'#3f5866' }
   ];
   for(const g of groups){
-    const items=Object.values(P).filter(p=>!p.xy&&p.extGroup===g.id&&($('hyp').checked||p.s!=='probable'));
+    const items=Object.values(P).filter(p=>!p.xy&&p.extGroup===g.id);
     if(!items.length) continue;
     const col=document.createElement('div');
     col.className='ext-col';
@@ -1406,7 +1391,7 @@ function buildTree(){
 
 function updateCounts(){
   const all=Object.values(P);
-  const treeCount=all.filter(p=>p.xy&&($('hyp').checked||p.s!=='probable')).length;
+  const treeCount=all.filter(p=>p.xy).length;
   const famCount=all.filter(p=>p.s!=='candidate').length;
   const candCount=all.filter(p=>p.s==='candidate').length;
   $('c-tree').textContent=treeCount;
@@ -1492,15 +1477,15 @@ function getRelations(id){
     if(u.children.some(c=>c.id===id)){
       for(const par of u.partners){
         const cEntry=u.children.find(c=>c.id===id);
-        parents.push({p:P[par],pending:!!cEntry?.pending||!!u.hyp});
+        parents.push({p:P[par],pending:!!cEntry?.pending});
       }
     }
     if(u.partners.includes(id)){
       for(const other of u.partners){
-        if(other!==id) partners.push({p:P[other],pending:!!u.hyp});
+        if(other!==id) partners.push({p:P[other],pending:false});
       }
       for(const ch of u.children){
-        children.push({p:P[ch.id],pending:!!ch.pending||!!u.hyp});
+        children.push({p:P[ch.id],pending:!!ch.pending});
       }
     }
   }
@@ -1672,7 +1657,6 @@ $('search').oninput=()=>{
   if(view==='tree'&&$('search').value.trim()) view='people';
   render();
 };
-$('hyp').onchange=()=>{render();if(view==='tree') requestAnimationFrame(drawConnectors.bind(null,lineageSet(selected)))};
 $('fit').onclick=fit;
 $('plus').onclick=()=>setScale(scale+0.12);
 $('minus').onclick=()=>setScale(scale-0.12);
