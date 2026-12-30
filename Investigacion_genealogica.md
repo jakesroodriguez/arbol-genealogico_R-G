@@ -211,3 +211,47 @@ Consultada directamente la ficha completa de [Salamanca Memoria y Justicia (id=2
 
 ### Criterio sobre retratos
 No se generan retratos inventados con IA ni se extraen fotos privadas de internet. El visor `Arbol_familiar.html` admite tanto carga local por navegador (`localStorage`) como una carpeta compartida `fotos/` mapeada en `PHOTO_FILES`.
+
+
+## Séptima ronda / Zazpigarren ikerketa-txanda (búsqueda hacia 1700 y equilibrio paralelo)
+Por indicación expresa de la familia, **las dos ramas (paterna y materna) deben crecer en paralelo** en el árbol principal (`G0–G5`). Por ello, los 27 registros sacramentales oficiales hallados en **San Martín de Tours (Ataun)** entre **1712 y 1861** se documentan en esta sección y en la pestaña **`Hasta 1700`** del visor `Arbol_familiar.html`, sin disparar una única rama del árbol principal mientras avanzan las de **Cáceres**, **Extremadura** y **Segovia**.
+
+### 1. Cadena documental oficial en Ataun (`DEAH`, 1712–1861)
+| Gen. | Tipo | Fecha | Personas | Referencia oficial (`artxiboa.mendezmende.org`) | Nota de rigor |
+|---|---|---|---|---|---|
+| G5 | M | `1861-09-22` | Bernardo Beguiriztain Dorronsoro × Maria Carmen Arratibel Barandiaran | `DEAH/F06.044//1424/001-01 (f.205r, nº11)` · [id=387724](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=387724&sacramento=m) | Enlace directo con Jose Martin (F21, 1868) |
+| G5 | B | `1834-08-26` | Juan Bernardo Beguiriztain Dorronsoro | `DEAH/F06.044//1420/001-01 (f.181v, nº33)` · [id=410552](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=410552&sacramento=b) | Padres: Juan Felipe Beguiriztain Muñoa y Josefa Antonia Dorronsoro Auzmendi |
+| G5 | B | `1839-01-30` | Maria Carmen Arratibel Barandiaran | `DEAH/F06.044//1420/001-01 (f.141v, nº8)` · [id=410792](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=410792&sacramento=b) | Padres: Diego Antonio Arratibel Arratibel y Maria Antonia Barandiaran Beguiriztain |
+| G6 | M | `1832-01-29` | Juan Felipe Beguiriztain × Josefa Antonia Dorronsoro Auzmendi | `DEAH/F06.044//1424/001-01 (f.44v, nº1)` · [id=387314](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=387314&sacramento=m) | |
+| G6 | B | `1784-08-21` | Juan Phelipe Beguiriztain Muñoeta | `DEAH/F06.044//1419/001-01 (f.238v)` · [id=407687](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=407687&sacramento=b) | Padres: Ambrosio Beguiriztain Aldasoro y Maria Josepha Muñoeta Aiestaran |
+| G6 | B | `1807-10-04` | Josefa Antonia Dorronsoro Auzmendi | `DEAH/F06.044//1419/002-01 (f.182r)` · [id=409077](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=409077&sacramento=b) | Padres: Ygnacio Dorronsoro Arratibel y Teresa Auzmendi Bazterrica |
+| G6 | M | `1820-06-25` | Diego Antonio Arratibel Arratibel × Maria Antonia Barandiaran Beguiriztain | `DEAH/F06.044//1424/001-01 (f.7r, nº13)` · [id=387167](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=387167&sacramento=m) | |
+| G6 | B | `1796-07-04` | Diego Antonio Arratibel Arratibel | `DEAH/F06.044//1419/002-01 (f.74v)` · [id=408546](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=408546&sacramento=b) | Padres: Juan Bauptista Arratibel Dorronsoro y Maria Antonia Arratibel Bazterrica |
+| G6 | B | `1797-06-13` | Maria Antonia Barandiaran Beguiristain | `DEAH/F06.044//1419/002-01 (f.84r)` · [id=408600](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=408600&sacramento=b) | Padres: Lorenzo Barandiaran Arrue y Cathalina Beguiristain Beguiristain |
+| G7 | M | `1777-02-03` | Ambrosio Beguirizttain Aldasoro × Josepha Muñoa Aiesttaran | `DEAH/F06.044//1423/002-01 (f.92r)` · [id=386534](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=386534&sacramento=m) | |
+| G7 | M | `1802` | Ygnacio Dorronsoro Arratibel × Theresa Antonia Auzmendi Bazterrica | `DEAH/F06.044//1423/002-01 (f.197v)` · [id=386922](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=386922&sacramento=m) | |
+| G7 | M | `1779-10-04` | Lorenzo Barandiaran Arrue × Maria Cathalina Beguirizttain Beguirizttain | `DEAH/F06.044//1423/002-01 (f.105v)` · [id=386582](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=386582&sacramento=m) | |
+| G7 | B | `1754-10-23` | Ambrosio Beguiriztain Aldasoro | `DEAH/F06.044//1418/002-01 (f.21r)` · [id=405798](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=405798&sacramento=b) | Padres: Paulo Beguiriztain Barandiaran y Maria Aldasoro Arrizabalaga |
+| G7 | B | `1757-02-25` | Lorenzo Barandiaran Arrue | `DEAH/F06.044//1418/002-01 (f.47r)` · [id=405936](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=405936&sacramento=b) | Padres: Juan Barandiaran Urdangarin y Theresa Arrue Arrizabalaga |
+| G7 | B | `1759-12-11` | Maria Cathalina Beguiriztain Beguiriztain | `DEAH/F06.044//1418/002-01 (f.85v)` · [id=406101](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=406101&sacramento=b) | Padres: Juan Antonio Beguiriztain Dorronsoro y Josepha Beguiriztain Barandiaran |
+| G8 | M | `1756-10-03` | Juan Barandiaran × Theresa Arrue | `DEAH/F06.044//1423/001-01 (f.196v)` · [id=386242](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=386242&sacramento=m) | |
+| G8 | B | `1729-03-19` | Pablo Beguiriztayn Barandiaran | `DEAH/F06.044//1418/001-01 (f.140r)` · [id=404369](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404369&sacramento=b) | Padres: Juan Beguiriztayn y Magdalena Barandiaran (matrimonio con Maria pendiente en índice) |
+| G8 | B | `1732-03-09` | Maria Aldasoro Arrizabalaga | `DEAH/F06.044//1418/001-01 (f.162r)` · [id=404502](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404502&sacramento=b) | Padres: Ambrosio Aldasoro y Josepha Arrizabalaga |
+| G8 | B | `1723-06-28` | Juan Barandiaran Urdangarin | `DEAH/F06.044//1418/001-01 (f.97v)` · [id=404045](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404045&sacramento=b) | Padres: Esteban Barandiaran y Magdalena Urdangarin |
+| G8 | B | `1723-10-25` | María Theresa Arrue Arrizabalaga | `DEAH/F06.044//1418/001-01 (f.100r)` · [id=404072](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404072&sacramento=b) | Padres: Miguel Arrue y Josepha Arrizabalaga |
+| G8 | B | `1734-01-08` | Juan Antonio Beguiriztain Dorronsoro | `DEAH/F06.044//1418/001-01 (f.182v)` · [id=404607](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404607&sacramento=b) | Padres: Domingo Beguiriztain y Maria Josepha Dorronsoro (matrimonio con Josepha pendiente en índice) |
+| G8 | B | `1738-02-21` | Josepha Antonia Beguiriztain Barandiaran | `DEAH/F06.044//1418/001-01 (f.223v)` · [id=404844](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404844&sacramento=b) | Padres: Juan Beguiriztain y Magdalena Barandiaran |
+| G9 | M | `1722-06-24` | Juan Beguiriztain × Magdalena Barandiaran | `DEAH/F06.044//1423/001-01 (f.106v)` · [id=385820](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385820&sacramento=m) | Nacidos aprox. 1695–1705 |
+| G9 | M | `1721-01-26` | Ambrosio Aldasoro × Josepha Arrizabalaga | `DEAH/F06.044//1423/001-01 (f.104r)` · [id=385804](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385804&sacramento=m) | Nacidos aprox. 1695–1705 |
+| G9 | M | `1719-10-29` | Esteban Barandiaran × Magdalena Urdangarin | `DEAH/F06.044//1423/001-01 (f.100v)` · [id=385774](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385774&sacramento=m) | Nacidos aprox. 1690–1700 |
+| G9 | M | `1712-03-20` | Miguel Arrue × Josepha Arrizabalaga | `DEAH/F06.044//1423/001-01 (f.91v)` · [id=385702](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385702&sacramento=m) | Nacidos aprox. 1685–1695 |
+| G9 | M | `1730-09-25` | Domingo Beguiriztain × Josepha Dorronsoro | `DEAH/F06.044//1423/001-01 (f.119v)` · [id=385897](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385897&sacramento=m) | Nacidos aprox. 1700–1710 |
+
+### 2. Nuevos fondos localizados para la rama paterna (`Rodriguez · Calvo`) y Segovia (`Regorigo`)
+- **Archivo de la Diputación Provincial de Cáceres (`archivos.dip-caceres.es`):**
+  - **`Signatura 02631` (1941):** *Padrón de Cédulas personales* que incluye **Cadalso** (sin objeto digital adjunto en línea; requiere solicitud o consulta presencial).
+  - **`Signatura 02632` (1941):** *Padrón de Cédulas personales* que incluye **Descargamaría** (sin objeto digital adjunto en línea).
+- **Catastro de Ensenada (mediados del s. XVIII, PARES / Archivo General de Simancas):**
+  - **Coca (Segovia):** *Respuestas Generales* firmadas en **junio de 1752**.
+  - **Descargamaría y Cadalso (Cáceres):** fondos catastrales y vecindarios del siglo XVIII consultables en PARES y archivos históricos provinciales.
+- **Cecilia Ocáriz Alcorta (Zumarraga, 1895):** no se localizó su bautismo bajo `Ocariz` + `Alcorta` en Gipuzkoa (`artxiboa.mendezmende.org`, 1850–1885). Sí constan en Zumarraga dos hijos de `Ocariz` + `Alcain` (`1859` y `1861`), por lo que conviene comprobar también Álava/Navarra o una posible variante del segundo apellido.

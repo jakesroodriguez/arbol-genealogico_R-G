@@ -559,6 +559,203 @@ h1,h2,h3,h4,p{margin:0}
 }
 .ext-role.prob{color:#7a6431;font-style:italic}
 
+/* Archive 1700 / Parallel Depth View */
+.archive-wrap{
+  padding:24px 28px 34px;
+  background:var(--paper);
+  flex:1;
+}
+.archive-intro{
+  max-width:78ch;
+  margin-bottom:22px;
+  font:400 15px/1.55 var(--serif);
+  color:var(--ink-soft);
+}
+.parallel-card{
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-top:2.5px solid var(--ink);
+  padding:18px 20px 20px;
+  margin-bottom:24px;
+}
+.parallel-card h3{
+  font:500 18px/1.15 var(--serif);
+  color:var(--ink);
+  margin-bottom:4px;
+}
+.parallel-sub{
+  font:400 12.5px/1.35 var(--sans);
+  color:var(--muted);
+  margin-bottom:16px;
+}
+.parallel-grid{
+  display:grid;
+  gap:14px;
+}
+.p-row{
+  display:grid;
+  grid-template-columns:220px minmax(0,1fr) 230px;
+  gap:16px;
+  align-items:center;
+  padding:10px 0;
+  border-top:1px solid rgba(210,200,182,.6);
+}
+.p-row:first-child{border-top:0}
+.p-branch strong{
+  display:block;
+  font:600 14px/1.2 var(--serif);
+  color:var(--ink);
+}
+.p-branch small{
+  display:block;
+  font:400 11.5px/1.25 var(--sans);
+  color:var(--muted);
+}
+.gen-bars{
+  display:grid;
+  grid-template-columns:repeat(10,minmax(0,1fr));
+  gap:4px;
+}
+.g-cell{
+  border:1px solid var(--rule);
+  background:var(--paper);
+  padding:5px 2px;
+  text-align:center;
+  font:600 10px/1.1 var(--sans);
+  font-variant-numeric:tabular-nums;
+  color:var(--muted);
+}
+.g-cell.done{
+  background:var(--color);
+  border-color:var(--color);
+  color:#fbf9f4;
+}
+.g-cell.arch{
+  background:var(--paper-deep);
+  border:1px dashed var(--color);
+  color:var(--color);
+}
+.g-cell span{
+  display:block;
+  margin-top:2px;
+  font:400 9px/1 var(--sans);
+  opacity:.85;
+}
+.p-next{
+  font:400 11.5px/1.35 var(--sans);
+  color:var(--ink-soft);
+}
+.p-next strong{color:var(--ink);font-weight:600}
+.arch-section-title{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  padding-bottom:8px;
+  border-bottom:1px solid var(--rule-strong);
+  margin:26px 0 14px;
+}
+.arch-section-title h3{
+  font:500 20px/1.15 var(--serif);
+  color:var(--ink);
+}
+.arch-section-title span{
+  font:400 12px/1.2 var(--sans);
+  color:var(--muted);
+}
+.arch-table-wrap{
+  overflow-x:auto;
+  background:var(--surface);
+  border:1px solid var(--rule);
+}
+.arch-table{
+  width:100%;
+  border-collapse:collapse;
+  font:400 13px/1.4 var(--sans);
+}
+.arch-table th{
+  text-align:left;
+  padding:10px 12px;
+  background:var(--paper-deep);
+  border-bottom:1px solid var(--rule-strong);
+  font:600 10.5px/1.2 var(--sans);
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  white-space:nowrap;
+}
+.arch-table td{
+  padding:9px 12px;
+  border-top:1px solid rgba(210,200,182,.65);
+  vertical-align:top;
+}
+.arch-gen{
+  font:600 11px/1.2 var(--sans);
+  letter-spacing:.06em;
+  color:#2f5d47;
+  white-space:nowrap;
+}
+.arch-name{
+  font:500 14px/1.25 var(--serif);
+  color:var(--ink);
+}
+.arch-note{
+  display:block;
+  margin-top:2px;
+  font:italic 400 11.5px/1.3 var(--sans);
+  color:#7a6431;
+}
+.arch-ref{
+  font:400 11px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace;
+  color:var(--muted);
+}
+.arch-link{
+  color:var(--accent);
+  text-decoration:none;
+  font:500 12px/1.2 var(--sans);
+  white-space:nowrap;
+}
+.arch-link:hover{text-decoration:underline}
+.road-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+  gap:16px;
+}
+.road-card{
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-top:2.5px solid var(--color);
+  padding:15px 17px;
+}
+.road-card h4{
+  font:500 16px/1.2 var(--serif);
+  color:var(--ink);
+  margin-bottom:8px;
+}
+.road-card ul{
+  margin:0;padding-left:17px;
+  font:400 12.5px/1.45 var(--sans);
+  color:var(--ink-soft);
+}
+.road-card li+li{margin-top:6px}
+.road-card code{
+  font:500 11px/1 ui-monospace,SFMono-Regular,Consolas,monospace;
+  background:var(--paper-deep);
+  padding:1px 4px;
+  border-radius:2px;
+  color:var(--ink);
+}
+@media(max-width:980px){
+  .p-row{grid-template-columns:1fr;gap:8px}
+  .archive-wrap{padding:18px 16px 26px}
+}
+@media(max-width:600px){
+  .gen-bars{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .tabs{overflow-x:auto;scrollbar-width:none;gap:14px;width:100%}
+  .tabs::-webkit-scrollbar{display:none}
+}
+
 /* Directory & Historical Candidates Views */
 .directory-wrap{
   padding:22px 28px 28px;
@@ -862,6 +1059,7 @@ h1,h2,h3,h4,p{margin:0}
     <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="tree"><span data-i="tree">Árbol</span> <span class="count" id="c-tree"></span></button>
     <button class="tab" type="button" role="tab" aria-selected="false" data-tab="people"><span data-i="people">Familia</span> <span class="count" id="c-people"></span></button>
     <button class="tab" type="button" role="tab" aria-selected="false" data-tab="candidates"><span data-i="candidates">Investigación histórica</span> <span class="count" id="c-cand"></span></button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-tab="archive"><span data-i="archive">Hasta 1700</span> <span class="count" id="c-arch"></span></button>
   </div>
   <div class="branches" id="branches" role="group" aria-label="Filtrar por rama"></div>
 </nav>
@@ -909,10 +1107,12 @@ h1,h2,h3,h4,p{margin:0}
       <div id="directory" class="directory"></div>
     </div>
 
+    <div id="archive-wrap" class="archive-wrap hidden"></div>
+
     <footer class="colophon">
       <span data-i="private">Archivo familiar · Edición del 30 de diciembre de 2026</span>
       <span class="kbd-hint" data-i="kbd">Arrastrar para mover · <kbd>Ctrl</kbd>+rueda zoom · <kbd>0</kbd> ajustar · <kbd>Esc</kbd> cerrar ficha</span>
-      <span class="hint-text" data-i="hint">Testimonios familiares y documentos históricos (F01–F28).</span>
+      <span class="hint-text" data-i="hint">Testimonios familiares y documentos históricos (F01–F43).</span>
     </footer>
   </div>
 
@@ -937,13 +1137,16 @@ const U = {
     tree: 'Árbol',
     people: 'Familia',
     candidates: 'Investigación histórica',
+    archive: 'Hasta 1700',
+    archiveTitle: 'Avance paralelo hacia 1700',
+    archiveIntro: 'Registro documental separado del tronco principal para que las dos familias (paterna y materna) crezcan en paralelo sin desequilibrar la vista del árbol.',
     legSolid: 'Confirmado',
     legDash: 'Por verificar',
     fit: 'Ajustar',
     extended: 'Familia ampliada',
     extendedSub: 'Otros parientes documentados cuya rama o generación aún no está enlazada al tronco principal.',
     private: 'Archivo familiar · Edición del 30 de diciembre de 2026',
-    hint: 'Testimonios familiares y documentos históricos (F01–F28).',
+    hint: 'Testimonios familiares y documentos históricos (F01–F43).',
     search: 'Buscar persona o lugar…',
     treeTitle: 'Árbol genealógico',
     peopleTitle: 'Directorio familiar',
@@ -988,13 +1191,16 @@ const U = {
     tree: 'Zuhaitza',
     people: 'Familia',
     candidates: 'Ikerketa historikoa',
+    archive: '1700era arte',
+    archiveTitle: '1700erako aurrerapen paraleloa',
+    archiveIntro: 'Enbor nagusitik bereizitako dokumentu-erregistroa, bi familiak (aitarena eta amarena) paraleloan haz daitezen, zuhaitz nagusia desorekatu gabe.',
     legSolid: 'Baieztatua',
     legDash: 'Egiaztatzeko',
     fit: 'Doitu',
     extended: 'Familia zabala',
     extendedSub: 'Enbor nagusira oraindik lotu gabeko beste senide dokumentatu batzuk.',
     private: 'Familia-artxiboa · 2026ko abenduaren 30eko edizioa',
-    hint: 'Familiaren lekukotasunak eta dokumentu historikoak (F01–F28).',
+    hint: 'Familiaren lekukotasunak eta dokumentu historikoak (F01–F43).',
     search: 'Bilatu pertsona edo lekua…',
     treeTitle: 'Zuhaitz genealogikoa',
     peopleTitle: 'Familia-zerrenda',
@@ -1063,6 +1269,38 @@ const S = {
   F27:['Otamotz n.º 039 · Comunión 1950','https://www.otamotz.eus/1950-urteko-jaunartzea-039-alea/'],
   F28:['Esquela de Román Rodriguez Fernández · Diario Vasco','https://esquelas.diariovasco.com/necrologicas/roman-rodriguez-fernandez-725880.html']
 };
+
+// Registros oficiales DEAH verificados (San Martín de Tours, Ataun, 1712–1861)
+// Mantenidos en la pestaña «Hasta 1700» para preservar el equilibrio paralelo del árbol principal.
+const ARCHIVE_1700 = [
+  { gen:'G5', ev:'M', date:'1861-09-22', names:'Bernardo Beguiriztain Dorronsoro × Maria Carmen Arratibel Barandiaran', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1424/001-01 (f.205r, nº11)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=387724&sacramento=m', note:'' },
+  { gen:'G5', ev:'B', date:'1834-08-26', names:'Juan Bernardo Beguiriztain Dorronsoro', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1420/001-01 (f.181v, nº33)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=410552&sacramento=b', note:'Hijo de Juan Felipe Beguiriztain Muñoa y Josefa Antonia Dorronsoro Auzmendi.' },
+  { gen:'G5', ev:'B', date:'1839-01-30', names:'Maria Carmen Arratibel Barandiaran', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1420/001-01 (f.141v, nº8)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=410792&sacramento=b', note:'Hija de Diego Antonio Arratibel Arratibel y Maria Antonia Barandiaran Beguiriztain.' },
+  { gen:'G6', ev:'M', date:'1832-01-29', names:'Juan Felipe Beguiriztain × Josefa Antonia Dorronsoro Auzmendi', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1424/001-01 (f.44v, nº1)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=387314&sacramento=m', note:'' },
+  { gen:'G6', ev:'B', date:'1784-08-21', names:'Juan Phelipe Beguiriztain Muñoeta', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1419/001-01 (f.238v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=407687&sacramento=b', note:'Hijo de Ambrosio Beguiriztain Aldasoro y Maria Josepha Muñoeta Aiestaran.' },
+  { gen:'G6', ev:'B', date:'1807-10-04', names:'Josefa Antonia Dorronsoro Auzmendi', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1419/002-01 (f.182r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=409077&sacramento=b', note:'Hija de Ygnacio Dorronsoro Arratibel y Teresa Auzmendi Bazterrica.' },
+  { gen:'G6', ev:'M', date:'1820-06-25', names:'Diego Antonio Arratibel Arratibel × Maria Antonia Barandiaran Beguiriztain', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1424/001-01 (f.7r, nº13)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=387167&sacramento=m', note:'' },
+  { gen:'G6', ev:'B', date:'1796-07-04', names:'Diego Antonio Arratibel Arratibel', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1419/002-01 (f.74v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=408546&sacramento=b', note:'Hijo de Juan Bauptista Arratibel Dorronsoro y Maria Antonia Arratibel Bazterrica.' },
+  { gen:'G6', ev:'B', date:'1797-06-13', names:'Maria Antonia Barandiaran Beguiristain', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1419/002-01 (f.84r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=408600&sacramento=b', note:'Hija de Lorenzo Barandiaran Arrue y Cathalina Beguiristain Beguiristain.' },
+  { gen:'G7', ev:'M', date:'1777-02-03', names:'Ambrosio Beguirizttain Aldasoro × Josepha Muñoa Aiesttaran', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1423/002-01 (f.92r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=386534&sacramento=m', note:'' },
+  { gen:'G7', ev:'M', date:'1802', names:'Ygnacio Dorronsoro Arratibel × Theresa Antonia Auzmendi Bazterrica', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1423/002-01 (f.197v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=386922&sacramento=m', note:'' },
+  { gen:'G7', ev:'M', date:'1779-10-04', names:'Lorenzo Barandiaran Arrue × Maria Cathalina Beguirizttain Beguirizttain', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1423/002-01 (f.105v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=386582&sacramento=m', note:'' },
+  { gen:'G7', ev:'B', date:'1754-10-23', names:'Ambrosio Beguiriztain Aldasoro', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1418/002-01 (f.21r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=405798&sacramento=b', note:'Hijo de Paulo Beguiriztain Barandiaran y Maria Aldasoro Arrizabalaga.' },
+  { gen:'G7', ev:'B', date:'1757-02-25', names:'Lorenzo Barandiaran Arrue', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1418/002-01 (f.47r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=405936&sacramento=b', note:'Hijo de Juan Barandiaran Urdangarin y Theresa Arrue Arrizabalaga.' },
+  { gen:'G7', ev:'B', date:'1759-12-11', names:'Maria Cathalina Beguiriztain Beguiriztain', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1418/002-01 (f.85v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=406101&sacramento=b', note:'Hija de Juan Antonio Beguiriztain Dorronsoro y Josepha Beguiriztain Barandiaran.' },
+  { gen:'G8', ev:'M', date:'1756-10-03', names:'Juan Barandiaran × Theresa Arrue', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1423/001-01 (f.196v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=386242&sacramento=m', note:'' },
+  { gen:'G8', ev:'B', date:'1729-03-19', names:'Pablo Beguiriztayn Barandiaran', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1418/001-01 (f.140r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404369&sacramento=b', note:'Hijo de Juan Beguiriztayn y Magdalena Barandiaran. Coincidencia única en Ataun; matrimonio con Maria pendiente en índice.' },
+  { gen:'G8', ev:'B', date:'1732-03-09', names:'Maria Aldasoro Arrizabalaga', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1418/001-01 (f.162r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404502&sacramento=b', note:'Hija de Ambrosio Aldasoro y Josepha Arrizabalaga.' },
+  { gen:'G8', ev:'B', date:'1723-06-28', names:'Juan Barandiaran Urdangarin', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1418/001-01 (f.97v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404045&sacramento=b', note:'Hijo de Esteban Barandiaran y Magdalena Urdangarin.' },
+  { gen:'G8', ev:'B', date:'1723-10-25', names:'María Theresa Arrue Arrizabalaga', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1418/001-01 (f.100r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404072&sacramento=b', note:'Hija de Miguel Arrue y Josepha Arrizabalaga.' },
+  { gen:'G8', ev:'B', date:'1734-01-08', names:'Juan Antonio Beguiriztain Dorronsoro', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1418/001-01 (f.182v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404607&sacramento=b', note:'Hijo de Domingo Beguiriztain y Maria Josepha Dorronsoro. Matrimonio con Josepha pendiente en índice.' },
+  { gen:'G8', ev:'B', date:'1738-02-21', names:'Josepha Antonia Beguiriztain Barandiaran', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1418/001-01 (f.223v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=404844&sacramento=b', note:'Hija de Juan Beguiriztain y Magdalena Barandiaran (mismo matrimonio que Pablo).' },
+  { gen:'G9', ev:'M', date:'1722-06-24', names:'Juan Beguiriztain × Magdalena Barandiaran', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1423/001-01 (f.106v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385820&sacramento=m', note:'Nacidos aprox. 1695–1705.' },
+  { gen:'G9', ev:'M', date:'1721-01-26', names:'Ambrosio Aldasoro × Josepha Arrizabalaga', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1423/001-01 (f.104r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385804&sacramento=m', note:'Nacidos aprox. 1695–1705.' },
+  { gen:'G9', ev:'M', date:'1719-10-29', names:'Esteban Barandiaran × Magdalena Urdangarin', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1423/001-01 (f.100v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385774&sacramento=m', note:'Nacidos aprox. 1690–1700.' },
+  { gen:'G9', ev:'M', date:'1712-03-20', names:'Miguel Arrue × Josepha Arrizabalaga', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1423/001-01 (f.91v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385702&sacramento=m', note:'Nacidos aprox. 1685–1695.' },
+  { gen:'G9', ev:'M', date:'1730-09-25', names:'Domingo Beguiriztain × Josepha Dorronsoro', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1423/001-01 (f.119v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=385897&sacramento=m', note:'Nacidos aprox. 1700–1710.' }
+];
 
 // Opcional: mapea aquí retratos reales guardados en la carpeta /fotos para que todos los vean en la web.
 // Ejemplo: jakes: 'fotos/jakes.jpg', ramon: 'fotos/ramon.jpg'
@@ -1476,6 +1714,94 @@ function updateCounts(){
   $('c-tree').textContent=treeCount;
   $('c-people').textContent=famCount;
   $('c-cand').textContent=candCount;
+  $('c-arch').textContent=ARCHIVE_1700.length;
+}
+
+function buildArchive(){
+  const root=$('archive-wrap');
+  const es=lang==='es';
+  const rows=[
+    { id:'r', name:'Rodriguez · Calvo', place:'Cadalso / Descargamaría, Cáceres', color:'#8a4f2d', main:4, arch:4, next: es ? '<strong>Próxima llave:</strong> certificado 1909 (Descargamaría), <code>Caja 377/35733</code> (Salamanca) y Cédulas 1941 (<code>sig. 02631</code> y <code>02632</code>).' : '<strong>Hurrengo giltza:</strong> 1909ko ziurtagiria (Descargamaría), <code>377 kaxa/35733</code> (Salamanca) eta 1941eko zedulak (<code>02631</code> eta <code>02632</code>).' },
+    { id:'d', name:'Del Bosque · Arcelus', place:'Extremadura / Gipuzkoa', color:'#7c6a3e', main:3, arch:3, next: es ? '<strong>Próxima llave:</strong> municipio exacto de Milagros en Extremadura y comprobar la foto de 1950 en Zumarraga (<code>F27</code>).' : '<strong>Hurrengo giltza:</strong> Milagrosen Extremadurako herri zehatza eta Zumarragako 1950eko argazkia (<code>F27</code>).' },
+    { id:'g', name:'Garcia · Beguiristain', place:'Urretxu / Zumarraga / Ataun', color:'#2f5d47', main:5, arch:9, next: es ? '<strong>Línea de Ataun documentada hasta ~1700</strong> (27 partidas DEAH); se guarda en esta pestaña hasta equilibrar las otras ramas.' : '<strong>Ataungo lerroa ~1700 arte dokumentatua</strong> (27 DEAH agiri); fitxa honetan gordetzen da beste adarrak parekatu arte.' },
+    { id:'a', name:'Regorigo · De la Fuente', place:'Coca, Segovia', color:'#3f5866', main:3, arch:3, next: es ? '<strong>Próxima llave:</strong> matrimonio de Lorenzo y Primitiva en Coca, <em>FamilySearch</em> (Segovia 1533–1987) y Catastro de Ensenada (1752).' : '<strong>Hurrengo giltza:</strong> Lorenzo eta Primitivaren ezkontza Cocan, <em>FamilySearch</em> (Segovia 1533–1987) eta Ensenadako Katastroa (1752).' }
+  ];
+  const gens=[['G0','2012'],['G1','~1975'],['G2','~1945'],['G3','~1910'],['G4','~1875'],['G5','~1840'],['G6','~1800'],['G7','~1760'],['G8','~1730'],['G9','~1700']];
+  const progHtml=rows.map(r=>`
+    <div class="p-row" style="--color:${r.color}">
+      <div class="p-branch"><strong>${esc(r.name)}</strong><small>${esc(r.place)}</small></div>
+      <div class="gen-bars">${gens.map(([g,y],i)=>`<div class="g-cell${i<=r.main?' done':(i<=r.arch?' arch':'')}">${g}<span>${y}</span></div>`).join('')}</div>
+      <div class="p-next">${r.next}</div>
+    </div>`).join('');
+
+  const evLabel=ev=>ev==='M'?(es?'Matrimonio':'Ezkontza'):(es?'Bautismo':'Bataioa');
+  const tableRows=ARCHIVE_1700.map(a=>`
+    <tr>
+      <td class="arch-gen">${esc(a.gen)}</td>
+      <td>${esc(evLabel(a.ev))} · <span style="font-variant-numeric:tabular-nums">${esc(a.date)}</span></td>
+      <td><span class="arch-name">${esc(a.names)}</span>${a.note?`<span class="arch-note">${esc(a.note)}</span>`:''}</td>
+      <td>${esc(a.parish)}</td>
+      <td class="arch-ref">${esc(a.ref)}</td>
+      <td><a class="arch-link" href="${a.url}" target="_blank" rel="noopener noreferrer">DEAH ↗</a></td>
+    </tr>`).join('');
+
+  root.innerHTML=`
+    <p class="archive-intro">${esc(tr('archiveIntro'))}</p>
+    <div class="parallel-card">
+      <h3>${es?'Profundidad comparada de las 4 ramas (G0–G9)':'4 adarren sakonera konparatua (G0–G9)'}</h3>
+      <p class="parallel-sub">${es?'Color sólido = en el árbol principal · Borde discontinuo = ya verificado en archivo digital, pendiente de equilibrar con la rama paterna y Segovia.':'Kolore trinkoa = zuhaitz nagusian · Ertz etena = artxibo digitalean egiaztatua, beste adarrekin parekatzeko zain.'}</p>
+      <div class="parallel-grid">${progHtml}</div>
+    </div>
+    <div class="arch-section-title">
+      <h3>${es?'Hoja de ruta en paralelo para llegar a 1700':'1700era iristeko bide-orri paraleloa'}</h3>
+      <span>${es?'Archivos oficiales localizados':'Aurkitutako artxibo ofizialak'}</span>
+    </div>
+    <div class="road-grid">
+      <div class="road-card" style="--color:#8a4f2d">
+        <h4>Rodriguez · Calvo (Cáceres)</h4>
+        <ul>
+          <li><strong>Padrón de Cédulas personales (1941):</strong> Diputación Provincial de Cáceres — <code>sig. 02631</code> (Cadalso) y <code>sig. 02632</code> (Descargamaría).</li>
+          <li><strong>Nacimiento de Luis Ramón (1909):</strong> Registro Civil de Descargamaría (desbloquea a los padres de Ramón Rodriguez y Dolores Panadero).</li>
+          <li><strong>Expediente penitenciario:</strong> Salamanca <code>Caja 377 / Signatura 35733</code> (posibles nombres de los 3 hijos y foto).</li>
+          <li><strong>S. XVIII (~1752):</strong> <em>Catastro de Ensenada</em> en PARES y libros de San Julián vía <code>solicitudes@diocesiscoriacaceres.es</code>.</li>
+        </ul>
+      </div>
+      <div class="road-card" style="--color:#7c6a3e">
+        <h4>Del Bosque · Arcelus (Extremadura)</h4>
+        <ul>
+          <li><strong>Dato clave familiar:</strong> confirmar el municipio exacto de nacimiento de Milagros en Extremadura.</li>
+          <li><strong>Pista 1950 (Zumarraga):</strong> revisar el número impreso 039 de <em>Otamotz</em> (<code>F27</code>) con Milagros para confirmar si era ella.</li>
+          <li><strong>Con el municipio:</strong> certificado literal de nacimiento de Milagros → apellidos completos y procedencia de Teodosio y María.</li>
+        </ul>
+      </div>
+      <div class="road-card" style="--color:#3f5866">
+        <h4>Regorigo · De la Fuente (Coca, Segovia)</h4>
+        <ul>
+          <li><strong>Partida de Angélica o matrimonio de Lorenzo y Primitiva:</strong> Registro Civil de Coca.</li>
+          <li><strong>S. XVIII–XIX:</strong> colección parroquial de Segovia (1533–1987) en <em>FamilySearch</em> (también hay entradas <code>Regorigo</code> en Veganzones y Navas de Oro).</li>
+          <li><strong>S. XVIII (junio de 1752):</strong> <em>Respuestas Generales del Catastro de Ensenada</em> de Coca en PARES.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="arch-section-title">
+      <h3>${es?'Cadena documental verificada hasta ~1700 · Ataun (DEAH)':'1700 arteko kate dokumental egiaztatua · Ataun (DEAH)'}</h3>
+      <span>${ARCHIVE_1700.length} ${es?'partidas oficiales en San Martín de Tours':'agiri ofizial San Martin Tourseko parrokian'}</span>
+    </div>
+    <div class="arch-table-wrap">
+      <table class="arch-table">
+        <thead>
+          <tr>
+            <th>Gen.</th>
+            <th>${es?'Evento y fecha':'Ekitaldia eta data'}</th>
+            <th>${es?'Personas registradas':'Erregistratutako pertsonak'}</th>
+            <th>${es?'Parroquia':'Parrokia'}</th>
+            <th>${es?'Signatura oficial':'Signatura ofiziala'}</th>
+            <th>${es?'Fuente':'Iturria'}</th>
+          </tr>
+        </thead>
+        <tbody>${tableRows}</tbody>
+      </table>
+    </div>`;
 }
 
 function setScale(s, anchor){
@@ -1530,16 +1856,19 @@ function render(){
     t.classList.toggle('active',active);
     t.setAttribute('aria-selected',active?'true':'false');
   });
-  $('paneltitle').textContent=tr(view==='tree'?'treeTitle':view==='people'?'peopleTitle':'candidateTitle');
-  $('panelmeta').textContent=tr(view==='candidates'?'candIntro':'intro');
+  $('paneltitle').textContent=tr(view==='tree'?'treeTitle':view==='people'?'peopleTitle':view==='archive'?'archiveTitle':'candidateTitle');
+  $('panelmeta').textContent=view==='archive'?'DEAH (Ataun) · Cáceres · Extremadura · Segovia':tr(view==='candidates'?'candIntro':'intro');
   $('treeview').classList.toggle('hidden',view!=='tree');
   $('treecontrols').classList.toggle('hidden',view!=='tree');
-  $('directory-wrap').classList.toggle('hidden',view==='tree');
+  $('directory-wrap').classList.toggle('hidden',view==='tree'||view==='archive');
+  $('archive-wrap').classList.toggle('hidden',view!=='archive');
   updateCounts();
   buildBranches();
 
   if(view==='tree'){
     buildTree();
+  } else if(view==='archive'){
+    buildArchive();
   } else {
     const dir=$('directory');
     dir.innerHTML='';
