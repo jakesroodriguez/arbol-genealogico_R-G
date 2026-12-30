@@ -1,0 +1,174 @@
+# Investigación genealógica / Ikerketa genealogikoa
+
+Familia Rodríguez García · Registro de investigación, 30-12-2026.
+
+## Criterios / Irizpideak
+- Confirmado: dato facilitado por la familia o coincidencia documental directa. Se distingue cada origen.
+- Deducido: compatible con los apellidos y parentescos, pendiente de verificar.
+- Pista: persona histórica identificada, sin vínculo demostrado con la familia. Nunca unir al árbol sin una prueba adicional.
+
+## Familia conocida / Ezagutzen dugun familia
+| Persona | Relación | Datos | Estado |
+|---|---|---|---|
+| Jakes Rodríguez García | Generación actual | Urretxu, 2012 | Familia |
+| Nahia Rodríguez García | Hermana | | Familia |
+| Juan Luis Rodríguez del Bosque | Padre | Urretxu | Familia |
+| Josune García Regorigo | Madre | Urretxu | Segundo apellido deducido |
+| Ramón Rodríguez Calvo | Abuelo paterno | Fallecido | Familia: ambos apellidos confirmados |
+| Milagros del Bosque Arcelus | Abuela paterna | ~87 años en 2026; nacida ~1939 en Extremadura (municipio pendiente) | Familia |
+| Gaspar García Beguiristain | Abuelo materno | 1946/47–09-02-2023; 76 años; nacido probablemente en Urretxu (o Zumarraga) | Esquela F01 + familia |
+| Angélica Regorigo de la Fuente | Abuela materna | ~75 años en 2026; nacida en Coca (Segovia) | Familia + F01; segundo apellido deducido de los apellidos de sus padres y F02 |
+| Ramón Rodríguez | Tío paterno | | Familia |
+| Virginia | Tía paterna | Apellido pendiente | Familia |
+| Nekane | Tía materna | | F01 |
+| Unai | Tío materno | Pareja de Nekane según F01; apellidos pendientes | F01 |
+| Ane García y Luken García | Primos maternos | | Familia + F01; filiación por confirmar |
+| María Luisa, Jesús Mari, Aurora | Hermanos de Gaspar | Aurora consta como fallecida en F01 | F01 |
+| Fernando Regorigo de la Fuente | Posible hermano de Angélica | 1934/35–29-10-2018; 83 años; apodo Gabinillo | F01 + F02: coincide nombre de esposa |
+| Goita y Ana María | Familia de la rama Regorigo | Apellidos y parentesco exacto por verificar | F01 |
+| Luis García | Bisabuelo materno, padre de Gaspar | Segundo apellido pendiente | Familia, 30-12-2026 |
+| Maritxu Beguiristain | Bisabuela materna, madre de Gaspar | Posible segundo apellido Ocáriz (F16) | Familia; apellido adicional probable |
+| Lorenzo Regorigo | Bisabuelo materno, padre de Angélica | Posible segundo apellido Rodríguez (F18) | Familia; apellido adicional probable |
+| Primitiva de la Fuente | Bisabuela materna, madre de Angélica | Segundo apellido pendiente | Familia; filiación interpretada de la respuesta |
+| Luis Ramón Rodríguez Panadero | Bisabuelo paterno, padre de Ramón | 1909, Descargamaría; vivió en Cadalso de Gata; jornalero | Familia confirma apellidos y coincidencia con F19 |
+| Felícitas Calvo | Bisabuela paterna, madre de Ramón | Segundo apellido pendiente | Familia + F19, corroborado por apellido materno de Ramón |
+| Teodosio del Bosque (apellido deducido) | Bisabuelo paterno, padre de Milagros | Segundo apellido y lugar pendientes | Nombre y relación aportados por familia |
+| María Arcelus (apellido deducido) | Bisabuela paterna, madre de Milagros | Segundo apellido y lugar pendientes | Nombre y relación aportados por familia |
+
+## Candidatos históricos / Hautagai historikoak
+| ID | Persona | Lugar | Fechas y dato | Vínculo |
+|---|---|---|---|---|
+| C01 | Gabino Regorigo Sanz | Coca | 32 años en 1902; resinero. 55 años en 1924; jornalero. Nacimiento aproximado 1868–1870. | No demostrado; apodo Gabinillo en F02 es solo una pista. |
+| C02 | Estanislao Regorigo Sanz | Coca | 26 años en 1902; jornalero. Nacimiento ~1875/76. | No demostrado; coincide en ambos apellidos con C01, podría ser hermano o familiar. |
+| C03 | Román Regorigo Rodríguez | Coca | 30 años en 1924; jornalero. Nacimiento ~1893/94. | No demostrado; posible coincidencia con el Román Regorigo citado en 1915. |
+| C04 | Ángela Regorigo Vigas | Coca | 69 años en 1924; nacimiento aproximado 1854–1855; fila 58 de página 7 (F09) | No demostrado |
+| C05 | Alejandro Muñoz Regorigo | Coca | Censo de 1924 | No demostrado |
+| C06 | Miguel y Roberto Villacorta Regorigo | Coca | Censo de 1924 | No demostrado |
+| C07 | Miguel del Bosque Pascual | Legazpi | Falleció en mayo de 2025, 71 años | No demostrado; misma zona y apellido |
+| C08 | Fermina del Bosque Pascual | Donostia | Falleció en noviembre de 2023, 71 años | No demostrado; coincidencia de ambos apellidos con C07 |
+
+## Fuentes / Iturriak
+- F01. [Esquela familiar de Gaspar García Beguiristain, El Diario Vasco](https://esquelas.diariovasco.com/necrologicas/Gaspar-Garcia-Beguiristain-598038.html). Publicada 10-02-2023. Coinciden cónyuge, descendientes y hermanos.
+- F02. [Esquela de Fernando Regorigo de la Fuente](https://esquelas.diariovasco.com/necrologicas/fernando-regorigo-de-la-fuente-650698.html). Publicada 30-10-2018. Coincide su esposa M.ª Ángeles Garmendia con F01.
+- F03. [Censo electoral Coca, 1902, segundo distrito, página 2](https://es.geneanet.org/registros/view/2690005/2). Biblioteca Pública de Segovia, SH-0092; imagen original examinada, filas 97 y 100.
+- F04. [Censo electoral de Coca, 1924, página 5](https://es.geneanet.org/registros/view/2703846/5). Biblioteca Pública de Segovia, SH-0092; imagen original examinada: Román y Gabino.
+- F05. [Censo de Coca 1924, índice completo](https://www.geneanet.org/registres/view/2703846). Otros portadores del apellido Regorigo.
+- F06. [Prensa histórica de 9-04-1915](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=614316). Román Regorigo figura en un expediente de reclutamiento de Coca.
+- F07. [Esquela Miguel del Bosque Pascual](https://esquelas.diariovasco.com/necrologicas/miguel-del-bosque-pascual-610801.html).
+- F08. [Esquela Fermina del Bosque Pascual](https://esquelas.diariovasco.com/necrologicas/fermina-del-bosque-pascual-630366.html).
+
+## Próximos documentos / Hurrengo agiriak
+1. Padres de Angélica y Fernando: nombre y segundo apellido, lugar de nacimiento. Buscar su matrimonio, y después sus partidas de bautismo en [FamilySearch: registros parroquiales de Segovia 1533–1987](https://www.familysearch.org/es/search/collection/1433451). Confirmar si C01–C04 encajan.
+2. Padres de Ramón y Milagros: confirmar si procedían de Cadalso, Cáceres, y segundo apellido de cada uno. Consultar [Archivo Municipal de Cadalso](https://archivo.dip-caceres.es/archivosmunicipales/municipio/cadalso/) y [Parroquia de la Purísima Concepción](https://diocesiscoriacaceres.es/parroquia/parroquia-de-la-purisima-concepcion/). No confundir con Cadalso de los Vidrios, Madrid.
+3. Padres de Gaspar: preguntar por los nombres de sus padres. Buscar registros sacramentales históricos en [Archivo Histórico de Euskadi](https://www.artxibo.euskadi.eus/ad53aArchivoHistoricoWar/sacramentales/maintSimple?locale=es) y [Archivo Diocesano de San Sebastián](https://artxiboa.mendezmende.org/es/).
+
+**Límite actual:** no existe todavía una cadena documental que conecte los candidatos nacidos en el siglo XIX con los abuelos. El apellido compartido no es prueba de parentesco.
+
+## Segunda ronda / Bigarren ikerketa-txanda
+La familia ha corroborado los datos que reconoce del registro inicial. Se conserva la distinción entre corroboración familiar y prueba documental de filiación. Objetivo de trabajo: 1880–1900, interpretando la referencia oral a 1980 como posible 1880. Cuatro líneas de investigación con idéntica prioridad.
+
+| Rama | Último anclaje conocido | Nuevo hallazgo o vía archivística | Puente todavía pendiente |
+|---|---|---|---|
+| Rodríguez | Ramón Rodríguez | F10–F12: fondos de Cadalso (Cáceres), localidad posible | Segundo apellido, origen y padres |
+| Del Bosque | Milagros del Bosque | F10–F12: registros parroquiales y boletines históricos; C07–C08 siguen sin vínculo | Segundo apellido, origen y padres |
+| García–Beguiristain | Gaspar García Beguiristain | C09–C11: matrimonio y descendencia histórica del apellido en Urretxu; F13–F15 | Identificar padres de Gaspar |
+| Regorigo | Angélica y Fernando | Ángela Regorigo Vigas, 69 años en 1924, verificada en original F09 | Identificar padres de Angélica y Fernando |
+
+### Nuevos candidatos / Hautagai berriak
+| ID | Persona | Lugar y dato | Estado |
+|---|---|---|---|
+| C09 | Elías Carlos de Beguiristain e Ymaz | Matrimonio con Tomasa en Villarreal de Urrechu; índice anterior a 1901 (F13) | Pista, sin parentesco demostrado con Gaspar |
+| C10 | Tomasa de Astaburuaga y Elgarresta | Cónyuge de C09 en el índice (F13) | Pista |
+| C11 | Basilia Juana Beguiristain Astaburuaga | Nacimiento 14-06-1899; padres C09 y C10 según árbol de terceros (F14) | Dato secundario sin partida original; no vinculada con Gaspar |
+
+### Fuentes adicionales / Iturri berriak
+- F09. [Censo de Coca, 1924, página 7](https://es.geneanet.org/registros/view/2703846/7). Imagen original, fila 58: Ángela Regorigo Vigas, 69 años. El nombre no prueba relación con la abuela Angélica.
+- F10. [Referencia de microfilmes parroquiales de Cadalso, Cáceres, 1621–1960](https://www.werelate.org/wiki/Source%3ACadalso%2C_C%C3%A1ceres%2C_Extremadura%2C_Spain._Registros_Parroquiales%2C_1621-1960): películas 1606321, 1606322 y 1606323. Fuente secundaria de catálogo; imágenes y partidas no examinadas. Buscar por número en el catálogo de FamilySearch.
+- F11. [Colección histórica del Boletín Oficial de Cáceres](https://bop.dip-caceres.es/bop/busqueda.html): boletines desde 1835 hasta 2001; consulta por año. También [Biblioteca Virtual de Prensa Histórica](https://prensahistorica.mcu.es/es/consulta/registro.do?id=1000106).
+- F12. [Censo-Guía de Archivos del Ministerio de Cultura](https://censoarchivos.cultura.gob.es/CensoGuia/archivos.htm?areaSelect=1&categoria=14&comunidadSelect=11&generalArchivo=&municipioSelect=0&nombreAr=&page=33&paisSelect=2&poblacionmenor=&provinciaSelect=0&sort=nombre&sortASC=0&subcategoria=): Archivo Municipal de Cadalso (Cáceres). Los censos de Cadalso de los Vidrios de Geneanet se excluyen por tratarse de Madrid.
+- F13. [Índice de matrimonio histórico Tomasa Astaburuaga / Elías Beguiristain](https://es.geneanet.org/fonds/individus/?go=1&nom=astaburuaga&prenom=Tomasa&size=50): índice de matrimonios españoles, fecha exacta no accesible en la vista consultada.
+- F14. [Árbol público de genealogía: Basilia Juana Beguiristain Astaburuaga](https://es.geneanet.org/fonds/individus/?go=1&nom=astaburuaga&prenom=Juana&size=50), fuente secundaria, propietario caguirre2.
+- F15. [Archivo municipal de Urretxu](https://www.urretxu.eus/es/ayuntamiento/organizacion-a/administracion-general/). Para registros históricos buscar también por el nombre Villarreal de Urrechu y las grafías Beguiristain/Begiristain, Ymaz/Imaz.
+
+**Resultado:** se amplían las pistas de cada familia, pero no se ha demostrado una nueva generación de ascendientes directos. El objetivo es igualar cobertura y criterios, no inventar cantidades idénticas de antepasados.
+## Tercera ronda / Hirugarren ikerketa-txanda
+Datos nuevos de la madre del usuario: Milagros del Bosque Arcelus (padres desconocidos); Luis García y Maritxu Beguiristain son padres de Gaspar; Lorenzo Regorigo y Primitiva de la Fuente se interpretan como padres de Angélica. Gaspar nació probablemente en Urretxu o Zumarraga; Angélica nació en Coca. Se identifican 4 de 8 bisabuelos por testimonio familiar.
+
+### Cruce de fuentes / Iturrien arteko lotura
+| ID | Hallazgo | Evidencia y grado de certeza |
+|---|---|---|
+| C12 | Maritxu Beguiristain Ocáriz y Luis García | F16: en esquela de Francisca Beguiristain Ocáriz, Zumarraga, 11-09-1978, aparecen Maritxu como hermana y Luis García como hermano político. Coincide la pareja de nombres facilitada por la familia. Muy probable, pendiente de partida o confirmación de segundo apellido. |
+| C13 | Francisca Beguiristain Ocáriz | F16: falleció 10-09-1978, 82 años, nacimiento aprox. 1895–1896; viuda de Manuel Garate. Probable hermana de Maritxu si C12 queda confirmado. |
+| C14 | Eulogio Beguiristain Ocáriz | F16: hermano de Francisca. F17: nacido el 18-08-1906 en Zumarraga; padres José Martín y Cecilia; fallecido el 19-08-1993. Identidad muy probable por apellidos, nombre y localidad. |
+| C15 | José Martín Beguiristain y Cecilia Ocáriz | F17 identifica los nombres de los padres de Eulogio. Apellidos inferidos de Eulogio, no expresados completos en el pasaje. Posibles tatarabuelos de Jakes, si se confirma la filiación de Maritxu con el mismo matrimonio. |
+| C16 | Lorenzo Regorigo Rodríguez | F18: BOE de 05-03-1939, p. 1294, resinero, reemplazo de 1930; edad aproximada compatible con ser padre de Fernando (1934/35). Posible identidad del bisabuelo Lorenzo, pero la publicación no acredita por sí sola el pueblo o su matrimonio con Primitiva. |
+
+**Conexiones:** C16 y C03 (Román Regorigo Rodríguez) comparten ambos apellidos; podrían estar emparentados, pero no se sabe cómo. La coincidencia del apellido Arcelus abre una segunda línea de investigación para la abuela paterna; todavía no se ha identificado documentalmente a sus padres. No se asigna el origen de Cadalso a ninguno de los abuelos hasta aclararlo.
+
+### Nuevas fuentes / Iturri berriak
+- F16. [Hoja del Lunes de San Sebastián, 11-09-1978, p. 5](https://w390w.gipuzkoa.net/WAS/CORP/DKPAtzokoPrentsaWEB/argitalpen/69669/data/274312800000/1/imprimir#page=5), esquela de Francisca Beguiristain Ocáriz. Localidad Zumarraga; documento hemerográfico consultado en texto indexado.
+- F17. [La Guerra Civil y el Franquismo en Zumarraga / Gerra Zibila eta Frankismoa Zumarragan](https://www.academia.edu/95524839/La_Guerra_Civil_y_el_Franquismo_en_Zumarraga_Gerra_Zibila_eta_Frankismoa_Zumarragan), Antonio Prada, Maialen Aranguren y Ana Peña, Ayuntamiento de Zumarraga, 2014, p. 407. Entrada Eulogio Beguiristain Ocariz. Fuente histórica secundaria con referencias al archivo municipal.
+- F18. [BOE, 5 de marzo de 1939, p. 1294](https://www.boe.es/gazeta/dias/1939/03/05/pdfs/BOE-1939-64.pdf#page=20), Lorenzo Regorigo Rodríguez, resinero.
+
+### Preguntas restantes / Galdera berriak
+- Ramón Rodríguez: segundo apellido, pueblo de nacimiento y padres.
+- Milagros del Bosque Arcelus: pueblo de nacimiento, nombres de padres y hermanos si se recuerdan.
+- Luis García: segundo apellido. Maritxu Beguiristain: confirmar si era Ocáriz y si tenía hermanos llamados Francisca y Eulogio.
+- Lorenzo Regorigo: confirmar si era Rodríguez y resinero; Primitiva de la Fuente: segundo apellido. Confirmar que ambos son padres de Angélica si hubiera ambigüedad en la respuesta original.
+## Cuarta ronda / Laugarren ikerketa-txanda
+El usuario aporta los cuatro nombres de los bisabuelos paternos: Luis (interpretación de «luus») y Felicitas son padres de Ramón Rodríguez; Teodosio y María son padres de Milagros del Bosque Arcelus. Los ocho bisabuelos tienen ya nombre de pila según testimonio familiar.
+
+### Cruce Rodríguez–Felicitas en Cadalso
+| ID | Persona | Dato documental | Estado |
+|---|---|---|---|
+| C17 | Luis Ramón Rodríguez Panadero | Nacido en Descargamaría (Cáceres) en 1909; vecino de Cadalso de Gata; jornalero; esposo de Felícitas Calvo; padre de tres hijos según expediente (F19). | Coincidencia muy fuerte de ambos nombres y Cadalso, pendiente de acreditar que uno de los hijos era Ramón. |
+| C18 | Felícitas Calvo | Esposa de C17 en F19. | Posible bisabuela; apellido por confirmar. |
+| C19 | Ramón Rodríguez | Padre de C17, según F19. | Posible tatarabuelo, no confundir con el abuelo del usuario. |
+| C20 | Dolores Panadero | Madre de C17, según F19. | Posible tatarabuela. |
+
+Si la familia confirma que Ramón se apellidaba Rodríguez Calvo, la coincidencia se refuerza considerablemente. La ficha histórica y los datos de filiación no prueban todavía el vínculo con el abuelo. Buscar partida de nacimiento o matrimonio de C17 y registro de nacimiento de su hijo Ramón. Para Del Bosque y Arcelus no se encontró aún una fuente que vincule Teodosio con María.
+
+- F19. [Ficha de Luis Ramón Rodríguez Panadero, Asociación Salamanca Memoria y Justicia](https://salamancamemoriayjusticia.org/vic_ver.asp?id=20319). Registro secundario basado en expediente histórico de la Prisión Provincial de Salamanca, caja 377, signatura 35733; menciona los nombres de sus padres y cónyuge y sus tres hijos sin identificarlos individualmente. No se ha consultado el expediente original.
+- F20. [Cementerio municipal de Cadalso, colección Geneanet](https://pt.geneanet.org/cemit%C3%A9rio/collection/219873-cementerio-municipal-de-cadalso): nueva vía de búsqueda de lápidas, no se ha localizado aún la de esta familia.
+
+**Confirmaciones a solicitar:** si Ramón Rodríguez se apellidaba Calvo; si su padre Luis tenía los apellidos Rodríguez Panadero, su madre era Felicitas Calvo y si procedían de Descargamaría/Cadalso; si Milagros nació en Gipuzkoa o Extremadura; apellidos completos de Teodosio y María, nombres de hermanos de Milagros. Se mantienen pendientes las confirmaciones de la ronda anterior.
+## Quinta ronda / Bosgarren ikerketa-txanda
+**Confirmación familiar:** Ramón Rodríguez Calvo y su padre Luis Rodríguez Panadero. Milagros nació en Extremadura. Este cruce con F19 permite considerar identificados a Luis Ramón Rodríguez Panadero y Felícitas Calvo con alta confianza, así como a los padres de Luis (tatarabuelos paternos). La conexión no depende de la similitud de un único apellido; coinciden los dos apellidos, los nombres de ambos cónyuges y la localidad de referencia. Se conserva pendiente obtener la partida civil o parroquial que vincule explícitamente a Ramón hijo.
+
+### Ascendencia identificada de la rama Rodríguez–Calvo
+| Generación | Personas | Detalle |
+|---|---|---|
+| Abuelos | Ramón Rodríguez Calvo | Confirmado por familia |
+| Bisabuelos | Luis Ramón Rodríguez Panadero y Felícitas Calvo | Luis nacido en 1909 en Descargamaría, vecino de Cadalso de Gata, jornalero; tres hijos según F19 |
+| Tatarabuelos | Ramón Rodríguez y Dolores Panadero | Padres de Luis, identificados por F19; segundos apellidos, fechas y lugares pendientes |
+
+### Rama Beguiristain–Ocáriz: documentos del siglo XIX
+Se cruzó la esquela de Francisca (F16), que menciona juntos a Maritxu y Luis García, con el estudio histórico de Eulogio (F17), y después con el índice oficial del Archivo Histórico Diocesano. La unión de Maritxu con esta familia es altamente plausible, pero todavía debe confirmarse por la familia o por su partida; por ello todos los ascendientes de esta cadena se presentan como hipótesis de parentesco, aunque los documentos y las personas históricas sean reales.
+
+| ID | Persona / evento | Datos acreditados por el índice | Fuente |
+|---|---|---|---|
+| C15a | José Martín Beguiristain Arratibel | Bautismo el 02-08-1868; San Martín de Tours, Ataun; hijo de Bernardo Beguiristain Dorronsoro y María Carmen Arratibel Barandiaran | F21 |
+| C15b | Cecilia Ocáriz Alcorta | Matrimonio con José Martín el 20-08-1895; parroquia Nuestra Señora de la Asunción, Zumarraga | F22 |
+| C21 | Bernardo Beguiristain Dorronsoro | Padre de José Martín según su bautismo | F21 |
+| C22 | María Carmen Arratibel Barandiaran | Madre de José Martín según su bautismo | F21 |
+
+**Cadena de trabajo (no toda verificada):** Bernardo + María Carmen → José Martín (1868) + Cecilia (matrimonio 1895) → posible hija Maritxu → Gaspar (1946/47–2023) → Josune → Jakes y Nahia. La primera flecha está documentada en F21; la pareja en F22; la filiación de Maritxu con José Martín y Cecilia permanece pendiente. Si se confirma, la línea supera el objetivo de 1880–1900. No se asignan las personas nacidas en los siglos XVII y XVIII con apellidos similares a esta familia, porque no se encontró un enlace nominal.
+
+### Nuevas fuentes y vías verificadas
+- F21. [Índice sacramental oficial del bautismo de José Martín Beguiristain Arratibel](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=412497&sacramento=b). Archivo Histórico Diocesano de San Sebastián, DEAH/F06.044//1420/003-01(f.125r,nº44/B,1868-08-02), folio 125r, partida 44, microfilm M521-02, identificador 16-02149-0125. Padres nombrados en índice. No se adquirió copia certificada.
+- F22. [Índice sacramental oficial del matrimonio de José Martín y Cecilia](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1285328&sacramento=m). DEAH/F06.163//3329/001-01(f.100r,nº15/M,1895-08-20), folio 100r, partida 15, microfilm M515-02, ID digital 16-02106-0100. El índice no enumera a los padres de los contrayentes. No se adquirió copia.
+- F23. [Archivo Diocesano: índices sacramentales hasta 1900](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales.html). Consultadas variantes Beguiristain/Begiristain, Ocáriz y Alcorta. No apareció partida de Cecilia ni Maritxu; no se puede descartar que consten con otra grafía o en otro registro. El archivo informa que las partidas posteriores a 1900 requieren consulta directa.
+- F24. [Archivo Municipal de Descargamaría: exposición de fondos digitalizados](https://archivo.dip-caceres.es/blog/arca-itinerantes/descargamaria/?wpv_paged=3&wpv_view_count=7343-TCPID14173). Padrón cobratorio de 1872, referencia ES.10071.AMUDES/04.02.06.09//00334/001; no se ha transcrito ni conectado ninguna persona.
+- F25. [Guía del fondo de Descargamaría](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=1629524&eventDescendiente=descendienteDetail&id=1804540): la descripción menciona padrones desde 1950. [Parroquia San Julián el Hospitalario](https://diocesiscoriacaceres.es/parroquia/parroquia-de-san-julian-el-hospitalario/) para la partida de Luis (1909).
+- F26. [Archivo Municipal de Coca, Censo-Guía](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=46859). Una investigación académica sobre Coca menciona padrones de 1935, 1945 y 1955 ([Antropología médica de la Villa de Coca](https://www.academia.edu/115940859/Antropolog%C3%ADa_m%C3%A9dica_de_la_Villa_de_Coca_Segovia_)). Pueden identificar el hogar de Lorenzo y Primitiva y los hijos; no se ha localizado copia nominal digital de esos padrones.
+
+### Balance de las cuatro ramas / Lau adarren egoera
+| Rama | Avance | Siguiente prueba decisiva |
+|---|---|---|
+| Rodríguez–Calvo | 1909 y dos tatarabuelos identificados con alta confianza | Partida de Luis y partida de Ramón; matrimonio de Ramón Rodríguez y Dolores Panadero; padres de Felícitas Calvo |
+| Del Bosque–Arcelus | Bisabuelos Teodosio y María por familia; Milagros nació en Extremadura | Pueblo de nacimiento de Milagros, segundo apellido de Teodosio y nombre completo de María, o partida de nacimiento/matrimonio de Milagros |
+| García–Beguiristain | José Martín (1868) y padres identificados por índice; falta confirmar la filiación de Maritxu; Luis García sin segundo apellido | Confirmar hermana/hermano y partida de Maritxu; segundo apellido de Luis García |
+| Regorigo–de la Fuente | Lorenzo y Primitiva por familia, posible Lorenzo Rodríguez documentado en 1939; candidatos de 1855–1894 separados | Partida de matrimonio de Lorenzo y Primitiva o padrón de Coca 1935–1955; nacimiento de Angélica o Fernando |
+
+### Presentación privada para Nochevieja
+El árbol interactivo muestra las ramas confirmadas por familia y permite activar hipótesis documentales por separado. Los enlaces a fuentes se abren solamente al solicitarlos. No se incluyen retratos inventados ni se publica información familiar en un sitio público. Las relaciones de tíos/parejas y primos con filiación ambigua se muestran como familia ampliada, sin líneas que afirmen una relación no demostrada.

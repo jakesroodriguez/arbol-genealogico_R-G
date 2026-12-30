@@ -1,0 +1,1701 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raíces · Sustraiak — Familia Rodríguez García</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4efe6;
+  --paper-deep:#ebe4d6;
+  --surface:#fbf9f4;
+  --surface-prob:#f6f1e4;
+  --ink:#1d231f;
+  --ink-soft:#444b45;
+  --muted:#67645a;
+  --rule:#d2c8b6;
+  --rule-strong:#9b907d;
+  --line-solid:#6e685a;
+  --line-dash:#9d8858;
+  --accent:#264638;
+  --serif:'Newsreader','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif;
+  --sans:'Source Sans 3','Segoe UI',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  color:var(--ink);
+  font:14px/1.45 var(--sans);
+  background:var(--paper);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+h1,h2,h3,h4,p{margin:0}
+.hidden{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+/* Masthead */
+.masthead{
+  position:relative;
+  border-top:3px solid var(--ink);
+  border-bottom:1px solid var(--rule-strong);
+  background:var(--surface);
+  padding:14px 28px 13px;
+  display:grid;
+  grid-template-columns:1fr auto;
+  align-items:center;
+  gap:20px;
+}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.monogram{
+  width:42px;height:42px;flex:0 0 42px;
+  border:1px solid var(--ink);
+  box-shadow:inset 0 0 0 3px var(--surface),inset 0 0 0 4px var(--rule);
+  display:grid;place-items:center;
+  font:500 13px/1 var(--serif);
+  letter-spacing:.08em;
+  color:var(--ink);
+}
+.brand-text{min-width:0}
+.brand h1{
+  font:500 clamp(22px,2.2vw,30px)/1.05 var(--serif);
+  letter-spacing:-.015em;
+  color:var(--ink);
+}
+.brand h1 .sep{color:var(--rule-strong);margin:0 .22em;font-weight:400}
+.brand-sub{
+  margin-top:3px;
+  font:500 11px/1.2 var(--sans);
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.mast-actions{display:flex;align-items:center;gap:10px}
+.search-wrap{position:relative;width:236px}
+.search-wrap svg{
+  position:absolute;left:9px;top:50%;transform:translateY(-50%);
+  width:14px;height:14px;color:var(--muted);pointer-events:none;
+}
+.search-wrap input{
+  width:100%;
+  height:34px;
+  padding:0 10px 0 30px;
+  border:1px solid var(--rule);
+  border-radius:2px;
+  background:var(--paper);
+  font-size:13px;
+  color:var(--ink);
+  transition:border-color .15s,background .15s;
+}
+.search-wrap input::placeholder{color:var(--muted)}
+.search-wrap input:focus{border-color:var(--ink);background:var(--surface)}
+.lang-toggle{
+  display:inline-flex;
+  border:1px solid var(--rule);
+  border-radius:2px;
+  background:var(--paper);
+  height:34px;
+}
+.lang-toggle button{
+  padding:0 10px;
+  font:600 11.5px/1 var(--sans);
+  letter-spacing:.08em;
+  color:var(--muted);
+  transition:background .15s,color .15s;
+}
+.lang-toggle button+button{border-left:1px solid var(--rule)}
+.lang-toggle button.active{background:var(--ink);color:var(--surface)}
+.icon-btn{
+  width:34px;height:34px;
+  display:grid;place-items:center;
+  border:1px solid var(--rule);
+  border-radius:2px;
+  background:var(--surface);
+  color:var(--ink-soft);
+  transition:background .15s,border-color .15s,color .15s;
+}
+.icon-btn:hover{background:var(--paper-deep);border-color:var(--rule-strong);color:var(--ink)}
+.icon-btn svg{width:15px;height:15px}
+
+/* Navigation & Branch Index Ledger */
+.ledger-bar{
+  background:var(--surface);
+  border-bottom:1px solid var(--rule);
+  padding:0 28px;
+  display:flex;
+  align-items:stretch;
+  justify-content:space-between;
+  gap:24px;
+  min-height:46px;
+}
+.tabs{display:flex;align-items:stretch;gap:22px;flex-shrink:0}
+.tab{
+  position:relative;
+  display:inline-flex;align-items:center;gap:6px;
+  font:500 13.5px/1 var(--sans);
+  color:var(--muted);
+  padding:13px 0 11px;
+  border-bottom:2px solid transparent;
+  transition:color .15s,border-color .15s;
+  white-space:nowrap;
+}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--ink);font-weight:600;border-bottom-color:var(--ink)}
+.tab .count{
+  font:500 11px/1 var(--sans);
+  font-variant-numeric:tabular-nums;
+  color:var(--muted);
+}
+.branches{
+  display:flex;
+  align-items:stretch;
+  gap:4px;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+.branches::-webkit-scrollbar{display:none}
+.branch-btn{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 12px;
+  border-bottom:2px solid transparent;
+  white-space:nowrap;
+  transition:background .15s,border-color .15s,opacity .15s;
+  text-align:left;
+}
+.branch-btn:hover{background:var(--paper)}
+.branch-btn.active{background:var(--paper);border-bottom-color:var(--color)}
+.branch-btn.muted{opacity:.48}
+.branch-swatch{
+  width:12px;height:3px;background:var(--color);flex:0 0 12px;
+}
+.branch-btn strong{
+  font:500 13px/1.15 var(--serif);
+  color:var(--ink);
+  display:block;
+}
+.branch-btn small{
+  font:400 10.5px/1.15 var(--sans);
+  color:var(--muted);
+  display:block;
+}
+
+/* Main Desktop Workspace */
+.workspace{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  min-height:calc(100vh - 122px);
+}
+.workspace.drawer-open{
+  grid-template-columns:minmax(0,1fr) 370px;
+}
+.main-col{min-width:0;display:flex;flex-direction:column}
+
+/* Tree Toolbar */
+.toolbar{
+  padding:9px 28px;
+  background:var(--paper);
+  border-bottom:1px solid var(--rule);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.toolbar-left,.toolbar-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.view-title{
+  font:500 16px/1.15 var(--serif);
+  color:var(--ink);
+}
+.view-hint{
+  font:400 12px/1.2 var(--sans);
+  color:var(--muted);
+}
+.check-opt{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12.5px;color:var(--ink-soft);cursor:pointer;
+  user-select:none;
+}
+.check-opt input{accent-color:var(--ink);width:14px;height:14px;margin:0;cursor:pointer}
+.legend{
+  display:inline-flex;align-items:center;gap:12px;
+  font-size:11.5px;color:var(--muted);
+  padding-left:14px;border-left:1px solid var(--rule);
+}
+.leg-item{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.leg-item svg{width:22px;height:8px;overflow:visible}
+.zoom-group{
+  display:inline-flex;align-items:center;
+  border:1px solid var(--rule);border-radius:2px;
+  background:var(--surface);
+  height:30px;
+}
+.zoom-group button{
+  height:100%;padding:0 9px;
+  font-size:12.5px;font-weight:500;color:var(--ink-soft);
+  transition:background .12s,color .12s;
+}
+.zoom-group button:hover{background:var(--paper-deep);color:var(--ink)}
+.zoom-group button+button,.zoom-group span{border-left:1px solid var(--rule)}
+.zoom-level{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:46px;height:100%;padding:0 6px;
+  font:500 11.5px/1 var(--sans);
+  font-variant-numeric:tabular-nums;
+  color:var(--ink);
+}
+.zoom-group .fit-btn{
+  border-left:1px solid var(--rule);
+  font-size:11.5px;letter-spacing:.03em;padding:0 10px;
+}
+
+/* Interactive Pan/Zoom Tree Viewport */
+.viewport{
+  position:relative;
+  height:clamp(540px,calc(100vh - 208px),920px);
+  overflow:auto;
+  background-color:var(--paper);
+  background-image:
+    linear-gradient(to right,rgba(155,144,125,.08) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(155,144,125,.08) 1px,transparent 1px);
+  background-size:48px 48px;
+  cursor:grab;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+  scrollbar-color:var(--rule-strong) transparent;
+}
+.viewport.dragging{cursor:grabbing;user-select:none}
+.stage{
+  position:relative;
+  margin:0 auto;
+}
+.board{
+  width:1790px;
+  height:870px;
+  position:absolute;
+  top:0;left:0;
+  transform-origin:0 0;
+}
+.connectors{
+  position:absolute;
+  inset:0;
+  width:1790px;
+  height:870px;
+  pointer-events:none;
+  overflow:visible;
+}
+.conn-path{
+  fill:none;
+  stroke:var(--line-solid);
+  stroke-width:1.45;
+  stroke-linecap:square;
+  stroke-linejoin:miter;
+  transition:opacity .18s,stroke .18s,stroke-width .18s;
+}
+.conn-path.dashed{
+  stroke:var(--line-dash);
+  stroke-dasharray:5 4;
+}
+.conn-path.dim{opacity:.14}
+.conn-path.lit{
+  stroke:var(--ink);
+  stroke-width:2;
+  opacity:1;
+}
+.conn-path.lit.dashed{stroke:#7b622a}
+.union-mark{
+  fill:var(--surface);
+  stroke:var(--line-solid);
+  stroke-width:1.35;
+  transition:opacity .18s,stroke .18s,fill .18s;
+}
+.union-mark.dashed{stroke:var(--line-dash)}
+.union-mark.dim{opacity:.14}
+.union-mark.lit{stroke:var(--ink);fill:var(--ink)}
+
+/* Branch Column Headers & Generation Axis */
+.col-header{
+  position:absolute;
+  top:14px;
+  width:386px;
+  padding-bottom:7px;
+  border-bottom:1px solid var(--rule);
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:8px;
+  pointer-events:none;
+}
+.col-header::after{
+  content:'';
+  position:absolute;left:0;bottom:-1px;width:44px;height:2px;
+  background:var(--color);
+}
+.col-header strong{
+  font:500 12px/1 var(--sans);
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+}
+.col-header span{
+  font:italic 400 12px/1 var(--serif);
+  color:var(--muted);
+}
+.col-divider{
+  position:absolute;
+  top:42px;
+  bottom:24px;
+  width:1px;
+  border-left:1px dotted rgba(155,144,125,.42);
+  pointer-events:none;
+}
+.gen-guide{
+  position:absolute;
+  left:14px;
+  right:20px;
+  height:1px;
+  border-top:1px solid rgba(155,144,125,.2);
+  pointer-events:none;
+}
+.gen-label{
+  position:absolute;
+  left:14px;
+  width:78px;
+  padding-right:8px;
+  text-align:right;
+  pointer-events:none;
+}
+.gen-label b{
+  display:block;
+  font:600 10.5px/1.1 var(--sans);
+  letter-spacing:.1em;
+  color:var(--ink-soft);
+  font-variant-numeric:tabular-nums;
+}
+.gen-label span{
+  display:block;
+  margin-top:2px;
+  font:italic 400 11.5px/1.15 var(--serif);
+  color:var(--muted);
+}
+.group-tag{
+  position:absolute;
+  width:386px;
+  padding-top:6px;
+  border-top:1px solid var(--rule);
+  text-align:center;
+  font:500 10px/1.1 var(--sans);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--muted);
+  pointer-events:none;
+}
+.group-tag.dashed{border-top-style:dashed;border-top-color:#b8a577;color:#7a6431}
+
+/* Tree Plate Cards */
+.person{
+  position:absolute;
+  width:184px;
+  min-height:70px;
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-top:2.5px solid var(--color);
+  border-radius:2px;
+  padding:9px 11px 10px;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  text-align:left;
+  box-shadow:0 1px 2px rgba(29,35,31,.05);
+  transition:border-color .16s,box-shadow .16s,opacity .18s,background .16s,transform .16s;
+}
+.person:hover{
+  border-color:var(--rule-strong);
+  border-top-color:var(--color);
+  box-shadow:0 4px 12px rgba(29,35,31,.1);
+  transform:translateY(-1px);
+  z-index:4;
+}
+.person.probable,.person.suspect{
+  background:var(--surface-prob);
+  border-style:dashed;
+  border-top-style:solid;
+  border-color:#c6b48c;
+  border-top-color:var(--color);
+}
+.person.selected{
+  outline:2px solid var(--ink);
+  outline-offset:1px;
+  background:#fffdf9;
+  box-shadow:0 6px 18px rgba(29,35,31,.14);
+  z-index:5;
+}
+.person.related-hi{
+  border-color:var(--rule-strong);
+  background:#fffefa;
+  z-index:3;
+}
+.person.dim{opacity:.18}
+.person.self{
+  box-shadow:0 0 0 1px var(--rule-strong),0 2px 6px rgba(29,35,31,.08);
+}
+.thumb{
+  flex:0 0 36px;
+  width:36px;height:42px;
+  border:1px solid var(--rule);
+  overflow:hidden;
+  background:var(--paper-deep);
+}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.ptext{min-width:0;flex:1}
+.pname{
+  display:block;
+  font:600 13.5px/1.18 var(--serif);
+  color:var(--ink);
+  letter-spacing:-.005em;
+  overflow-wrap:break-word;
+}
+.pmeta{
+  display:block;
+  margin-top:4px;
+  font:400 11px/1.25 var(--sans);
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+.pflag{
+  display:inline-block;
+  margin-top:3px;
+  font:500 9.5px/1 var(--sans);
+  letter-spacing:.07em;
+  text-transform:uppercase;
+  color:#7a6431;
+}
+
+/* Extended Family Ledger Below Tree */
+.extended-band{
+  border-top:1px solid var(--rule-strong);
+  background:var(--surface);
+  padding:20px 28px 22px;
+}
+.extended-head{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--rule);
+  margin-bottom:16px;
+}
+.extended-head h3{
+  font:500 18px/1.1 var(--serif);
+  color:var(--ink);
+}
+.extended-head p{
+  font:400 12.5px/1.3 var(--sans);
+  color:var(--muted);
+}
+.ext-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+}
+.ext-col h4{
+  display:flex;align-items:center;gap:8px;
+  font:600 11px/1.2 var(--sans);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  padding-bottom:6px;
+  border-bottom:1px solid var(--rule);
+  margin-bottom:4px;
+}
+.ext-col h4::before{
+  content:'';width:10px;height:3px;background:var(--color);
+}
+.ext-list{list-style:none;margin:0;padding:0}
+.ext-list li+li{border-top:1px solid rgba(210,200,182,.5)}
+.ext-item{
+  width:100%;
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:12px;
+  padding:7px 2px;
+  text-align:left;
+  transition:background .12s,padding-left .12s;
+}
+.ext-item:hover{background:var(--paper);padding-left:6px}
+.ext-item.selected{background:var(--paper-deep);padding-left:6px}
+.ext-item.dim{opacity:.28}
+.ext-name{
+  font:500 14px/1.25 var(--serif);
+  color:var(--ink);
+}
+.ext-role{
+  font:400 11.5px/1.25 var(--sans);
+  color:var(--muted);
+  text-align:right;
+  max-width:56%;
+}
+.ext-role.prob{color:#7a6431;font-style:italic}
+
+/* Directory & Historical Candidates Views */
+.directory-wrap{
+  padding:22px 28px 28px;
+  background:var(--paper);
+  flex:1;
+}
+.directory{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(272px,1fr));
+  gap:12px;
+}
+.directory .person{
+  position:static;
+  width:auto;
+  min-height:84px;
+  padding:12px 14px;
+}
+.directory .thumb{width:46px;height:54px;flex-basis:46px}
+.directory .pname{font-size:16px}
+.directory .pmeta{font-size:12px}
+.empty{
+  padding:48px 20px;
+  text-align:center;
+  font:italic 400 15px/1.4 var(--serif);
+  color:var(--muted);
+  border:1px dashed var(--rule-strong);
+  background:var(--surface);
+}
+
+/* Editorial Footer */
+.colophon{
+  border-top:1px solid var(--rule);
+  background:var(--paper);
+  padding:12px 28px 16px;
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+  font:400 12px/1.3 var(--sans);
+  color:var(--muted);
+}
+
+/* Desktop Docked Dossier Drawer / Mobile Modal */
+.dossier-backdrop{
+  display:none;
+}
+.dossier{
+  background:var(--surface);
+  border-left:1px solid var(--rule-strong);
+  display:none;
+  flex-direction:column;
+  position:sticky;
+  top:0;
+  height:100vh;
+  max-height:100vh;
+  overflow-y:auto;
+}
+.workspace.drawer-open .dossier{
+  display:flex;
+}
+.dossier-top{
+  position:sticky;top:0;z-index:2;
+  background:var(--surface);
+  border-bottom:1px solid var(--rule);
+  padding:11px 18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.dossier-kicker{
+  font:600 10.5px/1 var(--sans);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.close-btn{
+  width:28px;height:28px;
+  display:grid;place-items:center;
+  border:1px solid var(--rule);
+  border-radius:2px;
+  color:var(--ink-soft);
+  transition:background .12s,color .12s,border-color .12s;
+}
+.close-btn:hover{background:var(--paper-deep);border-color:var(--rule-strong);color:var(--ink)}
+.close-btn svg{width:14px;height:14px}
+.dossier-body{padding:22px 22px 28px}
+.d-accent{height:3px;width:44px;background:var(--color);margin-bottom:12px}
+.d-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px}
+.d-portrait{
+  flex:0 0 64px;
+  width:64px;height:78px;
+  border:1px solid var(--rule-strong);
+  background:var(--paper-deep);
+  display:grid;place-items:center;
+  overflow:hidden;
+  font:500 20px/1 var(--serif);
+  color:var(--muted);
+  letter-spacing:.04em;
+}
+.d-portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.d-role{
+  font:600 11px/1.2 var(--sans);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--color);
+}
+.d-name{
+  margin-top:4px;
+  font:500 25px/1.12 var(--serif);
+  color:var(--ink);
+  letter-spacing:-.01em;
+}
+.d-meta{
+  margin-top:6px;
+  font:400 13px/1.3 var(--sans);
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+.status-line{
+  display:inline-flex;align-items:center;gap:6px;
+  margin-top:10px;
+  padding:4px 8px;
+  border:1px solid var(--rule);
+  background:var(--paper);
+  font:500 11px/1.2 var(--sans);
+  color:var(--ink-soft);
+}
+.status-line.probable,.status-line.candidate{
+  border-style:dashed;
+  border-color:#b89f69;
+  background:var(--surface-prob);
+  color:#6c5625;
+}
+.d-section{
+  margin-top:20px;
+  padding-top:16px;
+  border-top:1px solid var(--rule);
+}
+.d-section h3{
+  font:600 11px/1.2 var(--sans);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:8px;
+}
+.d-section p{
+  font:400 14.5px/1.55 var(--serif);
+  color:var(--ink);
+}
+.rel-group{margin-top:10px}
+.rel-group:first-of-type{margin-top:0}
+.rel-label{
+  display:block;
+  font:500 11px/1.2 var(--sans);
+  color:var(--muted);
+  margin-bottom:5px;
+}
+.rel-links{display:flex;flex-direction:column;gap:4px}
+.rel-link{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:6px 8px;
+  border:1px solid var(--rule);
+  background:var(--paper);
+  border-radius:2px;
+  font:500 13.5px/1.2 var(--serif);
+  color:var(--ink);
+  text-align:left;
+  transition:background .12s,border-color .12s;
+}
+.rel-link:hover{background:var(--paper-deep);border-color:var(--rule-strong)}
+.rel-link span.flag{
+  font:italic 400 11px/1 var(--sans);
+  color:#7a6431;
+}
+.src-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.src-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:8px 10px;
+  border:1px solid var(--rule);
+  border-radius:2px;
+  background:var(--paper);
+  color:var(--accent);
+  font:500 12.5px/1.25 var(--sans);
+  text-decoration:none;
+  transition:background .12s,border-color .12s;
+}
+.src-list a:hover{background:var(--paper-deep);border-color:var(--rule-strong);text-decoration:underline}
+.photo-box{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.photo-box input{display:none}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:6px 11px;
+  border:1px solid var(--rule-strong);
+  border-radius:2px;
+  background:var(--surface);
+  font:500 12px/1 var(--sans);
+  color:var(--ink);
+  cursor:pointer;
+  transition:background .12s;
+}
+.btn-outline:hover{background:var(--paper-deep)}
+.photo-note{display:block;margin-top:6px;font-size:11.5px;color:var(--muted)}
+
+/* Keyboard hint badge on desktop */
+.kbd-hint{
+  font:400 11.5px/1 var(--sans);
+  color:var(--muted);
+}
+.kbd-hint kbd{
+  font:500 10.5px/1 var(--sans);
+  padding:2px 5px;
+  border:1px solid var(--rule);
+  background:var(--surface);
+  border-radius:2px;
+  color:var(--ink-soft);
+}
+
+/* Narrow desktop / Tablet / Mobile Drawer Fallback */
+@media(max-width:1180px){
+  .workspace.drawer-open{grid-template-columns:minmax(0,1fr)}
+  .workspace.drawer-open .dossier-backdrop{
+    display:block;
+    position:fixed;inset:0;z-index:29;
+    background:rgba(24,28,25,.42);
+  }
+  .workspace.drawer-open .dossier{
+    position:fixed;top:0;right:0;bottom:0;z-index:30;
+    width:min(400px,100vw);
+    box-shadow:-12px 0 36px rgba(20,24,21,.18);
+  }
+}
+@media(max-width:920px){
+  .masthead{padding:12px 16px;grid-template-columns:1fr;gap:12px}
+  .mast-actions{justify-content:space-between}
+  .search-wrap{flex:1;width:auto}
+  .ledger-bar{padding:0 16px;flex-direction:column;gap:0}
+  .tabs{border-bottom:1px solid var(--rule)}
+  .toolbar,.extended-band,.directory-wrap,.colophon{padding-left:16px;padding-right:16px}
+  .ext-grid{grid-template-columns:1fr;gap:16px}
+  .legend,.kbd-hint{display:none}
+  .viewport{height:64vh;min-height:420px}
+}
+@media print{
+  @page{size:landscape;margin:10mm}
+  .mast-actions,.ledger-bar,.toolbar,.dossier,.dossier-backdrop,.colophon .hint-text{display:none!important}
+  .workspace,.workspace.drawer-open{display:block;min-height:0}
+  .viewport{height:auto;overflow:visible;background:var(--paper)}
+  .stage{width:auto!important;height:auto!important}
+  .board{position:static;transform:none!important;margin:0 auto;zoom:.56}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="brand">
+    <div class="monogram" aria-hidden="true">R·G</div>
+    <div class="brand-text">
+      <h1>Raíces<span class="sep">·</span>Sustraiak</h1>
+      <div class="brand-sub" data-i="subtitle">Familia Rodríguez García · Archivo genealógico</div>
+    </div>
+  </div>
+  <div class="mast-actions">
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="search" type="search" placeholder="Buscar persona o lugar…" aria-label="Buscar persona o lugar">
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Idioma / Hizkuntza">
+      <button id="es" class="active" type="button">ES</button>
+      <button id="eu" type="button">EU</button>
+    </div>
+    <button id="printBtn" class="icon-btn" type="button" title="Imprimir lámina" aria-label="Imprimir lámina">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="14" width="12" height="7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/></svg>
+    </button>
+    <button id="fullscreen" class="icon-btn" type="button" title="Pantalla completa" aria-label="Pantalla completa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+</header>
+
+<nav class="ledger-bar" aria-label="Navegación principal">
+  <div class="tabs" role="tablist">
+    <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="tree"><span data-i="tree">Árbol</span> <span class="count" id="c-tree"></span></button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-tab="people"><span data-i="people">Familia</span> <span class="count" id="c-people"></span></button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-tab="candidates"><span data-i="candidates">Investigación histórica</span> <span class="count" id="c-cand"></span></button>
+  </div>
+  <div class="branches" id="branches" role="group" aria-label="Filtrar por rama"></div>
+</nav>
+
+<div class="workspace" id="workspace">
+  <div class="main-col">
+    <div class="toolbar">
+      <div class="toolbar-left">
+        <h2 class="view-title" id="paneltitle">Árbol genealógico</h2>
+        <span class="view-hint" id="panelmeta">Selecciona cualquier nombre para abrir su ficha al lado.</span>
+      </div>
+      <div class="toolbar-right" id="treecontrols">
+        <label class="check-opt">
+          <input id="hyp" type="checkbox" checked>
+          <span data-i="hyp">Hipótesis s. XIX</span>
+        </label>
+        <div class="legend" aria-hidden="true">
+          <span class="leg-item"><svg viewBox="0 0 22 8"><line x1="0" y1="4" x2="22" y2="4" stroke="#6e685a" stroke-width="1.5"/></svg><span data-i="legSolid">Confirmado</span></span>
+          <span class="leg-item"><svg viewBox="0 0 22 8"><line x1="0" y1="4" x2="22" y2="4" stroke="#9d8858" stroke-width="1.5" stroke-dasharray="4 3"/></svg><span data-i="legDash">Por verificar</span></span>
+        </div>
+        <div class="zoom-group">
+          <button id="minus" type="button" aria-label="Reducir">−</button>
+          <span class="zoom-level" id="zoomlevel">100%</span>
+          <button id="plus" type="button" aria-label="Ampliar">+</button>
+          <button id="fit" class="fit-btn" type="button" data-i="fit">Ajustar</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="treeview">
+      <div class="viewport" id="viewport" title="Arrastra para moverte · Ctrl+rueda para acercar">
+        <div class="stage" id="stage">
+          <div class="board" id="board">
+            <svg class="connectors" id="lines" viewBox="0 0 1790 870" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+          </div>
+        </div>
+      </div>
+
+      <section class="extended-band" aria-labelledby="extHeading">
+        <div class="extended-head">
+          <h3 id="extHeading" data-i="extended">Familia ampliada</h3>
+          <p data-i="extendedSub">Otros parientes documentados cuya rama o generación aún no está enlazada al tronco principal.</p>
+        </div>
+        <div class="ext-grid" id="extended"></div>
+      </section>
+    </div>
+
+    <div id="directory-wrap" class="directory-wrap hidden">
+      <div id="directory" class="directory"></div>
+    </div>
+
+    <footer class="colophon">
+      <span data-i="private">Archivo familiar · Edición del 30 de diciembre de 2026</span>
+      <span class="kbd-hint" data-i="kbd">Arrastrar para mover · <kbd>Ctrl</kbd>+rueda zoom · <kbd>0</kbd> ajustar · <kbd>Esc</kbd> cerrar ficha</span>
+      <span class="hint-text" data-i="hint">Testimonios familiares y documentos históricos (F01–F22).</span>
+    </footer>
+  </div>
+
+  <div class="dossier-backdrop" id="backdrop"></div>
+  <aside class="dossier" id="dossier" aria-label="Ficha de persona">
+    <div class="dossier-top">
+      <span class="dossier-kicker" data-i="dossier">Ficha biográfica</span>
+      <button id="close" class="close-btn" type="button" aria-label="Cerrar ficha">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="dossier-body" id="detail"></div>
+  </aside>
+</div>
+
+<script>
+const BOARD_W = 1790, BOARD_H = 870;
+
+const U = {
+  es: {
+    subtitle: 'Familia Rodríguez García · Archivo genealógico',
+    tree: 'Árbol',
+    people: 'Familia',
+    candidates: 'Investigación histórica',
+    hyp: 'Hipótesis s. XIX',
+    legSolid: 'Confirmado',
+    legDash: 'Por verificar',
+    fit: 'Ajustar',
+    extended: 'Familia ampliada',
+    extendedSub: 'Otros parientes documentados cuya rama o generación aún no está enlazada al tronco principal.',
+    private: 'Archivo familiar · Edición del 30 de diciembre de 2026',
+    hint: 'Testimonios familiares y documentos históricos (F01–F22).',
+    search: 'Buscar persona o lugar…',
+    treeTitle: 'Árbol genealógico',
+    peopleTitle: 'Directorio familiar',
+    candidateTitle: 'Pistas históricas',
+    intro: 'Selecciona cualquier nombre para abrir su ficha al lado.',
+    candIntro: 'Personas documentadas cuya conexión con la familia aún no está demostrada.',
+    dossier: 'Ficha biográfica',
+    confirmed: 'Confirmado por familia o cruce documental',
+    probable: 'Parentesco o filiación por verificar',
+    candidate: 'Pista histórica no vinculada',
+    details: 'Historia y notas',
+    refs: 'Fuentes consultadas',
+    related: 'Vínculos en el árbol',
+    parents: 'Padres',
+    partner: 'Pareja',
+    children: 'Descendencia',
+    addPhoto: 'Añadir retrato',
+    removePhoto: 'Quitar',
+    localPhoto: 'Solo se guarda en este navegador.',
+    none: 'No hay coincidencias para esa búsqueda.',
+    extPaternal: 'Rama paterna',
+    extGarcia: 'Rama García · Beguiristain',
+    extRegorigo: 'Rama Regorigo · De la Fuente',
+    pendingTag: 'Por verificar',
+    gen5: 'Tatarabuelos',
+    gen4: 'Tatarabuelos',
+    gen3: 'Bisabuelos',
+    gen2: 'Abuelos',
+    gen1: 'Padres y tíos',
+    gen0: 'Hijos y primos',
+    printTitle: 'Imprimir lámina',
+    fullTitle: 'Pantalla completa',
+    groupMain: 'Hijos',
+    groupCousins: 'Primos · filiación por confirmar'
+  },
+  eu: {
+    subtitle: 'Rodríguez García familia · Artxibo genealogikoa',
+    tree: 'Zuhaitza',
+    people: 'Familia',
+    candidates: 'Ikerketa historikoa',
+    hyp: 'XIX. m. hipotesiak',
+    legSolid: 'Baieztatua',
+    legDash: 'Egiaztatzeko',
+    fit: 'Doitu',
+    extended: 'Familia zabala',
+    extendedSub: 'Enbor nagusira oraindik lotu gabeko beste senide dokumentatu batzuk.',
+    private: 'Familia-artxiboa · 2026ko abenduaren 30eko edizioa',
+    hint: 'Familiaren lekukotasunak eta dokumentu historikoak (F01–F22).',
+    search: 'Bilatu pertsona edo lekua…',
+    treeTitle: 'Zuhaitz genealogikoa',
+    peopleTitle: 'Familia-zerrenda',
+    candidateTitle: 'Aztarna historikoak',
+    intro: 'Hautatu izen bat alboan fitxa irekitzeko.',
+    candIntro: 'Familiarekiko lotura oraindik frogatu gabeko pertsona dokumentatuak.',
+    dossier: 'Fitxa biografikoa',
+    confirmed: 'Familiak edo dokumentuek baieztatua',
+    probable: 'Ahaidetasuna egiaztatzeko',
+    candidate: 'Aztarna historikoa, lotu gabea',
+    details: 'Historia eta oharrak',
+    refs: 'Kontsultatutako iturriak',
+    related: 'Loturak zuhaitzean',
+    parents: 'Gurasoak',
+    partner: 'Bikotea',
+    children: 'Ondorengoak',
+    addPhoto: 'Argazkia gehitu',
+    removePhoto: 'Kendu',
+    localPhoto: 'Nabigatzaile honetan bakarrik gordetzen da.',
+    none: 'Ez dago bilaketarekin bat datorren emaitzarik.',
+    extPaternal: 'Aitaren adarra',
+    extGarcia: 'García · Beguiristain adarra',
+    extRegorigo: 'Regorigo · De la Fuente adarra',
+    pendingTag: 'Egiaztatzeko',
+    gen5: 'Herenaitonen gurasoak',
+    gen4: 'Herenaitona-amonak',
+    gen3: 'Birraitona-amonak',
+    gen2: 'Aitona-amonak',
+    gen1: 'Gurasoak eta osaba-izebak',
+    gen0: 'Seme-alabak eta lehengusuak',
+    printTitle: 'Lamina inprimatu',
+    fullTitle: 'Pantaila osoa',
+    groupMain: 'Seme-alabak',
+    groupCousins: 'Lehengusuak · filiazioa egiaztatzeko'
+  }
+};
+
+const branches = [
+  { id:'r', name:'Rodríguez · Calvo', place:'Cadalso / Descargamaría', color:'#8a4f2d', x:104 },
+  { id:'d', name:'Del Bosque · Arcelus', place:'Extremadura', color:'#7c6a3e', x:524 },
+  { id:'g', name:'García · Beguiristain', place:'Urretxu / Zumarraga / Ataun', color:'#2f5d47', x:944 },
+  { id:'a', name:'Regorigo · De la Fuente', place:'Coca, Segovia', color:'#3f5866', x:1364 }
+];
+
+const S = {
+  F1:['Esquela de Gaspar · Diario Vasco','https://esquelas.diariovasco.com/necrologicas/Gaspar-Garcia-Beguiristain-598038.html'],
+  F2:['Esquela de Fernando · Diario Vasco','https://esquelas.diariovasco.com/necrologicas/fernando-regorigo-de-la-fuente-650698.html'],
+  F3:['Censo electoral Coca · 1902','https://es.geneanet.org/registros/view/2690005/2'],
+  F4:['Censo electoral Coca · 1924','https://es.geneanet.org/registros/view/2703846/5'],
+  F5:['Índice completo · Coca 1924','https://www.geneanet.org/registres/view/2703846'],
+  F9:['Censo Coca · página 7','https://es.geneanet.org/registros/view/2703846/7'],
+  F16:['Hoja del Lunes · 11.09.1978','https://w390w.gipuzkoa.net/WAS/CORP/DKPAtzokoPrentsaWEB/argitalpen/69669/data/274312800000/1/imprimir#page=5'],
+  F17:['Historia de Zumarraga · 2014','https://www.academia.edu/95524839/La_Guerra_Civil_y_el_Franquismo_en_Zumarraga_Gerra_Zibila_eta_Frankismoa_Zumarragan'],
+  F18:['BOE · 05.03.1939','https://www.boe.es/gazeta/dias/1939/03/05/pdfs/BOE-1939-64.pdf#page=20'],
+  F19:['Ficha histórica · Salamanca Memoria y Justicia','https://salamancamemoriayjusticia.org/vic_ver.asp?id=20319'],
+  F21:['Bautismo de 1868 · Archivo Diocesano','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=412497&sacramento=b'],
+  F22:['Matrimonio de 1895 · Archivo Diocesano','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1285328&sacramento=m'],
+  F7:['Esquela de Miguel del Bosque Pascual','https://esquelas.diariovasco.com/necrologicas/miguel-del-bosque-pascual-610801.html'],
+  F8:['Esquela de Fermina del Bosque Pascual','https://esquelas.diariovasco.com/necrologicas/fermina-del-bosque-pascual-630366.html'],
+  F13:['Índice histórico de matrimonio','https://es.geneanet.org/fonds/individus/?go=1&nom=astaburuaga&prenom=Tomasa&size=50'],
+  F14:['Árbol histórico de terceros','https://es.geneanet.org/fonds/individus/?go=1&nom=astaburuaga&prenom=Juana&size=50']
+};
+
+// [id, nombre, rama, estado, relación ES|EU, fecha/lugar, descripción ES|EU, fuentes, [x, y], extGroup]
+const entries = [
+  // G5
+  ['bern','Bernardo Beguiristain Dorronsoro','g','probable','Posible antepasado|Balizko arbasoa','Siglo XIX','Padre de José Martín según su bautismo de 1868. La conexión con nuestra familia depende de confirmar a Maritxu.|José Martinen aita, 1868ko bataioaren arabera. Gure familiarekiko lotura Maritxuren filiazioaren menpe dago.',['F21'],[944,62]],
+  ['carmen','María Carmen Arratibel Barandiaran','g','probable','Posible antepasada|Balizko arbasoa','Siglo XIX','Madre de José Martín según su bautismo. No se conoce su fecha de nacimiento.|José Martinen ama, bataioaren arabera. Jaiotza-data ezezaguna.',['F21'],[1146,62]],
+  // G4
+  ['ramonold','Ramón Rodríguez','r','confirmed','Tatarabuelo|Herenaitona','Siglos XIX–XX','Padre de Luis Ramón Rodríguez Panadero según F19. No confundir con su nieto Ramón Rodríguez Calvo.|Luis Ramón Rodríguezen aita, F19ren arabera. Ez nahastu Ramón Rodríguez Calvo bilobarekin.',['F19'],[104,198]],
+  ['dolores','Dolores Panadero','r','confirmed','Tatarabuela|Herenamona','Siglos XIX–XX','Madre de Luis Ramón según el expediente histórico. Falta su fecha de nacimiento.|Luis Ramónen ama, artxibo historikoaren arabera. Jaiotza-data falta da.',['F19'],[306,198]],
+  ['jose','José Martín Beguiristain Arratibel','g','probable','Posible tatarabuelo|Balizko herenaitona','02.08.1868 · Ataun','Bautizado en San Martín de Tours, Ataun, hijo de Bernardo y María Carmen. Se casó con Cecilia el 20.08.1895 en Zumarraga. Su filiación con Maritxu debe comprobarse.|Ataungo San Martin Tourseko parrokian bataiatua, Bernardo eta María Carmenen semea. Ceciliarekin ezkondu zen 1895-08-20an Zumarragan. Maritxurekiko lotura egiaztatzeke.',['F21','F22','F17'],[944,198]],
+  ['cecilia','Cecilia Ocáriz Alcorta','g','probable','Posible tatarabuela|Balizko herenamona','20.08.1895 · Zumarraga','Matrimonio con José Martín en Nuestra Señora de la Asunción. El índice no indica sus padres ni nacimiento.|José Martinekin ezkondu zen Andre Maria Jasokundeko parrokian. Indizeak ez ditu gurasoak edo jaiotza adierazten.',['F22','F17'],[1146,198]],
+  // G3
+  ['luisr','Luis Ramón Rodríguez Panadero','r','confirmed','Bisabuelo|Birraitona','1909 · Descargamaría','Nació en Descargamaría, Cáceres; residió en Cadalso de Gata. Jornalero. Esposo de Felícitas y padre de tres hijos según la ficha histórica. La familia confirma sus apellidos y el de su hijo Ramón.|Descargamarían (Cáceres) jaioa; Cadalso de Gatan bizi zen. Jornalaria. Felícitasen senarra; hiru seme-alaba zituen fitxaren arabera. Familiak abizenak baieztatu ditu.',['F19'],[104,334]],
+  ['felicitas','Felícitas Calvo','r','confirmed','Bisabuela|Birramona','Cadalso de Gata','Esposa de Luis Ramón y madre de Ramón según familia y cruce documental. Segundo apellido pendiente.|Luis Ramónen emaztea eta Ramónen ama, familiaren eta dokumentuen arabera. Bigarren abizena falta da.',['F19'],[306,334]],
+  ['teodosio','Teodosio del Bosque','d','confirmed','Bisabuelo|Birraitona','Extremadura (?)','Padre de Milagros confirmado por familia. Del Bosque se deduce de su hija. Municipio y segundo apellido desconocidos.|Milagrosen aita, familiak baieztatua. Del Bosque abizena alabatik ondorioztatua. Herria eta bigarren abizena ezezagunak.',[],[524,334]],
+  ['maria','María Arcelus (?)','d','confirmed','Bisabuela|Birramona','Extremadura (?)','Madre de Milagros por testimonio familiar. Arcelus es una deducción por el segundo apellido de su hija.|Milagrosen ama, familiaren lekukotasunaren arabera. Arcelus abizena alabatik ondorioztatu da.',[],[726,334]],
+  ['luisg','Luis García','g','confirmed','Bisabuelo|Birraitona','Gipuzkoa (?)','Padre de Gaspar, confirmado por familia. Una esquela de 1978 menciona a Luis García junto con Maritxu. Segundo apellido pendiente.|Gasparren aita, familiak baieztatua. 1978ko eskelak Luis García eta Maritxu aipatzen ditu. Bigarren abizena falta da.',['F16'],[944,334]],
+  ['maritxu','Maritxu Beguiristain','g','confirmed','Bisabuela|Birramona','Gipuzkoa (?)','Madre de Gaspar. Posible segundo apellido Ocáriz: una esquela de 1978 menciona a Maritxu y Luis García. Falta confirmar que sus padres eran José Martín y Cecilia.|Gasparren ama. Ocáriz izan daiteke bigarren abizena: 1978ko eskelak Maritxu eta Luis García aipatzen ditu. José Martín eta Cecilia gurasoak zirela egiaztatu behar da.',['F16','F17'],[1146,334]],
+  ['lorenzo','Lorenzo Regorigo','a','confirmed','Bisabuelo|Birraitona','Coca (?)','Padre de Angélica según familia. Un posible homónimo, Lorenzo Regorigo Rodríguez, aparece en el BOE de 1939 como resinero; identificación pendiente.|Angélicaren aita, familiaren arabera. Lorenzo Regorigo Rodríguez izeneko pertsona bat 1939ko BOEn ageri da erretxinagile gisa; nortasuna egiaztatzeko.',['F18'],[1364,334]],
+  ['primitiva','Primitiva de la Fuente','a','confirmed','Bisabuela|Birramona','Coca (?)','Madre de Angélica según familia. Segundo apellido y fechas pendientes.|Angélicaren ama, familiaren arabera. Bigarren abizena eta datak falta dira.',[],[1566,334]],
+  // G2
+  ['ramon','Ramón Rodríguez Calvo','r','confirmed','Abuelo paterno|Aitaren aldeko aitona','Extremadura (?)','Fallecido. Hijo de Luis Ramón Rodríguez Panadero y Felícitas Calvo. Su segundo apellido ha sido confirmado por la familia.|Hila. Luis Ramón Rodríguez Panadero eta Felícitas Calvoren semea. Familiak bigarren abizena baieztatu du.',['F19'],[205,470]],
+  ['milagros','Milagros del Bosque Arcelus','d','confirmed','Abuela paterna|Aitaren aldeko amona','c. 1939 · Extremadura','Nació en Extremadura, según familia. Hija de Teodosio y María. Municipio de nacimiento pendiente.|Extremaduran jaioa, familiaren arabera. Teodosio eta Maríaren alaba. Jaioterria zehazteke.',[],[625,470]],
+  ['gaspar','Gaspar García Beguiristain','g','confirmed','Abuelo materno|Amaren aldeko aitona','1946/47–2023 · Urretxu','Probablemente nacido en Urretxu o Zumarraga. Falleció el 9 de febrero de 2023, a los 76 años. Hijo de Luis García y Maritxu.|Urretxun edo Zumarragan jaioa, ziurrenik. 2023ko otsailaren 9an hil zen, 76 urterekin. Luis García eta Maritxuren semea.',['F1'],[1045,470]],
+  ['angelica','Angélica Regorigo de la Fuente','a','confirmed','Abuela materna|Amaren aldeko amona','c. 1951 · Coca','Nacida en Coca, Segovia. Hija de Lorenzo y Primitiva. Segundo apellido deducido de su madre y fuentes familiares.|Cocan (Segovia) jaioa. Lorenzo eta Primitivaren alaba. Bigarren abizena amarengandik eta familiaren iturrietatik ondorioztatu da.',['F1','F2'],[1465,470]],
+  // G1 — Padres y tíos maternos integrados
+  ['juan','Juan Luis Rodríguez del Bosque','r','confirmed','Padre|Aita','Urretxu','Hijo de Ramón y Milagros.|Ramón eta Milagrosen semea.',[],[723,606]],
+  ['josune','Josune García Regorigo','g','confirmed','Madre|Ama','Urretxu','Hija de Gaspar y Angélica. Segundo apellido deducido.|Gaspar eta Angélicaren alaba. Bigarren abizena ondorioztatua.',['F1'],[925,606]],
+  ['nekane','Nekane','g','confirmed','Tía materna|Amaren aldeko izeba','Urretxu (?)','Aparece junto a Unai en la esquela de Gaspar (F01). Sus apellidos y la filiación exacta respecto a Gaspar y Angélica quedan representados con línea discontinua hasta confirmarlos.|Gasparren eskelan (F01) Unairekin batera ageri da. Abizenak eta Gasparrekiko eta Angélicarekiko filiazio zehatza lerro etenez adierazten dira, egiaztatu arte.',['F1'],[1255,606]],
+  ['unai','Unai','g','confirmed','Tío materno|Amaren aldeko osaba','F01','Pareja de Nekane según la esquela de Gaspar (F01). Apellidos pendientes.|Nekaneren bikotea Gasparren eskelaren arabera (F01). Abizenak falta dira.',['F1'],[1457,606]],
+  // G0 — Hijos y primos integrados
+  ['jakes','Jakes Rodríguez García','r','confirmed','Hijo|Semea','2012 · Urretxu','Hijo de Juan Luis y Josune. Promotor del archivo familiar.|Juan Luis eta Josuneren semea. Familia-artxiboaren sustatzailea.',[],[723,742]],
+  ['nahia','Nahia Rodríguez García','g','confirmed','Hija|Alaba','Urretxu','Hija de Juan Luis y Josune. Hermana de Jakes.|Juan Luis eta Josuneren alaba. Jakesen arreba.',[],[925,742]],
+  ['ane','Ane García','g','confirmed','Prima materna|Amaren aldeko lehengusina','Legazpi','Prima materna. Integrada en el árbol junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusina. Zuhaitzean Nekane eta Unairekin batera kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1255,742]],
+  ['luken','Luken García','g','confirmed','Primo materno|Amaren aldeko lehengusua','Legazpi','Primo materno. Integrado en el árbol junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusua. Zuhaitzean Nekane eta Unairekin batera kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1457,742]],
+
+  // Familia ampliada (restante)
+  ['tioR','Ramón Rodríguez','r','confirmed','Tío paterno|Aitaren aldeko osaba','','Tío de Jakes por la rama paterna. Segundo apellido pendiente.|Jakesen aitaren aldeko osaba. Bigarren abizena falta da.',[],null,'paternal'],
+  ['virginia','Virginia','d','confirmed','Tía paterna|Aitaren aldeko izeba','','Tía paterna. Apellidos y filiación pendientes.|Aitaren aldeko izeba. Abizenak eta ahaidetasun zehatza falta dira.',[],null,'paternal'],
+  ['ml','María Luisa','g','confirmed','Hermana de Gaspar|Gasparren arreba','','Figura como hermana de Gaspar, junto a Miguel Urteaga.|Gasparren arreba gisa ageri da, Miguel Urteagarekin.',['F1'],null,'garcia'],
+  ['miguelu','Miguel Urteaga','g','confirmed','Familia materna|Amaren aldeko familia','','Aparece junto a María Luisa en la esquela.|Eskelan María Luisarekin ageri da.',['F1'],null,'garcia'],
+  ['jesus','Jesús Mari','g','confirmed','Hermano de Gaspar|Gasparren anaia','','Figura como hermano de Gaspar, junto a Arantxa de la Piedad.|Gasparren anaia, Arantxa de la Piedadekin ageri da.',['F1'],null,'garcia'],
+  ['arantxa','Arantxa de la Piedad','g','confirmed','Familia materna|Amaren aldeko familia','','Aparece junto a Jesús Mari en la esquela.|Eskelan Jesús Marirekin batera ageri da.',['F1'],null,'garcia'],
+  ['aurora','Aurora','g','confirmed','Hermana de Gaspar|Gasparren arreba','Fallecida / Hila','Hermana de Gaspar, fallecida según su esquela.|Gasparren arreba, haren eskelaren arabera hila.',['F1'],null,'garcia'],
+  ['francisca','Francisca Beguiristain Ocáriz','g','probable','Posible hermana de Maritxu|Maritxuren balizko ahizpa','c. 1896–1978 · Zumarraga','Viuda de Manuel Garate. Su esquela de 1978 enumera a Maritxu, Luis García y Eulogio.|Manuel Garateren alarguna. 1978ko eskelak Maritxu, Luis García eta Eulogio aipatzen ditu.',['F16'],null,'garcia'],
+  ['eulogio','Eulogio Beguiristain Ocáriz','g','probable','Posible hermano de Maritxu|Maritxuren balizko anaia','1906–1993 · Zumarraga','Nació el 18 de agosto de 1906. Padres José Martín y Cecilia según el estudio histórico municipal. Hermano de Francisca según esquela.|1906ko abuztuaren 18an jaioa. José Martín eta Cecilia gurasotzat ageri dira udal ikerketan. Franciscaren anaia, eskelaren arabera.',['F16','F17'],null,'garcia'],
+  ['fernando','Fernando Regorigo de la Fuente','a','probable','Probable hermano de Angélica|Angélicaren balizko anaia','1934/35–2018','Apodado Gabinillo; falleció el 29 de octubre de 2018. Coincide su esposa M.ª Ángeles Garmendia con la familia de Gaspar.|Gabinillo ezizena; 2018ko urriaren 29an hil zen. M.ª Ángeles Garmendia emaztea Gasparren familiaren eskelarekin bat dator.',['F1','F2'],null,'regorigo'],
+  ['angeles','M.ª Ángeles Garmendia','a','confirmed','Familia materna|Amaren aldeko familia','','Esposa de Fernando, citada en ambas esquelas.|Fernandoren emaztea, bi eskeletan aipatua.',['F1','F2'],null,'regorigo'],
+  ['goita','Goita','a','confirmed','Familia materna|Amaren aldeko familia','','Figura en la esquela familiar. Parentesco exacto pendiente.|Familiaren eskelan ageri da. Ahaidetasun zehatza falta da.',['F1'],null,'regorigo'],
+  ['javier','Javier Telleria','a','confirmed','Familia materna|Amaren aldeko familia','','Aparece junto a Goita en la esquela.|Eskelan Goitarekin ageri da.',['F1'],null,'regorigo'],
+  ['ana','Ana María','a','confirmed','Familia materna|Amaren aldeko familia','','Aparece con Alberto Elorza. Parentesco exacto pendiente.|Alberto Elorzarekin ageri da. Ahaidetasun zehatza falta da.',['F1'],null,'regorigo'],
+  ['alberto','Alberto Elorza','a','confirmed','Familia materna|Amaren aldeko familia','','Aparece con Ana María en la esquela.|Eskelan Ana Maríarekin ageri da.',['F1'],null,'regorigo'],
+
+  // Investigación histórica (candidatos no vinculados)
+  ['gabino','Gabino Regorigo Sanz','a','candidate','Candidato histórico|Hautagai historikoa','c. 1868–1870 · Coca','Resinero, 32 años en 1902; jornalero, 55 años en 1924. Parentesco no demostrado.|Erretxinagilea, 32 urte 1902an; jornalaria, 55 urte 1924an. Ahaidetasuna frogatu gabe.',['F3','F4']],
+  ['estanis','Estanislao Regorigo Sanz','a','candidate','Candidato histórico|Hautagai historikoa','c. 1875/76 · Coca','Jornalero, 26 años en 1902. Coincide en apellidos con Gabino.|Jornalaria, 26 urte 1902an. Gabinoren abizen berak ditu.',['F3']],
+  ['roman','Román Regorigo Rodríguez','a','candidate','Candidato histórico|Hautagai historikoa','c. 1893/94 · Coca','Jornalero, 30 años en 1924. Posible relación con Lorenzo, no demostrada.|Jornalaria, 30 urte 1924an. Lorenzorekin lotura izan dezake, frogatu gabe.',['F4']],
+  ['angela','Ángela Regorigo Vigas','a','candidate','Candidata histórica|Hautagai historikoa','c. 1854/55 · Coca','69 años en el censo de 1924, fila 58 de página 7.|69 urte 1924ko erroldan, 7. orriko 58. lerroan.',['F9']],
+  ['alejandro','Alejandro Muñoz Regorigo','a','candidate','Candidato histórico|Hautagai historikoa','Coca · 1924','Identificado en el índice electoral de Coca.|Cocako hauteskunde-erroldan identifikatua.',['F5']],
+  ['miguelv','Miguel Villacorta Regorigo','a','candidate','Candidato histórico|Hautagai historikoa','Coca · 1924','Localizado en el índice electoral.|Hauteskunde-erroldan aurkitua.',['F5']],
+  ['robertov','Roberto Villacorta Regorigo','a','candidate','Candidato histórico|Hautagai historikoa','Coca · 1924','Localizado en el índice electoral.|Hauteskunde-erroldan aurkitua.',['F5']],
+  ['migueld','Miguel del Bosque Pascual','d','candidate','Candidato histórico|Hautagai historikoa','Legazpi · †2025','Mismo primer apellido; no existe conexión documentada.|Lehen abizena bat dator; lotura dokumentaturik ez.',['F7']],
+  ['fermina','Fermina del Bosque Pascual','d','candidate','Candidata histórica|Hautagai historikoa','Donostia · †2023','Mismos apellidos que Miguel del Bosque Pascual; relación con Milagros sin demostrar.|Miguel del Bosque Pascualen abizen berak; Milagrosekiko lotura frogatu gabe.',['F8']],
+  ['elias','Elías Carlos Beguiristain Ymaz','g','candidate','Candidato histórico|Hautagai historikoa','Villarreal de Urrechu · XIX','Matrimonio histórico con Tomasa. Sin vínculo probado con Gaspar.|Tomasarekin ezkontza historikoa. Gasparrekiko lotura frogatu gabe.',['F13']],
+  ['tomasa','Tomasa Astaburuaga Elgarresta','g','candidate','Candidata histórica|Hautagai historikoa','Villarreal de Urrechu · XIX','Cónyuge de Elías Carlos en un índice de matrimonio.|Elías Carlosen ezkontidea, ezkontza-indizean.',['F13']],
+  ['basilia','Basilia Juana Beguiristain Astaburuaga','g','candidate','Candidata histórica|Hautagai historikoa','14.06.1899','Hija de Elías y Tomasa según árbol de terceros; sin vínculo con nuestra familia.|Elías eta Tomasaren alaba hirugarrenen zuhaitz baten arabera; gure familiarekiko lotura frogatu gabe.',['F14']]
+];
+
+const P = Object.fromEntries(entries.map(([id,n,b,s,r,m,d,f,xy,extGroup]) => [id,{id,n,b,s,r:r.split('|'),m,d:d.split('|'),f,xy:xy||null,extGroup:extGroup||null}]));
+
+const unions = [
+  { id:'u_bc', partners:['bern','carmen'], children:[{id:'jose',pending:true}], hyp:true },
+  { id:'u_rd', partners:['ramonold','dolores'], children:[{id:'luisr'}] },
+  { id:'u_jc', partners:['jose','cecilia'], children:[{id:'maritxu',pending:true}], hyp:true },
+  { id:'u_lf', partners:['luisr','felicitas'], children:[{id:'ramon'}] },
+  { id:'u_tm', partners:['teodosio','maria'], children:[{id:'milagros'}] },
+  { id:'u_lm', partners:['luisg','maritxu'], children:[{id:'gaspar'}] },
+  { id:'u_lp', partners:['lorenzo','primitiva'], children:[{id:'angelica'}] },
+  { id:'u_rm', partners:['ramon','milagros'], children:[{id:'juan'}] },
+  { id:'u_ga', partners:['gaspar','angelica'], children:[{id:'josune'},{id:'nekane',pending:true}] },
+  { id:'u_jj', partners:['juan','josune'], children:[{id:'jakes'},{id:'nahia'}] },
+  { id:'u_nu', partners:['nekane','unai'], children:[{id:'ane',pending:true},{id:'luken',pending:true}], pendingChildren:true }
+];
+
+const genRows = [
+  { y:62,  code:'G5', key:'gen5', hyp:true },
+  { y:198, code:'G4', key:'gen4' },
+  { y:334, code:'G3', key:'gen3' },
+  { y:470, code:'G2', key:'gen2' },
+  { y:606, code:'G1', key:'gen1' },
+  { y:742, code:'G0', key:'gen0' }
+];
+
+let lang='es', view='tree', branch=null, scale=1, selected=null, lastFocus=null;
+const $=id=>document.getElementById(id);
+const tr=k=>U[lang][k];
+const idx=()=>lang==='es'?0:1;
+const color=b=>branches.find(x=>x.id===b)?.color||'#2f5d47';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'');
+const getPhoto=id=>{try{return localStorage.getItem('roots_photo_'+id)}catch{return null}};
+const initials=n=>n.split(' ').filter(x=>x&&x!=='(?)').slice(0,2).map(v=>v[0]).join('');
+
+function matches(p){
+  const q=norm($('search').value.trim());
+  return !q||norm(`${p.n} ${p.m} ${p.r.join(' ')} ${p.d.join(' ')}`).includes(q);
+}
+function isVisibleInTree(p){
+  return (!branch||branch===p.b)&&matches(p)&&($('hyp').checked||p.s!=='probable');
+}
+function lineageSet(id){
+  if(!id||!P[id]||!P[id].xy) return null;
+  const set=new Set([id]);
+  // Ancestors
+  const up=[id];
+  while(up.length){
+    const cur=up.pop();
+    for(const u of unions){
+      if(u.children.some(c=>c.id===cur)){
+        for(const par of u.partners){
+          if(!set.has(par)){set.add(par);up.push(par);}
+        }
+      }
+    }
+  }
+  // Partners of selected directly
+  for(const u of unions){
+    if(u.partners.includes(id)) u.partners.forEach(x=>set.add(x));
+  }
+  // Descendants
+  const down=[id];
+  while(down.length){
+    const cur=down.pop();
+    for(const u of unions){
+      if(u.partners.includes(cur)){
+        for(const ch of u.children){
+          if(!set.has(ch.id)){set.add(ch.id);down.push(ch.id);}
+        }
+      }
+    }
+  }
+  return set;
+}
+
+function makeCard(p, positioned=false, hiSet=null){
+  const btn=document.createElement('button');
+  btn.type='button';
+  btn.className='person '+p.s+(p.id==='jakes'?' self':'');
+  btn.style.setProperty('--color',color(p.b));
+  if(positioned){
+    btn.style.left=p.xy[0]+'px';
+    btn.style.top=p.xy[1]+'px';
+  }
+  if(selected===p.id) btn.classList.add('selected');
+  else if(hiSet&&hiSet.has(p.id)) btn.classList.add('related-hi');
+  btn.dataset.id=p.id;
+  const img=getPhoto(p.id);
+  const meta=p.m||p.r[idx()];
+  const flag=(p.s==='probable')?`<span class="pflag">${esc(tr('pendingTag'))}</span>`:'';
+  btn.innerHTML=(img?`<span class="thumb"><img alt="" src="${esc(img)}"></span>`:'')
+    +`<span class="ptext"><span class="pname">${esc(p.n)}</span><span class="pmeta">${esc(meta)}</span>${flag}</span>`;
+  btn.setAttribute('aria-label',`${p.n} — ${p.r[idx()]}`);
+  btn.onclick=e=>{e.stopPropagation();openDetail(p.id)};
+  return btn;
+}
+
+function svgEl(tag, attrs={}){
+  const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
+  return el;
+}
+
+function drawConnectors(hiSet){
+  const svg=$('lines');
+  svg.innerHTML='';
+  const board=$('board');
+  const boxOf=id=>{
+    const el=board.querySelector(`[data-id="${id}"]`);
+    if(!el) return null;
+    const p=P[id];
+    const w=el.offsetWidth||184;
+    const h=el.offsetHeight||70;
+    return { x:p.xy[0], y:p.xy[1], w, h, cx:p.xy[0]+w/2, cy:p.xy[1]+h/2, r:p.xy[0]+w, b:p.xy[1]+h };
+  };
+  const showHyp=$('hyp').checked;
+
+  for(const u of unions){
+    if(u.hyp&&!showHyp) continue;
+    const [aId,bId]=u.partners;
+    const a=boxOf(aId), b=boxOf(bId);
+    if(!a||!b) continue;
+    const [left,right]=a.x<=b.x?[a,b]:[b,a];
+    const uy=Math.round((left.cy+right.cy)/2);
+    const ux=Math.round((left.r+right.x)/2);
+    const unionLit=hiSet?((hiSet.has(aId)&&hiSet.has(bId))&&(selected===aId||selected===bId||u.children.some(c=>hiSet.has(c.id)))):false;
+    const unionVisible=hiSet?unionLit:(isVisibleInTree(P[aId])||isVisibleInTree(P[bId]));
+    const cls=(u.hyp?' dashed':'')+(unionLit?' lit':(unionVisible?'':' dim'));
+
+    // Marriage horizontal bar + centered union mark
+    svg.append(svgEl('path',{d:`M ${left.r} ${uy} L ${right.x} ${uy}`,class:'conn-path'+cls}));
+    svg.append(svgEl('rect',{
+      x:ux-3.5,y:uy-3.5,width:7,height:7,
+      transform:`rotate(45 ${ux} ${uy})`,
+      class:'union-mark'+cls
+    }));
+
+    // Active children currently shown
+    const activeChildren=u.children.filter(c=>{
+      if(c.hyp&&!showHyp) return false;
+      return !!boxOf(c.id);
+    });
+    if(!activeChildren.length) continue;
+
+    const maxBottom=Math.max(left.b,right.b);
+    const minChildTop=Math.min(...activeChildren.map(c=>boxOf(c.id).y));
+    const railY=Math.round((maxBottom+minChildTop)/2);
+
+    const anyChildLit=hiSet?activeChildren.some(c=>hiSet.has(c.id)&&hiSet.has(aId)&&hiSet.has(bId)):false;
+    const stemPending=!!u.pendingChildren||activeChildren.every(c=>c.pending);
+    const stemVis=hiSet?anyChildLit:(activeChildren.some(c=>isVisibleInTree(P[c.id]))||isVisibleInTree(P[aId])||isVisibleInTree(P[bId]));
+    const stemCls=(stemPending?' dashed':'')+(anyChildLit?' lit':(stemVis?'':' dim'));
+
+    // Descent stem from union diamond down to sibling rail
+    svg.append(svgEl('path',{d:`M ${ux} ${uy+4} L ${ux} ${railY}`,class:'conn-path'+stemCls}));
+
+    // Per-child elbow from ux,railY -> child.cx,child.y
+    for(const c of activeChildren){
+      const cb=boxOf(c.id);
+      const isLit=hiSet?(hiSet.has(c.id)&&(hiSet.has(aId)||hiSet.has(bId))):false;
+      const isVis=hiSet?isLit:(isVisibleInTree(P[c.id])||isVisibleInTree(P[aId])||isVisibleInTree(P[bId]));
+      const cCls=(c.pending?' dashed':'')+(isLit?' lit':(isVis?'':' dim'));
+      const d=ux===Math.round(cb.cx)
+        ? `M ${ux} ${railY} L ${cb.cx} ${cb.y}`
+        : `M ${ux} ${railY} L ${cb.cx} ${railY} L ${cb.cx} ${cb.y}`;
+      svg.append(svgEl('path',{d,class:'conn-path'+cCls}));
+    }
+  }
+}
+
+function buildBranches(){
+  const wrap=$('branches');
+  wrap.innerHTML='';
+  const people=Object.values(P);
+  for(const b of branches){
+    const count=people.filter(p=>p.b===b.id&&p.s!=='candidate').length;
+    const btn=document.createElement('button');
+    btn.type='button';
+    btn.className='branch-btn'+(branch===b.id?' active':(branch?' muted':''));
+    btn.style.setProperty('--color',b.color);
+    btn.setAttribute('aria-pressed',branch===b.id?'true':'false');
+    btn.innerHTML=`<span class="branch-swatch"></span><span><strong>${esc(b.name)}</strong><small>${esc(b.place)} · ${count}</small></span>`;
+    btn.onclick=()=>{
+      branch=branch===b.id?null:b.id;
+      render();
+      if(view==='tree'&&branch){
+        // Gently scroll viewport toward the selected branch on desktop if zoomed in
+        const bObj=branches.find(x=>x.id===branch);
+        if(bObj&&scale>0.82){
+          $('viewport').scrollTo({left:Math.max(0,(bObj.x-100)*scale),behavior:'smooth'});
+        }
+      }
+    };
+    wrap.append(btn);
+  }
+}
+
+function buildTree(){
+  const board=$('board');
+  board.querySelectorAll('.person,.col-header,.col-divider,.gen-guide,.gen-label,.group-tag').forEach(x=>x.remove());
+  const showHyp=$('hyp').checked;
+  const hiSet=view==='tree'?lineageSet(selected):null;
+
+  // Column headers & subtle vertical dividers
+  branches.forEach((b,i)=>{
+    const h=document.createElement('div');
+    h.className='col-header';
+    h.style.left=b.x+'px';
+    h.style.setProperty('--color',b.color);
+    h.innerHTML=`<strong>${esc(b.name)}</strong><span>${esc(b.place)}</span>`;
+    board.append(h);
+    if(i>0){
+      const div=document.createElement('div');
+      div.className='col-divider';
+      div.style.left=(b.x-17)+'px';
+      board.append(div);
+    }
+  });
+
+  // Left generation axis guides
+  for(const g of genRows){
+    if(g.hyp&&!showHyp) continue;
+    const line=document.createElement('div');
+    line.className='gen-guide';
+    line.style.top=(g.y-12)+'px';
+    board.append(line);
+    const lbl=document.createElement('div');
+    lbl.className='gen-label';
+    lbl.style.top=(g.y+6)+'px';
+    lbl.innerHTML=`<b>${g.code}</b><span>${esc(tr(g.key))}</span>`;
+    board.append(lbl);
+  }
+
+  // Subtle subgroup captions neatly below G0 children & cousins (zero line collisions)
+  const tagMain=document.createElement('div');
+  tagMain.className='group-tag';
+  tagMain.style.left='723px';
+  tagMain.style.top='828px';
+  tagMain.textContent=tr('groupMain');
+  board.append(tagMain);
+  const tagCous=document.createElement('div');
+  tagCous.className='group-tag dashed';
+  tagCous.style.left='1255px';
+  tagCous.style.top='828px';
+  tagCous.textContent=tr('groupCousins');
+  board.append(tagCous);
+
+  // Cards
+  for(const p of Object.values(P)){
+    if(!p.xy||(!showHyp&&p.s==='probable')) continue;
+    const c=makeCard(p,true,hiSet);
+    if(hiSet?!hiSet.has(p.id):!isVisibleInTree(p)) c.classList.add('dim');
+    board.append(c);
+  }
+
+  // Equalize card heights inside each partner pair so horizontal marriage bars stay 0° level
+  for(const u of unions){
+    if(u.hyp&&!showHyp) continue;
+    const els=u.partners.map(id=>board.querySelector(`[data-id="${id}"]`)).filter(Boolean);
+    if(els.length===2){
+      const maxH=Math.max(els[0].offsetHeight,els[1].offsetHeight);
+      els.forEach(el=>{el.style.minHeight=maxH+'px'});
+    }
+  }
+
+  // Draw crisp SVG union & descent brackets after cards lay out
+  drawConnectors(hiSet);
+
+  // Build grouped Extended Family ledger (excluding tree-integrated Nekane/Unai/Ane/Luken)
+  const extRoot=$('extended');
+  extRoot.innerHTML='';
+  const groups=[
+    { id:'paternal', title:tr('extPaternal'), color:'#8a4f2d' },
+    { id:'garcia', title:tr('extGarcia'), color:'#2f5d47' },
+    { id:'regorigo', title:tr('extRegorigo'), color:'#3f5866' }
+  ];
+  for(const g of groups){
+    const items=Object.values(P).filter(p=>!p.xy&&p.extGroup===g.id&&($('hyp').checked||p.s!=='probable'));
+    if(!items.length) continue;
+    const col=document.createElement('div');
+    col.className='ext-col';
+    col.style.setProperty('--color',g.color);
+    const list=document.createElement('ul');
+    list.className='ext-list';
+    for(const p of items){
+      const li=document.createElement('li');
+      const b=document.createElement('button');
+      b.type='button';
+      b.className='ext-item'+(selected===p.id?' selected':'')+(!isVisibleInTree(p)?' dim':'');
+      const roleMeta=p.m?`${p.r[idx()]} · ${p.m}`:p.r[idx()];
+      b.innerHTML=`<span class="ext-name">${esc(p.n)}</span><span class="ext-role${p.s==='probable'?' prob':''}">${esc(roleMeta)}</span>`;
+      b.onclick=()=>openDetail(p.id);
+      li.append(b);
+      list.append(li);
+    }
+    col.innerHTML=`<h4>${esc(g.title)}</h4>`;
+    col.append(list);
+    extRoot.append(col);
+  }
+}
+
+function updateCounts(){
+  const all=Object.values(P);
+  const treeCount=all.filter(p=>p.xy&&($('hyp').checked||p.s!=='probable')).length;
+  const famCount=all.filter(p=>p.s!=='candidate').length;
+  const candCount=all.filter(p=>p.s==='candidate').length;
+  $('c-tree').textContent=treeCount;
+  $('c-people').textContent=famCount;
+  $('c-cand').textContent=candCount;
+}
+
+function setScale(s, anchor){
+  const vp=$('viewport');
+  const prev=scale;
+  scale=Math.max(0.4,Math.min(1.65,s));
+  $('board').style.transform=`scale(${scale})`;
+  $('stage').style.width=Math.ceil(BOARD_W*scale)+'px';
+  $('stage').style.height=Math.ceil(BOARD_H*scale)+'px';
+  $('zoomlevel').textContent=Math.round(scale*100)+'%';
+  if(anchor&&prev!==scale){
+    const rect=vp.getBoundingClientRect();
+    const ox=anchor.x-rect.left;
+    const oy=anchor.y-rect.top;
+    const wx=(vp.scrollLeft+ox)/prev;
+    const wy=(vp.scrollTop+oy)/prev;
+    vp.scrollLeft=Math.max(0,wx*scale-ox);
+    vp.scrollTop=Math.max(0,wy*scale-oy);
+  }
+}
+
+function fit(){
+  const vp=$('viewport');
+  if(!vp.clientWidth||!vp.clientHeight) return;
+  const sx=(vp.clientWidth-12)/BOARD_W;
+  const sy=(vp.clientHeight-10)/BOARD_H;
+  const target=Math.min(1.05,Math.min(sx,sy));
+  setScale(target);
+  vp.scrollTo({left:0,top:0,behavior:'auto'});
+}
+
+function render(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-i]').forEach(el=>{
+    if(el.dataset.i==='kbd'){
+      el.innerHTML=lang==='es'
+        ?'Arrastrar para mover · <kbd>Ctrl</kbd>+rueda zoom · <kbd>0</kbd> ajustar · <kbd>Esc</kbd> cerrar ficha'
+        :'Arrastatu mugitzeko · <kbd>Ctrl</kbd>+gurpila zoom · <kbd>0</kbd> doitu · <kbd>Esc</kbd> itxi fitxa';
+    } else {
+      el.textContent=tr(el.dataset.i);
+    }
+  });
+  $('es').classList.toggle('active',lang==='es');
+  $('eu').classList.toggle('active',lang==='eu');
+  $('search').placeholder=tr('search');
+  $('printBtn').title=tr('printTitle');
+  $('printBtn').setAttribute('aria-label',tr('printTitle'));
+  $('fullscreen').title=tr('fullTitle');
+  $('fullscreen').setAttribute('aria-label',tr('fullTitle'));
+  document.querySelectorAll('.tab').forEach(t=>{
+    const active=t.dataset.tab===view;
+    t.classList.toggle('active',active);
+    t.setAttribute('aria-selected',active?'true':'false');
+  });
+  $('paneltitle').textContent=tr(view==='tree'?'treeTitle':view==='people'?'peopleTitle':'candidateTitle');
+  $('panelmeta').textContent=tr(view==='candidates'?'candIntro':'intro');
+  $('treeview').classList.toggle('hidden',view!=='tree');
+  $('treecontrols').classList.toggle('hidden',view!=='tree');
+  $('directory-wrap').classList.toggle('hidden',view==='tree');
+  updateCounts();
+  buildBranches();
+
+  if(view==='tree'){
+    buildTree();
+  } else {
+    const dir=$('directory');
+    dir.innerHTML='';
+    const results=Object.values(P).filter(p=>(view==='candidates'?p.s==='candidate':p.s!=='candidate')&&(!branch||p.b===branch)&&matches(p));
+    for(const p of results) dir.append(makeCard(p,false,null));
+    if(!results.length) dir.innerHTML=`<div class="empty" style="grid-column:1/-1">${esc(tr('none'))}</div>`;
+  }
+  if(selected) renderDetailContent(selected);
+}
+
+function getRelations(id){
+  const parents=[], partners=[], children=[];
+  for(const u of unions){
+    if(u.children.some(c=>c.id===id)){
+      for(const par of u.partners){
+        const cEntry=u.children.find(c=>c.id===id);
+        parents.push({p:P[par],pending:!!cEntry?.pending||!!u.hyp});
+      }
+    }
+    if(u.partners.includes(id)){
+      for(const other of u.partners){
+        if(other!==id) partners.push({p:P[other],pending:!!u.hyp});
+      }
+      for(const ch of u.children){
+        children.push({p:P[ch.id],pending:!!ch.pending||!!u.hyp});
+      }
+    }
+  }
+  return {parents,partners,children};
+}
+
+function renderRelGroup(label, list){
+  if(!list.length) return '';
+  return `<div class="rel-group"><span class="rel-label">${esc(label)}</span><div class="rel-links">${
+    list.map(({p,pending})=>`<button class="rel-link" type="button" data-rel="${p.id}"><span>${esc(p.n)}</span>${pending?`<span class="flag">${esc(tr('pendingTag'))}</span>`:''}</button>`).join('')
+  }</div></div>`;
+}
+
+function renderDetailContent(id){
+  const p=P[id];
+  if(!p) return;
+  const img=getPhoto(id);
+  const bObj=branches.find(x=>x.id===p.b);
+  const rel=getRelations(id);
+  const hasRel=rel.parents.length||rel.partners.length||rel.children.length;
+  $('dossier').style.setProperty('--color',color(p.b));
+  $('detail').innerHTML=`
+    <div class="d-accent"></div>
+    <div class="d-head">
+      <div class="d-portrait">${img?`<img alt="${esc(p.n)}" src="${esc(img)}">`:esc(initials(p.n))}</div>
+      <div>
+        <div class="d-role">${esc(p.r[idx()])}</div>
+        <h2 class="d-name" id="detailname">${esc(p.n)}</h2>
+        <div class="d-meta">${esc(p.m||bObj?.place||'')}</div>
+        <span class="status-line ${p.s}">${esc(tr(p.s))}</span>
+      </div>
+    </div>
+    <div class="d-section">
+      <h3>${esc(tr('details'))}</h3>
+      <p>${esc(p.d[idx()])}</p>
+    </div>
+    ${hasRel?`<div class="d-section">
+      <h3>${esc(tr('related'))}</h3>
+      ${renderRelGroup(tr('parents'),rel.parents)}
+      ${renderRelGroup(tr('partner'),rel.partners)}
+      ${renderRelGroup(tr('children'),rel.children)}
+    </div>`:''}
+    ${p.f.length?`<div class="d-section">
+      <h3>${esc(tr('refs'))}</h3>
+      <ul class="src-list">${p.f.map(k=>`<li><a href="${S[k][1]}" target="_blank" rel="noopener noreferrer"><span>${esc(S[k][0])}</span><span aria-hidden="true">↗</span></a></li>`).join('')}</ul>
+    </div>`:''}
+    <div class="d-section">
+      <div class="photo-box">
+        <label class="btn-outline" for="photo">${esc(tr('addPhoto'))}</label>
+        <input type="file" id="photo" accept="image/*">
+        ${img?`<button id="removephoto" class="btn-outline" type="button">${esc(tr('removePhoto'))}</button>`:''}
+      </div>
+      <small class="photo-note">${esc(tr('localPhoto'))}</small>
+    </div>
+  `;
+  $('detail').querySelectorAll('[data-rel]').forEach(b=>b.onclick=()=>openDetail(b.dataset.rel,true));
+  $('photo').onchange=ev=>{
+    const f=ev.target.files[0];
+    if(!f) return;
+    const reader=new FileReader();
+    reader.onload=()=>{
+      const image=new Image();
+      image.onload=()=>{
+        const c=document.createElement('canvas');
+        const ratio=Math.min(1,520/Math.max(image.width,image.height));
+        c.width=Math.round(image.width*ratio);
+        c.height=Math.round(image.height*ratio);
+        c.getContext('2d').drawImage(image,0,0,c.width,c.height);
+        try{localStorage.setItem('roots_photo_'+id,c.toDataURL('image/jpeg',0.8));render()}
+        catch{alert('No se pudo guardar el retrato localmente.')}
+      };
+      image.src=reader.result;
+    };
+    reader.readAsDataURL(f);
+  };
+  if($('removephoto')){
+    $('removephoto').onclick=()=>{
+      try{localStorage.removeItem('roots_photo_'+id)}catch{}
+      render();
+    };
+  }
+}
+
+function openDetail(id, keepOpen=false){
+  if(!P[id]) return;
+  if(!keepOpen&&!selected) lastFocus=document.activeElement;
+  selected=id;
+  $('workspace').classList.add('drawer-open');
+  renderDetailContent(id);
+  if(view==='tree'){
+    buildTree();
+    requestAnimationFrame(()=>{
+      if(!keepOpen) fit();
+    });
+  }
+  if(window.innerWidth<1180) $('close').focus();
+}
+
+function closeDetail(){
+  if(!selected) return;
+  selected=null;
+  $('workspace').classList.remove('drawer-open');
+  if(view==='tree'){
+    buildTree();
+    requestAnimationFrame(fit);
+  }
+  lastFocus?.focus?.();
+}
+
+// Drag-to-pan + Ctrl/wheel zoom on desktop viewport
+(() => {
+  const vp=$('viewport');
+  let down=false, moved=false, sx=0, sy=0, sl=0, st=0;
+  vp.addEventListener('pointerdown',e=>{
+    if(e.target.closest('button,a,input,label')||e.button!==0) return;
+    down=true;moved=false;
+    sx=e.clientX;sy=e.clientY;sl=vp.scrollLeft;st=vp.scrollTop;
+    vp.classList.add('dragging');
+    vp.setPointerCapture?.(e.pointerId);
+  });
+  vp.addEventListener('pointermove',e=>{
+    if(!down) return;
+    const dx=e.clientX-sx, dy=e.clientY-sy;
+    if(Math.abs(dx)>3||Math.abs(dy)>3) moved=true;
+    vp.scrollLeft=sl-dx;
+    vp.scrollTop=st-dy;
+  });
+  const end=()=>{down=false;vp.classList.remove('dragging')};
+  vp.addEventListener('pointerup',e=>{
+    end();
+    if(!moved&&selected&&e.target===vp||(!moved&&selected&&(e.target===$('board')||e.target===$('stage')))){
+      closeDetail();
+    }
+  });
+  vp.addEventListener('pointercancel',end);
+  vp.addEventListener('dblclick',e=>{
+    if(e.target.closest('button')) return;
+    fit();
+  });
+  vp.addEventListener('wheel',e=>{
+    if(e.ctrlKey||e.metaKey){
+      e.preventDefault();
+      const factor=e.deltaY<0?1.1:0.91;
+      setScale(scale*factor,{x:e.clientX,y:e.clientY});
+    }
+  },{passive:false});
+})();
+
+// Controls & Shortcuts
+$('close').onclick=closeDetail;
+$('backdrop').onclick=closeDetail;
+$('es').onclick=()=>{lang='es';render()};
+$('eu').onclick=()=>{lang='eu';render()};
+$('printBtn').onclick=()=>window.print();
+$('fullscreen').onclick=()=>{
+  if(!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(()=>{});
+  else document.exitFullscreen?.();
+};
+document.querySelectorAll('.tab').forEach(b=>{
+  b.onclick=()=>{
+    view=b.dataset.tab;
+    branch=null;
+    $('search').value='';
+    render();
+    if(view==='tree') requestAnimationFrame(fit);
+  };
+});
+$('search').oninput=()=>{
+  if(view==='tree'&&$('search').value.trim()) view='people';
+  render();
+};
+$('hyp').onchange=()=>{render();if(view==='tree') requestAnimationFrame(drawConnectors.bind(null,lineageSet(selected)))};
+$('fit').onclick=fit;
+$('plus').onclick=()=>setScale(scale+0.12);
+$('minus').onclick=()=>setScale(scale-0.12);
+
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&selected){closeDetail();return;}
+  if(e.target.closest('input,textarea')) return;
+  if(view==='tree'){
+    if(e.key==='+'||e.key==='='){e.preventDefault();setScale(scale+0.12);}
+    else if(e.key==='-'){e.preventDefault();setScale(scale-0.12);}
+    else if(e.key==='0'||e.key.toLowerCase()==='f'){e.preventDefault();fit();}
+  }
+});
+
+let resizeTimer;
+window.addEventListener('resize',()=>{
+  clearTimeout(resizeTimer);
+  resizeTimer=setTimeout(()=>{if(view==='tree') fit();},80);
+});
+
+render();
+requestAnimationFrame(()=>{fit();drawConnectors(null)});
+if(document.fonts?.ready) document.fonts.ready.then(()=>{if(view==='tree'){drawConnectors(lineageSet(selected));fit();}});
+</script>
+</body>
+</html>
