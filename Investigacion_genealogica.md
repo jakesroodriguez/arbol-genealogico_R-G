@@ -20,8 +20,8 @@ Familia Rodriguez Garcia · Registro de investigación, 30-12-2026.
 | Angélica Regorigo de la Fuente | Abuela materna | ~75 años en 2026; nacida en Coca (Segovia) | Familia + F01; segundo apellido deducido de los apellidos de sus padres y F02 |
 | Ramón Rodriguez | Tío paterno | | Familia |
 | Virginia | Tía paterna | Apellido pendiente | Familia |
-| Nekane | Tía materna | | F01 |
-| Unai | Tío materno | Pareja de Nekane según F01; apellidos pendientes | F01 |
+| Nekane Garcia | Tía materna | Apellido Garcia confirmado por la familia; segundo apellido pendiente | F01 |
+| Unai Garcia | Tío materno | Pareja de Nekane Garcia según F01; apellido Garcia confirmado por la familia; segundo apellido pendiente | F01 |
 | Ane Garcia y Luken Garcia | Primos maternos | | Familia + F01; filiación por confirmar |
 | María Luisa, Jesús Mari, Aurora | Hermanos de Gaspar | Aurora consta como fallecida en F01 | F01 |
 | Fernando Regorigo de la Fuente | Posible hermano de Angélica | 1934/35–29-10-2018; 83 años; apodo Gabinillo | F01 + F02: coincide nombre de esposa |

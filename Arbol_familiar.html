@@ -147,6 +147,98 @@ h1,h2,h3,h4,p{margin:0}
 .zoom-group button+button,.zoom-group span{border-left:1px solid var(--rule)}
 .zoom-level{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:100%;padding:0 6px;font:500 11.5px/1 var(--sans);font-variant-numeric:tabular-nums}
 .zoom-group .fit-btn{border-left:1px solid var(--rule);font-size:11.5px;letter-spacing:.03em;padding:0 10px}
+.mode-toggle{display:inline-flex;border:1px solid var(--rule);border-radius:2px;background:var(--surface);height:30px;overflow:hidden}
+.mode-toggle button{height:100%;padding:0 10px;font:500 11.5px/1 var(--sans);color:var(--muted);white-space:nowrap}
+.mode-toggle button+button{border-left:1px solid var(--rule)}
+.mode-toggle button.active{background:var(--ink);color:var(--surface)}
+
+/* Mobile-friendly Generation List View */
+.mobile-tree{padding:14px 16px 28px;background:var(--paper);flex:1}
+.gen-jump{
+  display:flex;gap:6px;overflow-x:auto;padding:2px 0 12px;margin-bottom:8px;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;
+}
+.gen-jump::-webkit-scrollbar{display:none}
+.gen-pill{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;
+  padding:7px 11px;border:1px solid var(--rule);border-radius:999px;
+  background:var(--surface);font:600 11.5px/1 var(--sans);color:var(--ink-soft);
+  white-space:nowrap;min-height:34px;
+}
+.gen-pill:hover,.gen-pill.active{border-color:var(--ink);background:var(--ink);color:var(--surface)}
+.gen-pill small{font-weight:400;opacity:.75;font-variant-numeric:tabular-nums}
+.m-tip{
+  margin:0 0 12px;padding:8px 11px;border:1px solid var(--rule);border-left:3px solid var(--accent);
+  background:var(--surface);font:400 12px/1.35 var(--sans);color:var(--ink-soft);
+}
+.m-gen{margin-bottom:22px;scroll-margin-top:12px}
+.m-gen-head{
+  display:flex;align-items:baseline;justify-content:space-between;gap:10px;
+  padding-bottom:6px;margin-bottom:10px;border-bottom:1px solid var(--rule-strong);
+}
+.m-gen-head h3{font:500 17px/1.15 var(--serif);color:var(--ink);display:flex;align-items:baseline;gap:8px}
+.m-gen-head .g-code{
+  font:600 10.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;
+  padding:3px 6px;border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-soft);
+}
+.m-gen-head span.g-count{font:400 11.5px/1 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.m-units{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}
+.m-unit{
+  background:var(--paper-deep);border:1px solid var(--rule);border-radius:3px;
+  padding:8px;display:flex;flex-direction:column;gap:0;
+}
+.m-unit.single{background:transparent;border:0;padding:0}
+.m-unit-join{
+  display:flex;align-items:center;gap:8px;padding:3px 10px;
+  font:500 10px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+}
+.m-unit-join::before,.m-unit-join::after{content:'';flex:1;height:1px;background:var(--rule-strong);opacity:.6}
+.m-unit-join.dashed::before,.m-unit-join.dashed::after{border-top:1px dashed var(--line-dash);background:none}
+.m-unit-join .diamond{
+  width:7px;height:7px;border:1.3px solid var(--line-solid);background:var(--surface);
+  transform:rotate(45deg);flex:0 0 7px;
+}
+.m-unit-join.dashed .diamond{border-color:var(--line-dash)}
+.m-card{
+  width:100%;background:var(--surface);border:1px solid var(--rule);
+  border-left:3.5px solid var(--color);border-radius:2px;
+  padding:10px 12px;display:flex;align-items:center;gap:11px;text-align:left;
+  box-shadow:0 1px 2px rgba(29,35,31,.04);min-height:66px;
+  transition:border-color .15s,background .15s,box-shadow .15s;
+}
+.m-card:hover,.m-card:active{background:#fffdf9;border-color:var(--rule-strong);border-left-color:var(--color);box-shadow:0 3px 10px rgba(29,35,31,.08)}
+.m-card.probable{background:var(--surface-prob);border-style:dashed;border-left-style:solid;border-color:#c6b48c;border-left-color:var(--color)}
+.m-card.self{box-shadow:0 0 0 1px var(--rule-strong),0 2px 6px rgba(29,35,31,.08)}
+.m-card.selected{outline:2px solid var(--ink);outline-offset:1px;background:#fffdf9}
+.m-thumb{
+  flex:0 0 40px;width:40px;height:50px;border:1px solid var(--rule);
+  background:var(--paper-deep);display:grid;place-items:center;overflow:hidden;
+  font:500 13px/1 var(--serif);color:var(--color);
+}
+.m-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.m-thumb.is-empty{background:var(--paper)}
+.m-body{min-width:0;flex:1}
+.m-top-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.m-role{font:600 10px/1.15 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--color)}
+.m-flag{font:600 9.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#7a6431;background:var(--surface-prob);border:1px dashed #c6b48c;padding:2px 5px;border-radius:2px}
+.m-name{display:block;margin-top:2px;font:600 15.5px/1.18 var(--serif);color:var(--ink)}
+.m-meta{display:block;margin-top:2px;font:400 12px/1.25 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+.m-parents{display:block;margin-top:3px;font:400 11px/1.25 var(--sans);color:var(--ink-soft)}
+.m-parents span{color:var(--muted)}
+.m-chev{flex:0 0 auto;color:var(--rule-strong);font:400 20px/1 var(--sans);padding-left:2px}
+.m-empty{
+  padding:26px 18px;text-align:center;border:1px dashed var(--rule-strong);
+  background:var(--surface);font:400 14px/1.4 var(--serif);color:var(--muted);
+}
+.m-map-note{
+  display:none;margin:0;padding:7px 14px;background:var(--surface-prob);
+  border-bottom:1px solid #d5c6a3;font:400 12px/1.3 var(--sans);color:#5c4b22;
+  align-items:center;justify-content:space-between;gap:10px;
+}
+.m-map-note button{
+  flex:0 0 auto;padding:4px 9px;border:1px solid #a9925c;border-radius:2px;
+  background:var(--surface);font:600 11px/1 var(--sans);color:#5c4b22;white-space:nowrap;
+}
 
 /* Unified Tree Viewport */
 .viewport{
@@ -318,18 +410,53 @@ h1,h2,h3,h4,p{margin:0}
   .archive-wrap{padding:18px 16px 26px}
 }
 @media(max-width:920px){
-  .masthead{padding:12px 16px;grid-template-columns:1fr;gap:12px}
-  .mast-actions{justify-content:space-between}
+  .masthead{padding:11px 14px;grid-template-columns:1fr;gap:10px}
+  .mast-actions{justify-content:space-between;gap:7px}
   .search-wrap{flex:1;width:auto}
-  .ledger-bar{padding:0 16px;flex-direction:column;gap:0}
-  .tabs{border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none;gap:16px}
+  .search-wrap input{height:38px;font-size:16px}
+  .lang-toggle,.icon-btn{height:38px}
+  .icon-btn{width:38px}
+  .ledger-bar{padding:0 14px;flex-direction:column;gap:0}
+  .tabs{border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none;gap:18px}
   .tabs::-webkit-scrollbar{display:none}
-  .toolbar,.colophon{padding-left:16px;padding-right:16px}
+  .branches{padding:2px 0;gap:2px}
+  .branch-btn{padding:8px 10px}
+  .toolbar,.colophon{padding-left:14px;padding-right:14px}
+  .toolbar{gap:9px;padding-top:9px;padding-bottom:9px}
+  .toolbar-left{gap:4px 10px}
+  .toolbar-right{width:100%;justify-content:space-between;gap:8px}
+  .view-hint{font-size:11.5px}
   .legend,.kbd-hint{display:none}
-  .viewport{height:66vh;min-height:440px}
+  .viewport{height:68vh;min-height:420px;-webkit-overflow-scrolling:touch}
+  .m-map-note{display:flex}
+  .mode-toggle{height:34px}
+  .mode-toggle button{padding:0 11px;font-size:12px}
+  .zoom-group{height:34px}
+}
+@media(max-width:768px){
+  .viewport{height:auto;min-height:220px;max-height:68vh}
+  .workspace.drawer-open .dossier{
+    top:auto;left:0;right:0;bottom:0;width:100%;height:auto;max-height:88vh;
+    border-left:0;border-top:2px solid var(--ink);border-radius:12px 12px 0 0;
+    box-shadow:0 -12px 36px rgba(20,24,21,.22);
+  }
+  .dossier-top::before{
+    content:'';position:absolute;top:5px;left:50%;transform:translateX(-50%);
+    width:38px;height:4px;border-radius:999px;background:var(--rule-strong);opacity:.7;
+  }
+  .dossier-top{padding:15px 16px 10px}
+  .dossier-body{padding:18px 16px 26px}
+  .close-btn{width:36px;height:36px}
+  .arch-table th,.arch-table td{padding:7px 9px;font-size:12px}
+  .m-unit.has-pair .m-card{min-height:62px}
 }
 @media(max-width:600px){
+  .monogram{width:36px;height:36px;flex-basis:36px;font-size:11.5px}
+  .brand{gap:10px}
+  .brand-sub{font-size:10px;letter-spacing:.08em}
   .gen-bars{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .mobile-tree{padding:12px 12px 24px}
+  .m-unit-join{padding:2px 8px}
 }
 @media print{
   @page{size:landscape;margin:10mm}
@@ -386,11 +513,15 @@ h1,h2,h3,h4,p{margin:0}
         <span class="search-status hidden" id="searchStatus"></span>
       </div>
       <div class="toolbar-right" id="treecontrols">
+        <div class="mode-toggle" role="group" aria-label="Modo de vista del árbol">
+          <button id="modeList" type="button" data-i="modeList">Por generaciones</button>
+          <button id="modeMap" class="active" type="button" data-i="modeMap">Mapa completo</button>
+        </div>
         <div class="legend" aria-hidden="true">
           <span class="leg-item"><svg viewBox="0 0 22 8"><line x1="0" y1="4" x2="22" y2="4" stroke="#6e685a" stroke-width="1.5"/></svg><span data-i="legSolid">Confirmado</span></span>
           <span class="leg-item"><svg viewBox="0 0 22 8"><line x1="0" y1="4" x2="22" y2="4" stroke="#9d8858" stroke-width="1.5" stroke-dasharray="4 3"/></svg><span data-i="legDash">Por verificar</span></span>
         </div>
-        <div class="zoom-group">
+        <div class="zoom-group" id="zoomGroup">
           <button id="minus" type="button" aria-label="Reducir">−</button>
           <span class="zoom-level" id="zoomlevel">100%</span>
           <button id="plus" type="button" aria-label="Ampliar">+</button>
@@ -400,6 +531,10 @@ h1,h2,h3,h4,p{margin:0}
     </div>
 
     <div id="treeview">
+      <div class="m-map-note" id="mapNote">
+        <span data-i="mapMobileHint">En móvil se lee mejor por generaciones.</span>
+        <button type="button" id="switchToList" data-i="modeList">Por generaciones</button>
+      </div>
       <div class="viewport" id="viewport" title="Arrastra para moverte · Ctrl+rueda para acercar">
         <div class="stage" id="stage">
           <div class="board" id="board">
@@ -408,6 +543,8 @@ h1,h2,h3,h4,p{margin:0}
         </div>
       </div>
     </div>
+
+    <div id="mobile-tree" class="mobile-tree hidden"></div>
 
     <div id="archive-wrap" class="archive-wrap hidden"></div>
 
@@ -441,7 +578,14 @@ const U = {
     legSolid: 'Confirmado',
     legDash: 'Por verificar',
     fit: 'Ajustar',
-    private: 'Archivo familiar · Edición del 30 de diciembre de 2026',
+    modeList: 'Por generaciones',
+    modeMap: 'Mapa completo',
+    mapMobileHint: 'En móvil se lee mejor por generaciones.',
+    listTip: 'Organizado de ti hacia tus antepasados. Pulsa cualquier persona para abrir su ficha completa.',
+    partnerLabel: 'Pareja',
+    parentsShort: 'Hijo/a de',
+    noListHits: 'No hay coincidencias con este filtro o búsqueda.',
+    private: 'Archivo familiar · Edición del 1 de enero de 2027',
     hint: 'Testimonios familiares y fuentes históricas (F01–F54).',
     search: 'Buscar en el árbol…',
     treeTitle: 'Árbol genealógico completo',
@@ -488,7 +632,14 @@ const U = {
     legSolid: 'Baieztatua',
     legDash: 'Egiaztatzeko',
     fit: 'Doitu',
-    private: 'Familia-artxiboa · 2026ko abenduaren 30eko edizioa',
+    modeList: 'Belaunaldika',
+    modeMap: 'Mapa osoa',
+    mapMobileHint: 'Mugikorrean hobeto irakurtzen da belaunaldika.',
+    listTip: 'Zuregandik arbasoetarantz antolatua. Sakatu edozein izen fitxa osoa irekitzeko.',
+    partnerLabel: 'Bikotea',
+    parentsShort: 'Gurasoak',
+    noListHits: 'Ez dago emaitzarik iragazki edo bilaketa honekin.',
+    private: 'Familia-artxiboa · 2027ko urtarrilaren 1eko edizioa',
     hint: 'Familiaren lekukotasunak eta iturri historikoak (F01–F54).',
     search: 'Bilatu zuhaitzean…',
     treeTitle: 'Zuhaitz genealogiko osoa',
@@ -673,14 +824,14 @@ const entries = [
   ['tioR','Ramón Rodriguez del Bosque','r','confirmed','Tío paterno|Aitaren aldeko osaba','Urretxu (?)','Hermano de Juan Luis Rodriguez del Bosque y esposo de Virginia. Hijo de Ramón Rodriguez Calvo y Milagros del Bosque Arcelus.|Juan Luis Rodriguez del Bosqueren anaia eta Virginiaren senarra. Ramón Rodriguez Calvo eta Milagros del Bosque Arcelusen semea.',[],[392,606]],
   ['juan','Juan Luis Rodriguez del Bosque','r','confirmed','Padre|Aita','Urretxu','Padre de Jakes y Nahia. Hijo de Ramón Rodriguez Calvo y Milagros del Bosque Arcelus; hermano de Ramón Rodriguez del Bosque.|Jakes eta Nahiaren aita. Ramón Rodriguez Calvo eta Milagros del Bosque Arcelusen semea; Ramón Rodriguez del Bosqueren anaia.',[],[1032,606]],
   ['josune','Josune Garcia Regorigo','g','confirmed','Madre|Ama','Urretxu','Hija de Gaspar y Angélica. Segundo apellido deducido.|Gaspar eta Angélicaren alaba. Bigarren abizena ondorioztatua.',['F1'],[1228,606]],
-  ['nekane','Nekane','g','confirmed','Tía materna|Amaren aldeko izeba','Urretxu (?)','Aparece junto a Unai en la esquela de Gaspar (F01). Sus apellidos y la filiación exacta respecto a Gaspar y Angélica quedan representados con línea discontinua hasta confirmarlos.|Gasparren eskelan (F01) Unairekin batera ageri da. Abizenak eta filiazio zehatza lerro etenez adierazten dira, egiaztatu arte.',['F1'],[1844,606]],
-  ['unai','Unai','g','confirmed','Tío materno|Amaren aldeko osaba','F01','Pareja de Nekane según la esquela de Gaspar (F01). Apellidos pendientes.|Nekaneren bikotea Gasparren eskelaren arabera (F01). Abizenak falta dira.',['F1'],[2040,606]],
+  ['nekane','Nekane Garcia','g','confirmed','Tía materna|Amaren aldeko izeba','Urretxu (?)','Aparece junto a Unai Garcia en la esquela de Gaspar (F01). Apellido Garcia confirmado por la familia; la filiación exacta respecto a Gaspar y Angélica queda representada con línea discontinua hasta confirmarla.|Gasparren eskelan (F01) Unai Garciarekin batera ageri da. Garcia abizena familiak baieztatua; filiazio zehatza lerro etenez adierazten da, egiaztatu arte.',['F1'],[1844,606]],
+  ['unai','Unai Garcia','g','confirmed','Tío materno|Amaren aldeko osaba','F01','Pareja de Nekane Garcia según la esquela de Gaspar (F01). Apellido Garcia confirmado por la familia; segundo apellido pendiente.|Nekane Garciaren bikotea Gasparren eskelaren arabera (F01). Garcia abizena familiak baieztatua; bigarren abizena falta da.',['F1'],[2040,606]],
 
   // G0 — Hijos y primos
   ['jakes','Jakes Rodriguez Garcia','r','confirmed','Hijo|Semea','2012 · Urretxu','Hijo de Juan Luis y Josune. Promotor del archivo familiar.|Juan Luis eta Josuneren semea. Familia-artxiboaren sustatzailea.',[],[1032,742]],
   ['nahia','Nahia Rodriguez Garcia','g','confirmed','Hija|Alaba','Urretxu','Hija de Juan Luis y Josune. Hermana de Jakes.|Juan Luis eta Josuneren alaba. Jakesen arreba.',[],[1228,742]],
-  ['ane','Ane Garcia','g','confirmed','Prima materna|Amaren aldeko lehengusina','Legazpi','Prima materna. Integrada junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusina. Nekane eta Unairekin kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1844,742]],
-  ['luken','Luken Garcia','g','confirmed','Primo materno|Amaren aldeko lehengusua','Legazpi','Primo materno. Integrado junto a Nekane y Unai; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusua. Nekane eta Unairekin kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[2040,742]],
+  ['ane','Ane Garcia','g','confirmed','Prima materna|Amaren aldeko lehengusina','Legazpi','Prima materna. Integrada junto a Nekane Garcia y Unai Garcia; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusina. Nekane Garcia eta Unai Garciarekin kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[1844,742]],
+  ['luken','Luken Garcia','g','confirmed','Primo materno|Amaren aldeko lehengusua','Legazpi','Primo materno. Integrado junto a Nekane Garcia y Unai Garcia; la línea discontinua indica que su filiación concreta sigue pendiente de confirmar.|Amaren aldeko lehengusua. Nekane Garcia eta Unai Garciarekin kokatua; lerro etenak filiazio zehatza egiaztatzeko dagoela adierazten du.',['F1'],[2040,742]],
 
   // Sub-fila unificada: pistas paternas en Cadalso (F46) + F01 maternos (parentesco exacto por precisar)
   ['ramirorp','Ramiro Rodriguez Panadero','r','probable','Posible familiar de Luis Ramón|Luis Ramónen balizko senidea','Cadalso · F46','Coinciden los dos apellidos Rodriguez Panadero y la localidad de Cadalso (Cáceres) en el listado basado en la Causa General (F46). No indica padres ni fechas; pendiente verificar si era hermano o primo de Luis Ramón.|Rodriguez Panadero bi abizenak eta Cadalso herria bat datoz (F46). Ez ditu gurasoak edo datak adierazten; egiaztatzeko.',['F46'],[106,886]],
@@ -745,7 +896,7 @@ const genRows = [
   { y:886, code:'Pistas', key:'genF' }
 ];
 
-let lang='es', view='tree', branch=null, scale=1, selected=null, lastFocus=null;
+let lang='es', view='tree', treeMode=window.innerWidth<=820?'list':'map', branch=null, scale=1, selected=null, lastFocus=null;
 const $=id=>document.getElementById(id);
 const tr=k=>U[lang][k];
 const idx=()=>lang==='es'?0:1;
@@ -1079,10 +1230,111 @@ function updateCounts(){
   $('c-arch').textContent=PATERNAL_RECORDS.length+ARCHIVE_1700.length+all.filter(p=>p.s==='candidate').length;
 }
 
+function buildMobileTree(){
+  const root=$('mobile-tree');
+  const order=[
+    { code:'G0', y:742, key:'gen0' },
+    { code:'G1', y:606, key:'gen1' },
+    { code:'G2', y:470, key:'gen2' },
+    { code:'G3', y:334, key:'gen3' },
+    { code:'G4', y:198, key:'gen4' },
+    { code:'G5', y:62,  key:'gen5' },
+    { code:'Pistas', y:886, key:'genF' }
+  ];
+  const makeMCard=p=>{
+    const img=getPhoto(p.id);
+    const bObj=branches.find(x=>x.id===p.b);
+    const meta=p.m||bObj?.place||'';
+    const rel=getRelations(p.id);
+    const parentNames=rel.parents.map(x=>x.p.n).join(' y ');
+    const pendingBadge=p.s==='probable'?`<span class="m-flag">${esc(tr('pendingTag'))}</span>`:'';
+    const cls=`m-card ${p.s}${p.id==='jakes'?' self':''}${selected===p.id?' selected':''}`;
+    return `<button type="button" class="${cls}" style="--color:${color(p.b)}" data-mid="${p.id}" aria-label="${esc(p.n)} — ${esc(p.r[idx()])}">
+      <span class="m-thumb${img?'':' is-empty'}" aria-hidden="true">${img?`<img alt="" src="${esc(img)}">`:esc(initials(p.n))}</span>
+      <span class="m-body">
+        <span class="m-top-row"><span class="m-role">${esc(p.r[idx()])}</span>${pendingBadge}</span>
+        <span class="m-name">${esc(p.n)}</span>
+        ${meta?`<span class="m-meta">${esc(meta)}</span>`:''}
+        ${parentNames?`<span class="m-parents"><span>${esc(tr('parentsShort'))}:</span> ${esc(parentNames)}</span>`:''}
+      </span>
+      <span class="m-chev" aria-hidden="true">›</span>
+    </button>`;
+  };
+
+  const partnerMap=new Map();
+  for(const u of unions){
+    if(u.partners.length===2){
+      const [a,b]=u.partners;
+      if(P[a]?.xy&&P[b]?.xy&&P[a].xy[1]===P[b].xy[1]){
+        partnerMap.set(a,{other:b,u});
+        partnerMap.set(b,{other:a,u});
+      }
+    }
+  }
+
+  const sections=[];
+  const jumpItems=[];
+  let totalVisible=0;
+  for(const g of order){
+    const members=Object.values(P).filter(p=>p.xy&&p.xy[1]===g.y&&isVisibleInTree(p));
+    if(!members.length) continue;
+    totalVisible+=members.length;
+    jumpItems.push(`<button type="button" class="gen-pill" data-jump="mgen-${g.code}">${esc(g.code)} <small>${members.length}</small></button>`);
+
+    const used=new Set();
+    const units=[];
+    const memberIds=new Set(members.map(m=>m.id));
+    for(const p of members){
+      if(used.has(p.id)) continue;
+      const link=partnerMap.get(p.id);
+      if(link&&memberIds.has(link.other)&&!used.has(link.other)){
+        used.add(p.id);used.add(link.other);
+        const dashed=!!link.u.pendingChildren||link.u.children.some(c=>c.pending&&P[c.id]?.xy?.[1]===g.y);
+        units.push(`<div class="m-unit has-pair">
+          ${makeMCard(p)}
+          <div class="m-unit-join${dashed?' dashed':''}"><span class="diamond" aria-hidden="true"></span><span>${esc(tr('partnerLabel'))}</span></div>
+          ${makeMCard(P[link.other])}
+        </div>`);
+      } else {
+        used.add(p.id);
+        units.push(`<div class="m-unit single">${makeMCard(p)}</div>`);
+      }
+    }
+    sections.push(`<section class="m-gen" id="mgen-${g.code}">
+      <div class="m-gen-head">
+        <h3><span class="g-code">${esc(g.code)}</span>${esc(tr(g.key))}</h3>
+        <span class="g-count">${members.length}</span>
+      </div>
+      <div class="m-units">${units.join('')}</div>
+    </section>`);
+  }
+
+  const q=$('search').value.trim();
+  const sEl=$('searchStatus');
+  if(q&&view==='tree'){
+    sEl.textContent=totalVisible?(lang==='es'?`${totalVisible} en el árbol`:`${totalVisible} zuhaitzean`):(lang==='es'?'Sin coincidencias en el árbol':'Ez dago emaitzarik');
+    sEl.classList.remove('hidden');
+  } else {
+    sEl.classList.add('hidden');
+  }
+
+  root.innerHTML=`
+    <div class="gen-jump" role="navigation" aria-label="Generaciones">${jumpItems.join('')}</div>
+    <p class="m-tip">${esc(tr('listTip'))}</p>
+    ${sections.length?sections.join(''):`<div class="m-empty">${esc(tr('noListHits'))}</div>`}`;
+
+  root.querySelectorAll('[data-mid]').forEach(b=>b.onclick=()=>openDetail(b.dataset.mid));
+  root.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>{
+    const target=document.getElementById(b.dataset.jump);
+    if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+}
+
 function setScale(s, anchor){
   const vp=$('viewport');
   const prev=scale;
-  scale=Math.max(0.35,Math.min(1.65,s));
+  const minS=window.innerWidth<=768?0.14:0.35;
+  scale=Math.max(minS,Math.min(1.65,s));
   $('board').style.transform=`scale(${scale})`;
   $('stage').style.width=Math.ceil(BOARD_W*scale)+'px';
   $('stage').style.height=Math.ceil(BOARD_H*scale)+'px';
@@ -1122,12 +1374,19 @@ function render(){
   document.querySelectorAll('.tab').forEach(t=>{const a=t.dataset.tab===view;t.classList.toggle('active',a);t.setAttribute('aria-selected',a?'true':'false')});
   $('paneltitle').textContent=tr(view==='tree'?'treeTitle':'archiveTitle');
   $('panelmeta').textContent=tr(view==='tree'?'treeHint':'archiveMeta');
-  $('treeview').classList.toggle('hidden',view!=='tree');
+  const showMap=view==='tree'&&treeMode==='map';
+  const showList=view==='tree'&&treeMode==='list';
+  $('treeview').classList.toggle('hidden',!showMap);
+  $('mobile-tree').classList.toggle('hidden',!showList);
   $('treecontrols').classList.toggle('hidden',view!=='tree');
+  $('zoomGroup').classList.toggle('hidden',!showMap);
+  $('modeList').classList.toggle('active',treeMode==='list');
+  $('modeMap').classList.toggle('active',treeMode==='map');
   $('archive-wrap').classList.toggle('hidden',view!=='archive');
   updateCounts();
   buildBranches();
-  if(view==='tree') buildTree();
+  if(showMap) buildTree();
+  else if(showList) buildMobileTree();
   else buildArchive();
   if(selected) renderDetailContent(selected);
 }
@@ -1212,7 +1471,8 @@ function openDetail(id, keepOpen=false){
   selected=id;
   $('workspace').classList.add('drawer-open');
   renderDetailContent(id);
-  if(view==='tree'){buildTree();requestAnimationFrame(()=>{if(!keepOpen) fit()})}
+  if(view==='tree'&&treeMode==='map'){buildTree();requestAnimationFrame(()=>{if(!keepOpen) fit()})}
+  else if(view==='tree'&&treeMode==='list'){buildMobileTree()}
   if(window.innerWidth<1180) $('close').focus();
 }
 
@@ -1220,7 +1480,8 @@ function closeDetail(){
   if(!selected) return;
   selected=null;
   $('workspace').classList.remove('drawer-open');
-  if(view==='tree'){buildTree();requestAnimationFrame(fit)}
+  if(view==='tree'&&treeMode==='map'){buildTree();requestAnimationFrame(fit)}
+  else if(view==='tree'&&treeMode==='list'){buildMobileTree()}
   lastFocus?.focus?.();
 }
 
@@ -1249,10 +1510,13 @@ $('close').onclick=closeDetail;$('backdrop').onclick=closeDetail;
 $('es').onclick=()=>{lang='es';render()};$('eu').onclick=()=>{lang='eu';render()};
 $('printBtn').onclick=()=>window.print();
 $('fullscreen').onclick=()=>{if(!document.fullscreenElement)document.documentElement.requestFullscreen?.().catch(()=>{});else document.exitFullscreen?.()};
-document.querySelectorAll('.tab').forEach(b=>{b.onclick=()=>{view=b.dataset.tab;branch=null;render();if(view==='tree')requestAnimationFrame(fit)}});
+document.querySelectorAll('.tab').forEach(b=>{b.onclick=()=>{view=b.dataset.tab;branch=null;render();if(view==='tree'&&treeMode==='map')requestAnimationFrame(fit)}});
+$('modeList').onclick=()=>{treeMode='list';render()};
+$('modeMap').onclick=()=>{treeMode='map';render();requestAnimationFrame(()=>{fit();drawConnectors(lineageSet(selected))})};
+$('switchToList').onclick=()=>{treeMode='list';render()};
 $('search').oninput=()=>{
   render();
-  if(view==='tree'&&$('search').value.trim()){
+  if(view==='tree'&&treeMode==='map'&&$('search').value.trim()){
     const first=Object.values(P).find(p=>p.xy&&matches(p));
     if(first){
       const vp=$('viewport');
@@ -1265,7 +1529,7 @@ $('fit').onclick=fit;$('plus').onclick=()=>setScale(scale+0.12);$('minus').oncli
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&selected){closeDetail();return}
   if(e.target.closest('input,textarea')) return;
-  if(view==='tree'){
+  if(view==='tree'&&treeMode==='map'){
     if(e.key==='+'||e.key==='='){e.preventDefault();setScale(scale+0.12)}
     else if(e.key==='-'){e.preventDefault();setScale(scale-0.12)}
     else if(e.key==='0'||e.key.toLowerCase()==='f'){e.preventDefault();fit()}
@@ -1273,11 +1537,13 @@ document.addEventListener('keydown',e=>{
 });
 
 let resizeTimer;
-window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(view==='tree')fit()},80)});
+window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(view==='tree'&&treeMode==='map')fit()},80)});
 
 render();
-requestAnimationFrame(()=>{fit();drawConnectors(null)});
-if(document.fonts?.ready) document.fonts.ready.then(()=>{if(view==='tree'){drawConnectors(lineageSet(selected));fit()}});
+if(treeMode==='map'){
+  requestAnimationFrame(()=>{fit();drawConnectors(null)});
+  if(document.fonts?.ready) document.fonts.ready.then(()=>{if(view==='tree'&&treeMode==='map'){drawConnectors(lineageSet(selected));fit()}});
+}
 </script>
 </body>
 </html>
