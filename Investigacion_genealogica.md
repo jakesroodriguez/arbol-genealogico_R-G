@@ -24,7 +24,9 @@ Familia Rodriguez Garcia · Registro de investigación, 30-12-2026.
 | Unai Garcia | Tío materno | Pareja de Nekane Garcia según F01; apellido Garcia confirmado por la familia; segundo apellido pendiente | F01 |
 | Ane Garcia y Luken Garcia | Primos maternos | | Familia + F01; filiación por confirmar |
 | María Luisa, Jesús Mari, Aurora | Hermanos de Gaspar | Aurora consta como fallecida en F01 | F01 |
-| Fernando Regorigo de la Fuente | Posible hermano de Angélica | 1934/35–29-10-2018; 83 años; apodo Gabinillo | F01 + F02: coincide nombre de esposa |
+| Fernando Regorigo de la Fuente | Hermano de Angélica | 1934/35–29-10-2018; 83 años; apodo Gabinillo; esposo de María Ángeles Garmendia | Confirmado por familia + F01 / F02 |
+| Gregoria Regorigo de la Fuente | Hermana de Angélica | Hija de Lorenzo Regorigo y Primitiva de la Fuente; fechas pendientes | Confirmado por familia |
+| Ana Mari Regorigo de la Fuente | Hermana de Angélica | Hija de Lorenzo Regorigo y Primitiva de la Fuente; posible coincidencia con Ana María en F01 (Alberto Elorza por verificar) | Confirmado por familia / F01 |
 | Goita y Ana María | Familia de la rama Regorigo | Apellidos y parentesco exacto por verificar | F01 |
 | Luis Garcia | Bisabuelo materno, padre de Gaspar | Segundo apellido pendiente | Familia, 30-12-2026 |
 | Maritxu Beguiristain | Bisabuela materna, madre de Gaspar | Posible segundo apellido Ocáriz (F16) | Familia; apellido adicional probable |
@@ -293,3 +295,26 @@ Al confirmar la familia que **Milagros** y **María Arcelus** son de **Itsaso (E
 - **F54.** `1899-06-01`: Jose Maria Arcelus Tolosa, hijo de **Anacleto Arcelus Esquisabal** y **Pilar Tolosa Aramburu** (`DEAH/F06.100//2435/001-01, f.176r, nº11`, [id=1558077](https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1558077&sacramento=b)).
 - *(No se ha incluido ningún teléfono ni dirección particular de directorios comerciales modernos.)*
 - **Siguiente paso decisivo:** en cuanto se confirme el **segundo apellido** o los padres de **María Arcelus** (en casa o en el Registro Civil de Ezkio-Itsaso), se podrá conectar inmediatamente con la casa `Arcelus` exacta de Itsaso y retroceder también hasta **1700** en paralelo con Ataun.
+
+---
+
+## Décima ronda — Hermanos de Angélica Regorigo y extensión `DEAH` de `Del Bosque · Arcelus` hasta 1700 (`F55`–`F61`)
+
+### 1. Rama `Regorigo · De la Fuente` (confirmación familiar)
+- **Fernando Regorigo de la Fuente:** confirmado por la familia como hermano de Angélica, hijo de Lorenzo Regorigo y Primitiva de la Fuente; esposa **María Ángeles Garmendia** (`F01`, `F02`).
+- **Gregoria Regorigo de la Fuente:** añadida al árbol (`G2`) como hermana confirmada de Angélica.
+- **Ana Mari Regorigo de la Fuente:** integrada en `G2` como hermana confirmada de Angélica (se mantiene nota sobre su posible coincidencia con la `Ana María` citada en `F01` junto a **Alberto Elorza**, marcado por verificar como posible pareja).
+
+### 2. Búsqueda `Del Bosque` en Gipuzkoa (`DEAH`, 1800–1900)
+- Consulta directa en `artxiboa.mendezmende.org` con `%Bosque%` para toda Gipuzkoa (`1800–1900`): solo **2 bautismos** en Irún (`Luis Bosquea Ascensio`, 1889; `Paula del Bosque Gomez`, 1897) y **0 matrimonios** en toda la provincia.
+- Conclusión provisional: **Teodosio del Bosque** nació probablemente **fuera de Gipuzkoa** o después del corte público de `1900`. No se han añadido homónimos sin vínculo probado.
+
+### 3. Extensión `Arcelus` en **San Bartolomé de Itsaso** hasta **1700** (`DEAH`, `F55`–`F61`)
+*(Todas estas partidas están verificadas en `artxiboa.mendezmende.org` y se mantienen en `Archivo e investigación` sin enlazarlas aún a María Arcelus hasta confirmar sus padres / segundo apellido.)*
+- **F55 (`id=1343370`):** `1855-07-23`, matrimonio de **Juan Martin Arcelus Aguirreurreta × Manuela Lasa Otaegui** (`DEAH/F06.100//T301/001-01, f.6r, nº5`, Itsaso).
+- **F56 (`id=1187697`):** `1826-01-24`, bautismo de **Joan Martin Arcelus Aguirreurreta**, hijo de **Francisco Ygnacio Arcelus Yrizar** y **Clara Ygnacia Aguirreurreta Oiarzabal** (`DEAH/F06.100//2434/002-01, f.147v, nº10`, Itsaso). *(Hermanos bautizados en la misma parroquia: Simona `1829-10-28`, `id=1187757`; Martin Ygnacio `1832-02-11`, `id=1187809`.)*
+- **F57 (`id=1295417`):** `1862-07-13`, bautismo de **Anacleto Arcelus Esguisabel**, hijo de **Francisco Maria Arcelus Gaztelu** y **Maria Andres Esguisabel Aldasoro** (`DEAH/F06.100//2434/003-01, f.146r, nº10`, Itsaso).
+- **F58 (`id=962597`):** `1898-02-01`, matrimonio de **Anacleto Arcelus Esquisabal × Pilar Tolosa Aramburu** (`DEAH/F06.118//1316/003-01, f.15v, nº2`, San Martín de la Ascensión, Matxinbenta – Beasain).
+- **F59 (`id=1343404`):** `1859-07-19`, matrimonio de **Francisco Maria Arcelus Gaztelu × Maria Andres Esquisabel Aldasoro** (`DEAH/F06.100//T301/001-01, f.14v, nº8`, Itsaso).
+- **F60 (`id=1182671`):** `1700-01-15`, bautismo de **Francisco Arcelus Echeverria**, hijo de **Domingo Arcelus** y **Mariana Echeverria** (`DEAH/F06.100//2433/001-01, f.102v`, Itsaso). *(28 bautismos `Arcelus` en Itsaso solo entre `1700` y `1740`.)*
+- **F61 (`id=1206192`):** `1714-01-13`, bautismo de **Maria Cathalina Arcelus Elgarresta**, hija de **Estevan Arcelus Zufiria** y **Francisca Elgarresta Goitia** (`DEAH/F06.100//2433/002-01, f.20r`, Itsaso).
