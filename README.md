@@ -5,9 +5,9 @@ Archivo familiar interactivo y registro de investigación genealógica de la fam
 ## Contenido
 
 - `Arbol_familiar.html`: visor interactivo autónomo (ES / EU) con solo dos pestañas:
-  - **Árbol unificado:** las 48 entradas del árbol (42 anteriores + Gregoria Regorigo de la Fuente, con Fernando Regorigo y Ana Mari Regorigo confirmados en `G2` y `Nekane Garcia` / `Unai Garcia` actualizados), con eje de generaciones (`G5`–`G0` + fila `Pistas / F01`), vista móvil vertical **Por generaciones** (`≤ 820px`), marcos de retrato (`/fotos` vía `PHOTO_FILES` o `localStorage`), campo de fecha de nacimiento (`BIRTH_DATES`), arrastre panorámico, zoom (`Ctrl` + rueda), búsqueda, ficha lateral/inferior e impresión horizontal.
-  - **Archivo e investigación:** comparativa paralela `G0–G9` de las 4 ramas, hoja de ruta oficial (Cáceres `sig. 02631/02632`, `Caja 377/35733`, Itsaso/DEAH 1700–1899, Coca 1752), tabla de 18 registros y pistas paternas (`Cadalso`, `Descargamaría`, `Itsaso` y `Matxinbenta`), las 27 partidas oficiales `DEAH` verificadas de Ataun (`1712–1861`) y las 17 pistas históricas no vinculadas.
-- `Investigacion_genealogica.md`: registro de rondas de investigación (10 rondas), correcciones familiares, grados de certeza y fuentes oficiales (`F01–F61`).
+  - **Árbol unificado:** las 54 entradas del árbol (incluye la rama `Del Bosque · Arcelus` enlazada en paralelo hasta **G5** — `Juan Martin Arcelus Aguirreurreta × Manuela Lasa Otaegui`, `Francisco Ygnacio Arcelus Lasa × Agustina Mendia Mugica`, `Fructuoso del Bosque × Onirata Gonzalez` y `María Arcelus Mendia` 1902 — junto con `Gregoria` y `Ana Mari Regorigo`, `Nekane Garcia` y `Unai Garcia`), con vista móvil vertical **Por generaciones** (`≤ 820px`), retratos (`/fotos`), nacimientos (`BIRTH_DATES`), búsqueda, ficha lateral/inferior e impresión horizontal.
+  - **Archivo e investigación:** comparativa paralela `G0–G9` (ambas líneas **`Del Bosque · Arcelus`** y **`Garcia · Beguiristain`** verificadas hasta **~1700** en `DEAH`), **13 registros oficiales `DEAH` de Itsaso enlazados a María Arcelus Mendia (1902)** + sus 8 hermanos mayores (`1882–1898`), 18 registros/pistas paternas, **27 partidas `DEAH` de Ataun (`1712–1861`)** y 17 pistas históricas no vinculadas.
+- `Investigacion_genealogica.md`: registro de rondas de investigación (11 rondas), correcciones familiares, grados de certeza y fuentes oficiales (`F01–F69`).
 - `fotos/`: guía para añadir retratos compartidos.
 
 ## Uso

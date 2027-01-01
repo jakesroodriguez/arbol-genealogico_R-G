@@ -551,7 +551,7 @@ h1,h2,h3,h4,p{margin:0}
     <footer class="colophon">
       <span data-i="private">Archivo familiar · Edición del 30 de diciembre de 2026</span>
       <span class="kbd-hint" data-i="kbd">Arrastrar para mover · <kbd>Ctrl</kbd>+rueda zoom · <kbd>0</kbd> ajustar · <kbd>Esc</kbd> cerrar ficha</span>
-      <span class="hint-text" data-i="hint">Testimonios familiares y fuentes históricas (F01–F61).</span>
+      <span class="hint-text" data-i="hint">Testimonios familiares y fuentes históricas (F01–F69).</span>
     </footer>
   </div>
 
@@ -586,7 +586,7 @@ const U = {
     parentsShort: 'Hijo/a de',
     noListHits: 'No hay coincidencias con este filtro o búsqueda.',
     private: 'Archivo familiar · Edición del 1 de enero de 2027',
-    hint: 'Testimonios familiares y fuentes históricas (F01–F61).',
+    hint: 'Testimonios familiares y fuentes históricas (F01–F69).',
     search: 'Buscar en el árbol…',
     treeTitle: 'Árbol genealógico completo',
     treeHint: 'Toda la familia conocida unificada en un único árbol. Pulsa un nombre para abrir su ficha.',
@@ -640,7 +640,7 @@ const U = {
     parentsShort: 'Gurasoak',
     noListHits: 'Ez dago emaitzarik iragazki edo bilaketa honekin.',
     private: 'Familia-artxiboa · 2027ko urtarrilaren 1eko edizioa',
-    hint: 'Familiaren lekukotasunak eta iturri historikoak (F01–F61).',
+    hint: 'Familiaren lekukotasunak eta iturri historikoak (F01–F69).',
     search: 'Bilatu zuhaitzean…',
     treeTitle: 'Zuhaitz genealogiko osoa',
     treeHint: 'Ezagutzen dugun familia osoa zuhaitz bakarrean batuta. Sakatu izen bat fitxa irekitzeko.',
@@ -724,7 +724,15 @@ const S = {
   F58:['Matrimonio Anacleto Arcelus × Pilar Tolosa · Matxinbenta 1898 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=962597&sacramento=m'],
   F59:['Matrimonio Francisco Maria Arcelus × Maria Andres Esquisabel · Itsaso 1859 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343404&sacramento=m'],
   F60:['Bautismo Francisco Arcelus Echeverria · Itsaso 1700 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1182671&sacramento=b'],
-  F61:['Bautismo Maria Cathalina Arcelus Elgarresta · Itsaso 1714 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1206192&sacramento=b']
+  F61:['Bautismo Maria Cathalina Arcelus Elgarresta · Itsaso 1714 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1206192&sacramento=b'],
+  F62:['Bautismo Francisco Ygnacio Arcelus Lasa · Itsaso 1856 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1295298&sacramento=b'],
+  F63:['Bautismo Agustina Mendia Mugica · Itsaso 1859 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1295352&sacramento=b'],
+  F64:['Bautismo Joan Maria Arcelus Mendia · Itsaso 1882 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1557810&sacramento=b'],
+  F65:['Matrimonio Francisco Ygnacio Arcelus × Clara Ygnacia Aguirreurreta · Itsaso 1825 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1273409&sacramento=m'],
+  F66:['Bautismo Francisco Ygnacio Arcelus Yrizar · Itsaso 1800 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1187202&sacramento=b'],
+  F67:['Matrimonio Martin Arcelus Guridi × Josepha Francisca Yrizar · Itsaso 1794 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1273264&sacramento=m'],
+  F68:['Bautismo Martin Arcelus Guridi · Itsaso 1759 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1207002&sacramento=b'],
+  F69:['Bautismo Martin Arcelus Aizpuru · Itsaso 1710 (DEAH)','https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1206149&sacramento=b']
 };
 
 const PATERNAL_RECORDS = [
@@ -753,7 +761,11 @@ const PHOTO_FILES = {};
 const BIRTH_DATES = {
   jose: '02-08-1868 · Ataun',
   luisr: '1909 (día y mes pendientes) · Descargamaría',
-  milagros: 'c. 1939 · Itsaso, Gipuzkoa',
+  milagros: '1939 · Itsaso, Gipuzkoa',
+  maria: '1902 · Itsaso, Gipuzkoa',
+  franciscoa: '31-08-1856 · Itsaso',
+  agustina: '28-08-1859 · Itsaso',
+  juanmartin: '24-01-1826 · Itsaso',
   gaspar: '1946/47 · Urretxu / Zumarraga (?)',
   angelica: 'c. 1951 · Coca',
   jakes: '2012 · Urretxu',
@@ -763,6 +775,22 @@ const BIRTH_DATES = {
   migueld: 'c. 1953–1954',
   fermina: 'c. 1951–1952'
 };
+
+const ARCHIVE_ITSASO_1700 = [
+  { gen:'G3', ev:'B', date:'1882–1898', names:'8 hermanos mayores de María Arcelus Mendia (Joan Maria 1882, Jose Manuel 1884, Esteban 1886, Sebastian 1889, Juliana 1891, Santiago 1893, Jose Francisco 1895, Paula 1898)', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2435/001-01 (id=1557810..1558054)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1557810&sacramento=b', note:'Hijos de Francisco Ygnacio Arcelus Lasa y Agustina Mendia Mugica. María nació en 1902 (justo tras el corte público de 1900).' },
+  { gen:'G4', ev:'M', date:'1882-02-14', names:'Francisco Ygnacio Arcelus Lasa × Agustina Mendia Mugica', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//T301/001-01 (f.43v, nº1)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343523&sacramento=m', note:'Abuelos maternos de Milagros del Bosque Arcelus (confirmado).' },
+  { gen:'G4', ev:'B', date:'1856-08-31', names:'Francisco Ygnacio Arcelus Lasa', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2434/003-01 (f.115v, nº12)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1295298&sacramento=b', note:'Hijo de Juan Martin Arcelus Aguirreurreta y Manuela Lasa Otaegui.' },
+  { gen:'G4', ev:'B', date:'1859-08-28', names:'Agustina Mendia Mugica', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2434/003-01 (f.129v, nº13)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1295352&sacramento=b', note:'Hija de Juan Jose Mendia Yzaguirre y Maria Ygnacia Mugica Apaolaza.' },
+  { gen:'G5', ev:'M', date:'1855-07-23', names:'Juan Martin Arcelus Aguirreurreta × Manuela Lasa Otaegui', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//T301/001-01 (f.6r, nº5)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343370&sacramento=m', note:'Otros hijos: Simona (1858), Maria Micaela (1860), Sevastian (1863), Tomasa (1868), Josefa Ramona (1870).' },
+  { gen:'G5', ev:'M', date:'1854-02-25', names:'Juan Jose Mendia Yzaguirre × Maria Ygnacia Mugica Apaolaa', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//T301/001-01 (f.4r, nº2)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1343363&sacramento=m', note:'Padres de Agustina Mendia Mugica (1859).' },
+  { gen:'G5', ev:'B', date:'1826-01-24', names:'Joan Martin Arcelus Aguirreurreta', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2434/002-01 (f.147v, nº10)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1187697&sacramento=b', note:'Hijo de Francisco Ygnacio Arcelus Yrizar y Clara Ygnacia Aguirreurreta Oiarzabal. Hermanos: Simona (1829) y Martin Ygnacio (1832).' },
+  { gen:'G6', ev:'M', date:'1825-04-25', names:'Francisco Ygnacio Arcelus Yrizar × Clara Ygnacia Aguirreurreta Oiarzabal', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2435/003-01 (f.47r, nº2)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1273409&sacramento=m', note:'' },
+  { gen:'G6', ev:'B', date:'1800-04-24', names:'Francisco Ygnacio Arcelus Yrizar', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2434/002-01 (f.27r, nº2)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1187202&sacramento=b', note:'Hijo de Martin Arcelus Guridi y Josefa Yrizar Yzaguirre.' },
+  { gen:'G7', ev:'M', date:'1794-05-04', names:'Martin Arcelus Guridi × Josepha Francisca Yrizar Yzaguirre', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2435/003-01 (f.8v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1273264&sacramento=m', note:'' },
+  { gen:'G7', ev:'B', date:'1759-10-11', names:'Martin Arcelus Guridi', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2433/002-01 (f.193v)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1207002&sacramento=b', note:'Hijo de Martin Arcelus Aizpuru y Marina Guridi Zumalacarregui.' },
+  { gen:'G8', ev:'M', date:'1755-02-24', names:'Martin Arcelus × Maria Ana Guridi', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2435/002-01 (f.245r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1268667&sacramento=m', note:'' },
+  { gen:'G8', ev:'B', date:'1710-12-28', names:'Martin Arcelus Aizpuru', parish:'San Bartolomé, Itsaso', ref:'DEAH/F06.100//2433/002-01 (f.13r)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=1206149&sacramento=b', note:'Hijo de Pedro Arcelus Zubiria y Brigida Aizpuru Lizarralde (G9, nacidos aprox. 1685–1695).' }
+];
 
 const ARCHIVE_1700 = [
   { gen:'G5', ev:'M', date:'1861-09-22', names:'Bernardo Beguiriztain Dorronsoro × Maria Carmen Arratibel Barandiaran', parish:'San Martín de Tours, Ataun', ref:'DEAH/F06.044//1424/001-01 (f.205r, nº11)', url:'https://artxiboa.mendezmende.org/es/busque-partidas-sacramentales/ver.html?id=387724&sacramento=m', note:'' },
@@ -798,20 +826,26 @@ const ARCHIVE_1700 = [
 // [id, nombre, rama, estado, relación ES|EU, fecha/lugar, descripción ES|EU, fuentes, [x, y]]
 const entries = [
   // G5
+  ['juanmartin','Juan Martin Arcelus Aguirreurreta','d','confirmed','Antepasado|Arbasoa','1826 · Itsaso','Bautizado el 24-01-1826 en San Bartolomé de Itsaso, hijo de Francisco Ygnacio Arcelus Yrizar y Clara Ygnacia Aguirreurreta Oiarzabal. Casado con Manuela Lasa Otaegui el 23-07-1855. Cadena documentada hasta ~1700 en DEAH.|1826-01-24an Itsasoko San Bartolome parrokian bataiatua. Manuela Lasa Otaeguirekin ezkondua 1855-07-23an. 1700era arte dokumentatua DEAHn.',['F55','F56','F65','F66','F67','F68','F69'],[960,62]],
+  ['manuelal','Manuela Lasa Otaegui','d','confirmed','Antepasada|Arbasoa','M 1855 · Itsaso','Esposa de Juan Martin Arcelus Aguirreurreta (M 23-07-1855, Itsaso) y madre de Francisco Ygnacio Arcelus Lasa (1856) y 5 hermanos.|Juan Martin Arcelus Aguirreurretaren emaztea (M 1855-07-23, Itsaso) eta Francisco Ygnacioren (1856) ama.',['F55','F62'],[1158,62]],
   ['bern','Bernardo Beguiristain Dorronsoro','g','confirmed','Antepasado|Arbasoa','1834 · Ataun','Bautizado como Juan Bernardo el 26-08-1834 en Ataun. Se casó con Maria Carmen Arratibel el 22-09-1861. Línea confirmada por la familia.|1834-08-26an Ataunen bataiatua (Juan Bernardo). 1861-09-22an ezkondua Maria Carmen Arratibelekin. Familiak baieztatutako lerroa.',['F21'],[1390,62]],
   ['carmen','María Carmen Arratibel Barandiaran','g','confirmed','Antepasada|Arbasoa','1839 · Ataun','Bautizada el 30-01-1839 en Ataun. Madre de José Martín (1868). Línea confirmada por la familia.|1839-01-30ean Ataunen bataiatua. José Martinen ama (1868). Familiak baieztatutako lerroa.',['F21'],[1586,62]],
 
   // G4
   ['ramonold','Ramón Rodriguez','r','confirmed','Tatarabuelo|Herenaitona','Siglos XIX–XX','Padre de Luis Ramón Rodriguez Panadero según F19. No confundir con su nieto Ramón Rodriguez Calvo.|Luis Ramón Rodriguezen aita, F19ren arabera. Ez nahastu Ramón Rodriguez Calvo bilobarekin.',['F19'],[106,198]],
   ['dolores','Dolores Panadero','r','confirmed','Tatarabuela|Herenamona','Siglos XIX–XX','Madre de Luis Ramón según el expediente histórico. Falta su fecha de nacimiento.|Luis Ramónen ama, artxibo historikoaren arabera. Jaiotza-data falta da.',['F19'],[302,198]],
+  ['fructuoso','Fructuoso del Bosque','d','confirmed','Tatarabuelo|Herenaitona','Origen pendiente','Padre de Teodosio del Bosque Gonzalez, confirmado por su nieta Milagros del Bosque Arcelus. Segundo apellido, fechas y localidad pendientes.|Teodosio del Bosque Gonzalezen aita, Milagros bilobak baieztatua. Bigarren abizena, datak eta herria falta dira.',[],[528,198]],
+  ['onirata','Onirata Gonzalez','d','confirmed','Tatarabuela|Herenamona','Origen pendiente','Madre de Teodosio del Bosque Gonzalez según su nieta Milagros (posible grafía Honorata Gonzalez; pendiente comprobar en partida).|Teodosio del Bosque Gonzalezen ama, Milagrosen arabera (baliteke Honorata izatea; egiaztatzeko).',[],[724,198]],
+  ['franciscoa','Francisco Ygnacio Arcelus Lasa','d','confirmed','Tatarabuelo|Herenaitona','1856 · Itsaso','Bautizado el 31-08-1856 en San Bartolomé de Itsaso, hijo de Juan Martin Arcelus Aguirreurreta y Manuela Lasa Otaegui. Casado con Agustina Mendia Mugica el 14-02-1882. Padre de María Arcelus Mendia (1902) y 8 hijos mayores en Itsaso (1882–1898).|1856-08-31n Itsason bataiatua. Agustina Mendia Mugicarekin ezkondua 1882-02-14an. María Arcelus Mendiaren (1902) eta 8 seme-alaba zaharragoren aita (1882–1898).',['F51','F62','F64'],[960,198]],
+  ['agustina','Agustina Mendia Mugica','d','confirmed','Tatarabuela|Herenamona','1859 · Itsaso','Bautizada el 28-08-1859 en San Bartolomé de Itsaso, hija de Juan Jose Mendia Yzaguirre y Maria Ygnacia Mugica Apaolaza. Confirmada por Milagros como madre de María Arcelus Mendia.|1859-08-28an Itsason bataiatua (Juan Jose Mendia Yzaguirre eta Maria Ygnacia Mugica Apaolazaren alaba). Milagrosen amona, familiak baieztatua.',['F51','F63','F64'],[1158,198]],
   ['jose','José Martín Beguiristain Arratibel','g','confirmed','Tatarabuelo|Herenaitona','02.08.1868 · Ataun','Bautizado en San Martín de Tours, Ataun, hijo de Bernardo y María Carmen. Se casó con Cecilia el 20-08-1895 en Zumarraga. Filiación con Maritxu confirmada por la familia.|Ataungo San Martin Tourseko parrokian bataiatua, Bernardo eta María Carmenen semea. Ceciliarekin ezkondu zen 1895-08-20an Zumarragan. Maritxurekiko lotura familiak baieztatua.',['F21','F22','F17'],[1390,198]],
   ['cecilia','Cecilia Ocáriz Alcorta','g','confirmed','Tatarabuela|Herenamona','20.08.1895 · Zumarraga','Matrimonio con José Martín en Nuestra Señora de la Asunción. El índice no indica sus padres ni nacimiento. Filiación con Maritxu confirmada por la familia.|José Martinekin ezkondu zen Andre Maria Jasokundeko parrokian. Indizeak ez ditu gurasoak edo jaiotza adierazten. Maritxurekiko lotura familiak baieztatua.',['F22','F17'],[1586,198]],
 
   // G3 — Bisabuelos + posibles hermanos de Maritxu (Francisca & Eulogio)
   ['luisr','Luis Ramón Rodriguez Panadero','r','confirmed','Bisabuelo|Birraitona','1909 · Descargamaría','Nació en Descargamaría, Cáceres (1909, día y mes pendientes); residió en Cadalso de Gata. Jornalero, casado con Felícitas Calvo y padre de tres hijos según F19 (matrícula 26576, Caja 377, Signatura 35733). Estancias: Salamanca (15/10/1946–20/01/1947 y 02/03/1948–30/04/1948) y Madrid (20/01/1947–02/03/1948 y desde 30/04/1948).|Descargamarían (Cáceres) jaioa (1909, eguna eta hilabetea zehazteke); Cadalso de Gatan bizi zen. Jornalaria, Felícitas Calvorekin ezkondua eta hiru seme-alabaren aita F19ren arabera (26576 matrikula, 377 kaxa, 35733 signatura). Espetxealdiak: Salamanca eta Madril (1946–1948).',['F19'],[106,334]],
   ['felicitas','Felícitas Calvo','r','confirmed','Bisabuela|Birramona','Cadalso de Gata','Esposa de Luis Ramón y madre de Ramón según familia y cruce documental. Segundo apellido pendiente.|Luis Ramónen emaztea eta Ramónen ama, familiaren eta dokumentuen arabera. Bigarren abizena falta da.',['F19'],[302,334]],
-  ['teodosio','Teodosio del Bosque','d','confirmed','Bisabuelo|Birraitona','Origen pendiente','Padre de Milagros confirmado por familia. Del Bosque se deduce de su hija. Búsqueda exhaustiva en DEAH (Gipuzkoa, 1800–1900): solo constan 2 bautismos con «Bosque» (Irún, 1889 y 1897) y 0 matrimonios, lo que sugiere que Teodosio nació fuera de Gipuzkoa o después de 1900.|Milagrosen aita, familiak baieztatua. Del Bosque abizena alabatik ondorioztatua. DEAHn (Gipuzkoa, 1800–1900) bi bataio baino ez daude (Irun, 1889 eta 1897) eta 0 ezkontza; litekeena da Gipuzkoatik kanpo edo 1900etik aurrera jaiotzea.',[],[528,334]],
-  ['maria','María Arcelus (?)','d','confirmed','Bisabuela|Birramona','Itsaso, Gipuzkoa','De Itsaso (Ezkio-Itsaso, Gipuzkoa), según familia. Madre de Milagros del Bosque Arcelus. El apellido Arcelus tiene una larga cadena documentada en San Bartolomé de Itsaso desde 1700 (p. ej. F44–F45 y F50–F61), pendiente de enlazar al confirmar su segundo apellido o padres.|Itsasokoa (Ezkio-Itsaso, Gipuzkoa), familiaren arabera. Milagros del Bosque Arcelusen ama. Arcelus abizena 1700etik dokumentatua dago Itsasoko San Bartolome parrokian (F44–F45 eta F50–F61); lotzeko bigarren abizena edo gurasoak falta dira.',['F44','F45','F55','F56','F60'],[724,334]],
+  ['teodosio','Teodosio del Bosque Gonzalez','d','confirmed','Bisabuelo|Birraitona','Origen pendiente','Padre de Milagros; hijo de Fructuoso del Bosque y Onirata (¿Honorata?) Gonzalez, confirmado por su hija Milagros. Búsqueda exhaustiva en DEAH (Gipuzkoa, 1800–1900): solo constan 2 bautismos con «Bosque» (Irún) y 0 matrimonios, lo que sugiere que nació fuera de Gipuzkoa o tras 1900.|Milagrosen aita; Fructuoso del Bosque eta Onirata (Honorata?) Gonzalezen semea. DEAHn (Gipuzkoa, 1800–1900) bi bataio baino ez daude (Irun) eta 0 ezkontza; litekeena da Gipuzkoatik kanpo edo 1900etik aurrera jaiotzea.',[],[528,334]],
+  ['maria','María Arcelus Mendia','d','confirmed','Bisabuela|Birramona','1902 · Itsaso, Gipuzkoa','Nacida en 1902 en Itsaso (Ezkio-Itsaso), hija de Francisco Ygnacio Arcelus Lasa y Agustina Mendia Mugica (casados el 14-02-1882, F51). Al nacer tras el corte público de 1900 en DEAH no figuraba en el índice, pero sus 8 hermanos mayores sí están bautizados en Itsaso (1882–1898, F64). Línea enlazada hasta ~1700 en Archivo e investigación.|1902an Itsason jaioa, Francisco Ygnacio Arcelus Lasa eta Agustina Mendia Mugicaren alaba (1882-02-14an ezkonduak, F51). Bere 8 anai-arreba zaharragoak Itsason bataiatuta daude (1882–1898, F64). 1700era arte lotutako lerroa.',['F51','F62','F63','F64'],[724,334]],
   ['francisca','Francisca Beguiristain Ocáriz','g','probable','Posible hermana de Maritxu|Maritxuren balizko ahizpa','c. 1896–1978 · Zumarraga','Esquela F16 de 1978 (viuda de Manuel Garate). Se mantiene con línea discontinua pendiente de revisar si F16 corresponde a esta misma familia.|1978ko F16 eskela (Manuel Garateren alarguna). Lerro etenez utzita, F16 familia berarena den berrikusteko.',['F16'],[960,334]],
   ['eulogio','Eulogio Beguiristain Ocáriz','g','probable','Posible hermano de Maritxu|Maritxuren balizko anaia','1906–1993 · Zumarraga','Nacido el 18-08-1906; padres José Martín y Cecilia según estudio municipal (F17). Se mantiene con línea discontinua hasta aclarar la revisión familiar de F16.|1906-08-18an jaioa; gurasoak José Martín eta Cecilia udal ikerketaren arabera (F17). Lerro etenez utzita F16 berrikusi arte.',['F16','F17'],[1158,334]],
   ['luisg','Luis Garcia','g','confirmed','Bisabuelo|Birraitona','Gipuzkoa (?)','Padre de Gaspar, María Luisa, Jesús Mari y Aurora; esposo de Maritxu Beguiristain. La esquela F16 de 1978 se ha retirado de esta ficha por indicación familiar hasta aclarar si se trata de homónimos. Segundo apellido pendiente.|Gaspar, María Luisa, Jesús Mari eta Auroraren aita; Maritxu Beguiristainen senarra. 1978ko F16 eskela kendu da familiaren oharragatik. Bigarren abizena falta da.',[],[1390,334]],
@@ -822,7 +856,7 @@ const entries = [
   // G2 — Abuelos, hermanos de Ramón (F19), hermanos de Gaspar (F01) y hermano de Angélica (F02)
   ['hijoR1','2 hermanos/as por identificar','r','probable','Hijos de Luis Ramón y Felícitas|Luis Ramón eta Felícitasen seme-alabak','F19 · «3 hijos»','El expediente F19 (Caja 377, Signatura 35733) recoge que Luis Ramón Rodriguez Panadero y Felícitas Calvo tenían 3 hijos. Conocemos a Ramón Rodriguez Calvo; los otros dos hijos aún no tienen nombre en nuestro archivo.|F19 espedienteak (377 kaxa, 35733 signatura) dioenez, Luis Ramón eta Felícitas Calvok 3 seme-alaba zituzten. Ramón ezagutzen dugu; beste bien izenak falta dira.',['F19'],[106,470]],
   ['ramon','Ramón Rodriguez Calvo','r','confirmed','Abuelo paterno|Aitaren aldeko aitona','Extremadura (?)','Fallecido. Hijo de Luis Ramón Rodriguez Panadero y Felícitas Calvo. Padre de Juan Luis y Ramón Rodriguez del Bosque. Segundo apellido confirmado por familia.|Hila. Luis Ramón Rodriguez Panadero eta Felícitas Calvoren semea. Juan Luis eta Ramón Rodriguez del Bosqueren aita. Familiak bigarren abizena baieztatu du.',['F19'],[304,470]],
-  ['milagros','Milagros del Bosque Arcelus','d','confirmed','Abuela paterna|Aitaren aldeko amona','c. 1939 · Itsaso, Gipuzkoa','Nacida en Itsaso (Ezkio-Itsaso, Gipuzkoa), según familia. Hija de Teodosio y María Arcelus. Madre de Juan Luis y Ramón Rodriguez del Bosque. Pista compatible por cercanía y edad: en Otamotz (n.º 039, 1998) figura una «Milagros Del Bosque» en la Primera Comunión de Zumarraga de 1950 (F27), pendiente de confirmar con ella.|Itsason (Ezkio-Itsaso, Gipuzkoa) jaioa, familiaren arabera. Teodosio eta María Arcelusen alaba. Juan Luis eta Ramón Rodriguez del Bosqueren ama. Inguruagatik eta adinagatik bateragarria den aztarna: Otamotz aldizkariko 1950eko Zumarragako jaunartzea (F27), berarekin egiaztatzeko.',['F27'],[528,470]],
+  ['milagros','Milagros del Bosque Arcelus','d','confirmed','Abuela paterna|Aitaren aldeko amona','1939 · Itsaso, Gipuzkoa','Nacida en 1939 en Itsaso (Ezkio-Itsaso, Gipuzkoa), confirmado por ella. Hija de Teodosio del Bosque Gonzalez y María Arcelus Mendia (1902). Madre de Juan Luis y Ramón Rodriguez del Bosque. Pista compatible: Primera Comunión de Zumarraga de 1950 en Otamotz n.º 039 (F27).|1939an Itsason (Ezkio-Itsaso) jaioa. Teodosio del Bosque Gonzalez eta María Arcelus Mendiaren (1902) alaba. Juan Luis eta Ramón Rodriguez del Bosqueren ama.',['F27','F51'],[528,470]],
   ['ml','María Luisa','g','confirmed','Hermana de Gaspar|Gasparren arreba','F01','Figura como hermana de Gaspar en su esquela, junto a Miguel Urteaga.|Gasparren arreba gisa ageri da haren eskelan, Miguel Urteagarekin.',['F1'],[746,470]],
   ['miguelu','Miguel Urteaga','g','confirmed','Cuñado de Gaspar|Gasparren koinatua','F01','Aparece junto a María Luisa en la esquela de Gaspar.|Gasparren eskelan María Luisarekin ageri da.',['F1'],[942,470]],
   ['jesus','Jesús Mari','g','confirmed','Hermano de Gaspar|Gasparren anaia','F01','Figura como hermano de Gaspar en su esquela, junto a Arantxa de la Piedad.|Gasparren anaia gisa ageri da, Arantxa de la Piedadekin.',['F1'],[1140,470]],
@@ -883,6 +917,9 @@ const P = Object.fromEntries(entries.map(([id,n,b,s,r,m,d,f,xy]) => [id,{id,n,b,
 
 const unions = [
   { id:'u_bc', partners:['bern','carmen'], children:[{id:'jose'}] },
+  { id:'u_jml', partners:['juanmartin','manuelal'], children:[{id:'franciscoa'}] },
+  { id:'u_fa_m', partners:['franciscoa','agustina'], children:[{id:'maria'}] },
+  { id:'u_fo', partners:['fructuoso','onirata'], children:[{id:'teodosio'}] },
   { id:'u_rd', partners:['ramonold','dolores'], children:[{id:'luisr'}] },
   { id:'u_jc', partners:['jose','cecilia'], children:[{id:'maritxu'},{id:'francisca',pending:true},{id:'eulogio',pending:true}] },
   { id:'u_lf', partners:['luisr','felicitas'], children:[{id:'ramon'},{id:'hijoR1',pending:true}] },
@@ -1138,7 +1175,7 @@ function buildArchive(){
   const es=lang==='es';
   const rows=[
     { id:'r', name:'Rodriguez · Calvo', place:'Cadalso / Descargamaría, Cáceres', color:'#8a4f2d', main:4, arch:4, next: es ? '<strong>Próxima llave:</strong> certificado 1909 (Descargamaría), <code>Caja 377/35733</code> (Salamanca) y Cédulas 1941 (<code>sig. 02631</code> y <code>02632</code>).' : '<strong>Hurrengo giltza:</strong> 1909ko ziurtagiria (Descargamaría), <code>377 kaxa/35733</code> (Salamanca) eta 1941eko zedulak (<code>02631</code> eta <code>02632</code>).' },
-    { id:'d', name:'Del Bosque · Arcelus', place:'Itsaso (Ezkio-Itsaso), Gipuzkoa', color:'#7c6a3e', main:3, arch:3, next: es ? '<strong>Próxima llave:</strong> Registro Civil de Ezkio-Itsaso y <code>DEAH</code> (<code>Itsaso</code>; ya hay matrimonios <code>Arcelus</code> en 1893 y 1898, F44–F45).' : '<strong>Hurrengo giltza:</strong> Ezkio-Itsasoko Erregistro Zibila eta <code>DEAH</code> (<code>Itsaso</code>; 1893 eta 1898ko <code>Arcelus</code> ezkontzak).' },
+    { id:'d', name:'Del Bosque · Arcelus', place:'Itsaso (Ezkio-Itsaso), Gipuzkoa', color:'#7c6a3e', main:5, arch:9, next: es ? '<strong>¡Rama Arcelus enlazada hasta ~1700!</strong> (13 registros DEAH: Pedro Arcelus Zubiria × Brigida Aizpuru). Próxima llave: origen de <strong>Fructuoso / Teodosio del Bosque</strong>.' : '<strong>Arcelus adarra ~1700 arte lotuta!</strong> (13 DEAH agiri). Hurrengo giltza: <strong>Fructuoso / Teodosio del Bosqueren</strong> jatorria.' },
     { id:'g', name:'Garcia · Beguiristain', place:'Urretxu / Zumarraga / Ataun', color:'#2f5d47', main:5, arch:9, next: es ? '<strong>Línea de Ataun documentada hasta ~1700</strong> (27 partidas DEAH); se guarda aquí hasta equilibrar las otras ramas. Revisar F16 con la familia.' : '<strong>Ataungo lerroa ~1700 arte dokumentatua</strong> (27 DEAH agiri); beste adarrak parekatu arte hemen gordeta.' },
     { id:'a', name:'Regorigo · De la Fuente', place:'Coca, Segovia', color:'#3f5866', main:3, arch:3, next: es ? '<strong>Próxima llave:</strong> matrimonio de Lorenzo y Primitiva en Coca, <em>FamilySearch</em> (Segovia 1533–1987) y Catastro de Ensenada (1752).' : '<strong>Hurrengo giltza:</strong> Lorenzo eta Primitivaren ezkontza Cocan, <em>FamilySearch</em> (Segovia 1533–1987) eta Ensenadako Katastroa (1752).' }
   ];
@@ -1151,6 +1188,16 @@ function buildArchive(){
     </div>`).join('');
 
   const evLabel=ev=>ev==='M'?(es?'Matrimonio':'Ezkontza'):(es?'Bautismo':'Bataioa');
+  const tableItsasoRows=ARCHIVE_ITSASO_1700.map(a=>`
+    <tr>
+      <td class="arch-gen" style="color:#7c6a3e">${esc(a.gen)}</td>
+      <td>${esc(evLabel(a.ev))} · <span style="font-variant-numeric:tabular-nums">${esc(a.date)}</span></td>
+      <td><span class="arch-name">${esc(a.names)}</span>${a.note?`<span class="arch-note">${esc(a.note)}</span>`:''}</td>
+      <td>${esc(a.parish)}</td>
+      <td class="arch-ref">${esc(a.ref)}</td>
+      <td><a class="arch-link" href="${a.url}" target="_blank" rel="noopener noreferrer">DEAH ↗</a></td>
+    </tr>`).join('');
+
   const tableRows=ARCHIVE_1700.map(a=>`
     <tr>
       <td class="arch-gen">${esc(a.gen)}</td>
@@ -1220,6 +1267,16 @@ function buildArchive(){
       </table>
     </div>
     <div class="arch-section-title">
+      <h3>${es?'Cadena documental verificada hasta ~1700 · Itsaso (Arcelus, DEAH)':'1700 arteko kate dokumental egiaztatua · Itsaso (Arcelus, DEAH)'}</h3>
+      <span>${ARCHIVE_ITSASO_1700.length} ${es?'registros oficiales enlazados a María Arcelus Mendia (1902)':'agiri ofizial María Arcelus Mendiari (1902) lotuak'}</span>
+    </div>
+    <div class="arch-table-wrap">
+      <table class="arch-table">
+        <thead><tr><th>Gen.</th><th>${es?'Evento y fecha':'Ekitaldia eta data'}</th><th>${es?'Personas registradas':'Erregistratutako pertsonak'}</th><th>${es?'Parroquia':'Parrokia'}</th><th>${es?'Signatura oficial':'Signatura ofiziala'}</th><th>${es?'Fuente':'Iturria'}</th></tr></thead>
+        <tbody>${tableItsasoRows}</tbody>
+      </table>
+    </div>
+    <div class="arch-section-title">
       <h3>${es?'Cadena documental verificada hasta ~1700 · Ataun (DEAH)':'1700 arteko kate dokumental egiaztatua · Ataun (DEAH)'}</h3>
       <span>${ARCHIVE_1700.length} ${es?'partidas oficiales en San Martín de Tours':'agiri ofizial San Martin Tourseko parrokian'}</span>
     </div>
@@ -1242,7 +1299,7 @@ function buildArchive(){
 function updateCounts(){
   const all=Object.values(P);
   $('c-tree').textContent=all.filter(p=>p.xy).length;
-  $('c-arch').textContent=PATERNAL_RECORDS.length+ARCHIVE_1700.length+all.filter(p=>p.s==='candidate').length;
+  $('c-arch').textContent=ARCHIVE_ITSASO_1700.length+PATERNAL_RECORDS.length+ARCHIVE_1700.length+all.filter(p=>p.s==='candidate').length;
 }
 
 function buildMobileTree(){

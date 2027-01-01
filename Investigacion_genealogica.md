@@ -318,3 +318,26 @@ Al confirmar la familia que **Milagros** y **María Arcelus** son de **Itsaso (E
 - **F59 (`id=1343404`):** `1859-07-19`, matrimonio de **Francisco Maria Arcelus Gaztelu × Maria Andres Esquisabel Aldasoro** (`DEAH/F06.100//T301/001-01, f.14v, nº8`, Itsaso).
 - **F60 (`id=1182671`):** `1700-01-15`, bautismo de **Francisco Arcelus Echeverria**, hijo de **Domingo Arcelus** y **Mariana Echeverria** (`DEAH/F06.100//2433/001-01, f.102v`, Itsaso). *(28 bautismos `Arcelus` en Itsaso solo entre `1700` y `1740`.)*
 - **F61 (`id=1206192`):** `1714-01-13`, bautismo de **Maria Cathalina Arcelus Elgarresta**, hija de **Estevan Arcelus Zufiria** y **Francisca Elgarresta Goitia** (`DEAH/F06.100//2433/002-01, f.20r`, Itsaso).
+
+---
+
+## Undécima ronda — Testimonio de Milagros del Bosque Arcelus: enlace directo `Arcelus Mendia` hasta **~1700** (`F62`–`F69`)
+
+Con los datos aportados por **Milagros del Bosque Arcelus** (`1939`, Itsaso):
+- **María Arcelus Mendia** (`1902`, Itsaso), hija de **Agustina Mendia** (el abuelo encaja de forma exacta con `F51`, `1882-02-14`: **Francisco Ygnacio Arcelus Lasa × Agustina Mendia Mugica**).
+- **Teodosio del Bosque Gonzalez**, hijo de **Fructuoso del Bosque** y **Onirata** *(posible grafía Honorata)* **Gonzalez**.
+
+### Cadena directa oficial verificada en `DEAH` (**San Bartolomé de Itsaso**, `G3` → `G9`)
+- **G3 (`F64`, `id=1557810..1558054`):** **8 hermanos mayores de María Arcelus Mendia (1902):** Joan Maria (`1882-12-08`), Jose Manuel (`1884-09-02`), Esteban (`1886-09-28`), Sebastian (`1889-03-27`), Juliana (`1891-01-28`), Santiago (`1893-05-01`), Jose Francisco (`1895-06-28`) y Paula (`1898-02-11`). (`DEAH/F06.100//2435/001-01`.)
+- **G4 (`F51`, `id=1343523`):** `1882-02-14`, matrimonio de **Francisco Ygnacio Arcelus Lasa × Agustina Mendia Mugica** (`T301/001-01, f.43v, nº1`).
+- **G4 (`F62`, `id=1295298`):** `1856-08-31`, bautismo de **Francisco Ygnacio Arcelus Lasa**, hijo de **Juan Martin Arcelus Aguirreurreta** y **Manuela Lasa Otaegui** (`2434/003-01, f.115v, nº12`).
+- **G4 (`F63`, `id=1295352`):** `1859-08-28`, bautismo de **Agustina Mendia Mugica**, hija de **Juan Jose Mendia Yzaguirre** y **Maria Ygnacia Mugica Apaolaza** (`2434/003-01, f.129v, nº13`).
+- **G5 (`F55`, `id=1343370`):** `1855-07-23`, matrimonio de **Juan Martin Arcelus Aguirreurreta × Manuela Lasa Otaegui** (`T301/001-01, f.6r, nº5`).
+- **G5 (`id=1343363`):** `1854-02-25`, matrimonio de **Juan Jose Mendia Yzaguirre × Maria Ygnacia Mugica Apaolaa** (`T301/001-01, f.4r, nº2`).
+- **G5 (`F56`, `id=1187697`):** `1826-01-24`, bautismo de **Joan Martin Arcelus Aguirreurreta**, hijo de **Francisco Ygnacio Arcelus Yrizar** y **Clara Ygnacia Aguirreurreta Oiarzabal** (`2434/002-01, f.147v, nº10`).
+- **G6 (`F65`, `id=1273409`):** `1825-04-25`, matrimonio de **Francisco Ygnacio Arcelus Yrizar × Clara Ygnacia Aguirreurreta Oiarzabal** (`2435/003-01, f.47r, nº2`).
+- **G6 (`F66`, `id=1187202`):** `1800-04-24`, bautismo de **Francisco Ygnacio Arcelus Yrizar**, hijo de **Martin Arcelus Guridi** y **Josefa Yrizar Yzaguirre** (`2434/002-01, f.27r, nº2`).
+- **G7 (`F67`, `id=1273264`):** `1794-05-04`, matrimonio de **Martin Arcelus Guridi × Josepha Francisca Yrizar Yzaguirre** (`2435/003-01, f.8v`).
+- **G7 (`F68`, `id=1207002`):** `1759-10-11`, bautismo de **Martin Arcelus Guridi**, hijo de **Martin Arcelus Aizpuru** y **Marina Guridi Zumalacarregui** (`2433/002-01, f.193v`).
+- **G8 (`id=1268667`):** `1755-02-24`, matrimonio de **Martin Arcelus × Maria Ana Guridi** (`2435/002-01, f.245r`).
+- **G8 (`F69`, `id=1206149`):** `1710-12-28`, bautismo de **Martin Arcelus Aizpuru**, hijo de **Pedro Arcelus Zubiria** y **Brigida Aizpuru Lizarralde** (`2433/002-01, f.13r`). *(G9: nacidos aprox. `1685–1695`.)*
